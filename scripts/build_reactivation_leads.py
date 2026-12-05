@@ -10,6 +10,10 @@ TRADE_FIX = {
     "Flawless Developments limited": "roofer",
 }
 NAME_FIX = {
+    "Evolution Roofing (evo Roofing Limited)": "Evolution Roofing",
+    "G.A.SLATER boiler and heating installations": "G.A. Slater Heating",
+    "Mark The Roof in Kings Heath Birmingham UK": "Mark The Roof",
+    "JRP Roofing Birmingham & Property Maintenance": "JRP Roofing",
     "Raven Roofing & Cladding.The Roofing Specialist": "Raven Roofing & Cladding",
     "Wirral Plumbing, Heating & Gas Services from A J Harrington": "Wirral Plumbing, Heating & Gas",
     "A&B Roofing specialists Manchester & Stockport": "A&B Roofing Specialists",
@@ -102,6 +106,7 @@ for l in leads:
     trade = TRADE_FIX.get(raw, l["trade"])
     name = NAME_FIX.get(raw, raw)
     name = clean(name)
+    name = NAME_FIX.get(name, name)
     text = " ".join(l["reviews"]).lower()
     hl = [h for pat, h in HIGHLIGHTS if re.search(pat, text)][:3] or ["recommended by customers"]
     l["city"] = city_from_postcode(l["address"], l["city"])

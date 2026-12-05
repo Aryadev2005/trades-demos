@@ -1252,8 +1252,8 @@
   "website": "https://www.plumbon.co.uk/"
  },
  {
-  "slug": "karl-fischer-garden-grounds-and-tree-maintenance",
-  "business": "Karl Fischer Garden Grounds & Tree Maintenance",
+  "slug": "karl-fischer-garden-and-tree-maintenance",
+  "business": "Karl Fischer Garden & Tree Maintenance",
   "registered_company": true,
   "trade": "landscaper",
   "city": "Liverpool",
@@ -1557,8 +1557,8 @@
   "website": "http://www.mastergasheating.co.uk/"
  },
  {
-  "slug": "evolution-roofing-evo-roofing-limited",
-  "business": "Evolution Roofing (evo Roofing Limited)",
+  "slug": "evolution-roofing",
+  "business": "Evolution Roofing",
   "registered_company": true,
   "trade": "roofer",
   "city": "Manchester",
@@ -2180,8 +2180,8 @@
   "website": "http://www.northwestroofingandguttering.co.uk/"
  },
  {
-  "slug": "g-a-slater-boiler-and-heating-installations",
-  "business": "G.A.SLATER boiler and heating installations",
+  "slug": "g-a-slater-heating",
+  "business": "G.A. Slater Heating",
   "registered_company": true,
   "trade": "heating",
   "city": "Birmingham",
@@ -3465,8 +3465,8 @@
   "website": "http://www.dylansheatingandplumbing.com/"
  },
  {
-  "slug": "jrp-roofing-birmingham-and-property-maintenance",
-  "business": "JRP Roofing Birmingham & Property Maintenance",
+  "slug": "jrp-roofing",
+  "business": "JRP Roofing",
   "registered_company": false,
   "trade": "roofer",
   "city": "Birmingham",
@@ -4335,8 +4335,8 @@
   "website": "https://www.theroofingcompanywirral.com/"
  },
  {
-  "slug": "mark-the-roof-in-kings-heath-birmingham-uk",
-  "business": "Mark The Roof in Kings Heath Birmingham UK",
+  "slug": "mark-the-roof",
+  "business": "Mark The Roof",
   "registered_company": false,
   "trade": "roofer",
   "city": "Birmingham",
