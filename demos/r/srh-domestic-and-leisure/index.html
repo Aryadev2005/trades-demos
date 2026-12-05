@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SRH Domestic &amp; Leisure: past-customer booking assistant</title>
+<meta property="og:title" content="SRH Domestic &amp; Leisure: past-customer booking assistant">
+<meta property="og:description" content="Built for SRH Domestic &amp; Leisure. Texts your past customers a winter boiler check and books the replies in for you.">
+<meta name="description" content="Built for SRH Domestic &amp; Leisure. Texts your past customers a winter boiler check and books the replies in for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#2F5D50;--accent-soft:#E7EFEB;--ink:#1D2328;--muted:#5E6A72;--line:#E4E0D8;--bg:#F7F4EE;--card:#FFFFFF;--wa:#E9F7E2;--wa-out:#D9FDD3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:13px;color:var(--muted)}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:28px 0 56px}
+h1{font:600 clamp(32px,4.6vw,52px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0 0 18px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:18px;color:var(--muted);max-width:34em;margin:0 0 26px}
+.offer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.offer small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{font-size:13px;background:var(--accent-soft);color:var(--accent);padding:5px 10px;border-radius:999px;font-weight:500}
+/* phone */
+.phone{background:#111;border-radius:38px;padding:10px;box-shadow:0 30px 60px -20px rgba(20,25,30,.35);max-width:380px;margin:0 auto;width:100%}
+.screen{background:#EFE7DD;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;height:600px}
+.bar{background:var(--accent);color:#fff;padding:16px 16px 12px;display:flex;gap:10px;align-items:center}
+.av{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-weight:600;font-size:14px}
+.bar b{display:block;font-size:15px;line-height:1.2}.bar span{font-size:12px;opacity:.8}
+.msgs{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:84%;padding:8px 11px 6px;border-radius:10px;font-size:14px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.06);white-space:pre-line;animation:in .25s ease}
+.m.biz{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.m.me{background:var(--wa-out);align-self:flex-end;border-top-right-radius:2px}
+.m time{display:block;text-align:right;font-size:10.5px;color:#8a8a8a;margin-top:2px}
+.typing{align-self:flex-start;background:#fff;border-radius:10px;padding:10px 14px;display:none}
+.typing i{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:#aaa;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#F6F1EA;border-top:1px solid #e2d9cc}
+.quick button{border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;padding:6px 11px;font:500 13px Inter,sans-serif;cursor:pointer}
+.quick button:hover{background:var(--accent);color:#fff}
+.input{display:flex;gap:8px;padding:8px 10px 12px;background:#F6F1EA}
+.input input{flex:1;border:0;border-radius:999px;padding:10px 14px;font:inherit;font-size:14px;outline:none}
+.input button{border:0;border-radius:50%;width:40px;height:40px;background:var(--accent);color:#fff;font-size:16px;cursor:pointer}
+.hint{text-align:center;font-size:13px;color:var(--muted);margin-top:14px}
+.toast{position:fixed;right:20px;top:20px;max-width:320px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;font-size:14px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4);transform:translateY(-140%);transition:transform .4s ease;z-index:9}
+.toast.show{transform:none}.toast small{display:block;opacity:.65;font-size:12px;margin-bottom:4px}
+/* sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(26px,3vw,34px)/1.15 Fraunces,Georgia,serif;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 30px;max-width:40em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.step .n{font:600 14px Inter;color:var(--accent);margin-bottom:8px}
+.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.calc label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
+.calc .row{margin-bottom:20px}
+.calc input[type=range]{width:100%;accent-color:var(--accent)}
+.calc .val{float:right;color:var(--accent);font-weight:600}
+.res{background:var(--accent);color:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center}
+.res .big{font:600 46px/1 Fraunces,Georgia,serif;margin:6px 0 14px}
+.res ul{list-style:none;padding:0;margin:0;font-size:15px;opacity:.92}.res li{padding:4px 0;border-top:1px solid rgba(255,255,255,.18)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.cta{text-align:center;padding:64px 0 80px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;font-size:16px}
+.btn:hover{filter:brightness(.95)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 30px}
+@media (max-width:860px){.hero,.calc{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{gap:32px}.screen{height:540px}}
+</style>
+</head>
+<body>
+<div class="toast" id="toast"><small id="toastHead"></small><span id="toastBody"></span></div>
+<div class="wrap">
+  <div class="top"><span class="tag"><span class="dot"></span><span id="builtFor"></span></span><span>Demo by Codzo</span></div>
+
+  <div class="hero">
+    <div>
+      <h1 id="h1"></h1>
+      <p class="lede" id="lede"></p>
+      <div class="offer"><small>Example seasonal offer (you choose the wording and price)</small><span id="offerLine"></span></div>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div>
+      <div class="phone"><div class="screen">
+        <div class="bar"><div class="av" id="av"></div><div><b id="barName"></b><span>usually replies instantly</span></div></div>
+        <div class="msgs" id="msgs"><div class="typing" id="typing"><i></i><i></i><i></i></div></div>
+        <div class="quick" id="quick"></div>
+        <form class="input" id="form"><input id="txt" placeholder="Type a reply as the customer…" autocomplete="off"><button aria-label="Send">➤</button></form>
+      </div></div>
+      <p class="hint">You're the customer here. Tap a reply or type anything.</p>
+    </div>
+  </div>
+
+  <section>
+    <h2>How it would work for <span class="bizName"></span></h2>
+    <p class="sub">No new ads and no new app to learn. It works from the list of people you've already done work for.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>We gather your past customers</h3><p>From your invoices, job software, phone contacts or an old spreadsheet. We clean it and remove duplicates.</p></div>
+      <div class="step"><div class="n">02</div><h3>We send one seasonal offer</h3><p id="step2"></p></div>
+      <div class="step"><div class="n">03</div><h3>Replies get answered and booked</h3><p>The assistant answers questions in your name and books people in. You get a WhatsApp for every booking, so you only step in when you need to.</p></div>
+    </div>
+    <p class="note">We only message people who can lawfully be contacted, and every message has an opt-out. Try typing STOP in the demo.</p>
+  </section>
+
+  <section>
+    <h2>What one campaign could be worth</h2>
+    <p class="sub">Move the sliders to match your business.</p>
+    <div class="calc">
+      <div>
+        <div class="row"><label>Past customers on your list <span class="val" id="vC"></span></label><input type="range" id="c" min="100" max="3000" step="50"></div>
+        <div class="row"><label>Reply rate <span class="val" id="vR"></span></label><input type="range" id="r" min="3" max="25" step="1"></div>
+        <div class="row"><label>Replies that turn into a booked job <span class="val" id="vB"></span></label><input type="range" id="b" min="10" max="70" step="5"></div>
+        <div class="row"><label>Average job value <span class="val" id="vJ"></span></label><input type="range" id="j" min="50" max="3000" step="10"></div>
+      </div>
+      <div class="res">
+        <div style="font-size:14px;opacity:.85">Estimated work from one campaign</div>
+        <div class="big" id="rev"></div>
+        <ul><li id="lMsg"></li><li id="lRep"></li><li id="lJobs"></li></ul>
+      </div>
+    </div>
+    <p class="note">This is a rough estimate. Real results depend on your list, your offer and the time of year.</p>
+  </section>
+
+  <div class="cta">
+    <h2 id="ctaH"></h2>
+    <p class="sub" style="margin:0 auto 26px">A 15-minute call. I'll show you how it would run on your real customer list.</p>
+    <a class="btn" id="ctaBtn" target="_blank" rel="noopener">WhatsApp Aryadev</a>
+  </div>
+</div>
+<footer>A demo built for <span class="bizName"></span> by Codzo. Not affiliated with or published by the business.</footer>
+
+<script>
+const L = {"slug": "srh-domestic-and-leisure", "business": "SRH Domestic & Leisure", "registered_company": false, "trade": "heating", "city": "Birmingham", "area": "Birmingham", "phone": "+447469825047", "whatsapp": "447469825047", "rating": 5, "review_count": 92, "highlights": ["leaves everything spotless", "turns up when they say", "properly professional"], "website": "https://www.facebook.com/SRH-Domestic-Gas-Services-105250594226302/"};
+const T = {
+  heating:{accent:"#A4482A",soft:"#F6E8E2",h1:"Fill your January diary with people who <em>already trust you.</em>",
+    offerShort:"a winter boiler check",step2:"Each customer gets one friendly message offering a winter boiler service before the cold snap, with your name on it, not ours.",
+    offer:"Winter boiler service for past customers. Book this week and we'll also check your radiators and pressure while we're there.",
+    pastJob:"serviced your boiler last year",slot:"boiler service",job:180,
+    included:"A full boiler service: we check it's running safely and efficiently, clean what needs cleaning, check pressure and radiators, and leave you a written service record.",
+    price:"It's a fixed price for past customers. {B} will confirm it when they book you in, so there are no surprises on the day.",
+    problem:"That's worth looking at before it gets colder. I can get an engineer out to you this week. Which day suits?",
+    problemKw:/noise|leak|pressure|not working|broke|cold|no heat|hot water|bang/},
+  roofer:{accent:"#2F4A63",soft:"#E4EAF0",h1:"Turn this winter's storms into <em>booked roof jobs.</em>",
+    offerShort:"a free post-storm roof and gutter check",step2:"Each customer gets one friendly message offering a free roof and gutter check after the storms, with your name on it, not ours.",
+    offer:"After the winter storms we're doing free roof and gutter checks for past customers. It takes about 15 minutes and we send the photos to your phone. No obligation.",
+    pastJob:"worked on your roof",slot:"roof and gutter check",job:450,
+    included:"A visual check of your roof, flashing, ridge and gutters. We take photos and send them to you, and only quote if something actually needs doing.",
+    price:"The check is free for past customers. If anything needs fixing, {B} will give you a written quote first. You're never charged without agreeing.",
+    problem:"Best to get that looked at before the next bad weather. I can get someone out for a check this week. Which day suits?",
+    problemKw:/leak|slipped|tile|drip|damp|gutter|blocked|wind|storm|missing/},
+  landscaper:{accent:"#2F5D50",soft:"#E7EFEB",h1:"Fill your spring diary <em>before Christmas.</em>",
+    offerShort:"an early-booking spring offer",step2:"Each customer gets one friendly message inviting them to book spring work early, with your name on it, not ours.",
+    offer:"Spring is filling up. Past customers who book before 31 January get first pick of March and April dates, plus 10% off.",
+    pastJob:"did your garden",slot:"spring garden visit",job:900,
+    included:"Anything from a spring tidy-up and jet-wash to new patios, fencing, turf or a full makeover. We'll pop round, look at the space and give you a fixed quote.",
+    price:"Every garden's different, so {B} will give you a fixed quote after a quick visit. Booking before 31 January gets you 10% off.",
+    problem:"We can definitely help with that. I'll book a quick visit so we can look at it and quote. Which day suits?",
+    problemKw:/fence|patio|grass|lawn|turf|tree|hedge|overgrown|drive|decking|wall/}
+}[L.trade];
+
+const $=id=>document.getElementById(id);
+const B=L.business, first=B.split(/[ &]/)[0];
+document.documentElement.style.setProperty('--accent',T.accent);
+document.documentElement.style.setProperty('--accent-soft',T.soft);
+document.querySelectorAll('.bizName').forEach(e=>e.textContent=B);
+$('builtFor').textContent=`Built for ${B} · ${L.area===L.city?L.city:L.area+', '+L.city}`;
+$('h1').innerHTML=T.h1;
+$('lede').textContent=`${B}, this assistant would text the people you've already done work for with ${T.offerShort}. It answers their questions in your name and books them in, so you get work without paying for new leads.`;
+$('offerLine').textContent=T.offer;
+$('step2').textContent=T.step2;
+const facts=[`★ ${L.rating} from ${L.review_count} Google reviews`,...L.highlights.map(h=>'Customers say: '+h)];
+$('facts').innerHTML=facts.map(f=>`<span class="fact">${f}</span>`).join('');
+$('av').textContent=B.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+$('barName').textContent=B;
+$('ctaH').textContent=`Want this running for ${B}?`;
+$('ctaBtn').href='https://wa.me/447576232092?text='+encodeURIComponent(`Hi Aryadev, I've looked at the demo for ${B}. Happy to have a quick chat.`);
+
+// chat
+const msgs=$('msgs'), typing=$('typing'), quick=$('quick');
+let state='start', day='';
+const now=()=>new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function add(text,who){const d=document.createElement('div');d.className='m '+who;d.innerHTML=esc(text)+`<time>${now()}</time>`;msgs.insertBefore(d,typing);msgs.scrollTop=msgs.scrollHeight}
+function say(text,replies,delay=900){quick.innerHTML='';typing.style.display='block';msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(()=>{typing.style.display='none';add(text.replace(/\{B\}/g,B),'biz');setReplies(replies)},delay)}
+function setReplies(r){quick.innerHTML='';(r||[]).forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>user(t);quick.appendChild(b)})}
+const MAIN=['Yes, book me in','How much is it?',"What's included?",'Do you cover my area?','Not right now','STOP'];
+const DAYS=(()=>{const o=[],d=new Date();while(o.length<3){d.setDate(d.getDate()+1);if(d.getDay()!==0)o.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}return o})();
+function toast(body){$('toastHead').textContent=`WhatsApp to the owner of ${B}`;$('toastBody').textContent=body;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),6500)}
+function user(t){add(t,'me');respond(t)}
+function respond(t){const s=t.toLowerCase().trim();
+  if(state==='stopped'){return say("You're unsubscribed, so we won't message you again.",[])}
+  if(/^stop$|unsubscribe|remove me|don't text|dont text/.test(s)){state='stopped';return say(`No problem. You won't get any more offers from ${B}. Thanks for using us before.`,[])}
+  if(state==='day'){day=t;state='time';return say(`${t} works. Morning or afternoon?`,['Morning (8–12)','Afternoon (12–5)'])}
+  if(state==='time'){state='done';say(`You're booked in for your ${T.slot}: ${day}, ${t.toLowerCase().replace(/ \(.*/,'')}. ${B} will text you the day before to confirm. 👍`,['Thanks!'],1000);
+    setTimeout(()=>toast(`New booking from your past-customer campaign: Sarah, ${T.slot}, ${day} (${t.replace(/ \(.*/,'').toLowerCase()}).`),1700);return}
+  if(/that works|remind/.test(s))return say(`Done. I'll check back in with you then. Have a good week!`,[]);
+  if(/call me/.test(s)){say(`I've asked ${B} to give you a ring today.`,[]);setTimeout(()=>toast('Callback request: Sarah wants a call about the offer.'),1500);return}
+  if(/book|yes|yeah|please|go on|interested|sounds good|ok\b|okay/.test(s)){state='day';return say(`Great! I've got a few slots this week. Which day suits you?`,[...DAYS,'Next week'])}
+  if(/how much|price|cost|£|charge|expensive|cheap/.test(s))return say(T.price,MAIN.slice(0,1).concat(MAIN.slice(2,5)));
+  if(/includ|what do you do|what is it|involve|what's in|whats in/.test(s))return say(T.included,['Yes, book me in','How much is it?','Not right now']);
+  if(/area|cover|postcode|come to|near|far|live in/.test(s))return say(`Yes, we cover ${L.area===L.city?'all of '+L.city:L.area+' and across '+L.city}. If you're further out, just tell me your postcode and I'll check.`,['Yes, book me in','How much is it?']);
+  if(/not now|not right now|later|maybe|busy|no thanks|no$/.test(s))return say(`No problem at all. Shall I message you again in a couple of months instead?`,['Yes, that works','No thanks','STOP']);
+  if(/that works|remind/.test(s))return say(`Done. I'll check back in with you then. Have a good week!`,[]);
+  if(/thank|cheers|ta\b|great|perfect/.test(s))return say(`You're welcome! See you soon.`,[]);
+  if(T.problemKw.test(s)){state='day';return say(T.problem,[...DAYS,'Next week'])}
+  if(/who|real person|human|speak to|call/.test(s))return say(`I'm ${B}'s booking assistant. I can ask the owner to call you, or just book you in here. Which would you prefer?`,['Call me please','Yes, book me in']);
+  if(/call me/.test(s)){say(`I've asked ${B} to give you a ring today.`,[]);setTimeout(()=>toast('Callback request: Sarah wants a call about the offer.'),1500);return}
+  return say(`Good question. I'll pass that to ${B} so they can answer you properly. In the meantime, would you like me to hold a slot for you?`,['Yes, book me in','Not right now']);
+}
+$('form').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(!v)return;$('txt').value='';user(v)};
+say(`Hi Sarah 👋 It's ${B}. We ${T.pastJob}, thanks again for using us.\n\n${T.offer}\n\nWant me to save you a slot? (Reply STOP to opt out)`,MAIN,700);
+
+// calculator
+const fmt=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const c=$('c'),r=$('r'),b=$('b'),j=$('j');c.value=600;r.value=10;b.value=40;j.value=T.job;
+function calc(){const msgsN=+c.value,rep=msgsN*r.value/100,jobs=rep*b.value/100;
+  $('vC').textContent=(+c.value).toLocaleString('en-GB');$('vR').textContent=r.value+'%';$('vB').textContent=b.value+'%';$('vJ').textContent=fmt(j.value);
+  $('rev').textContent=fmt(jobs*j.value);$('lMsg').textContent=`${msgsN.toLocaleString('en-GB')} past customers messaged`;
+  $('lRep').textContent=`About ${Math.round(rep)} replies`;$('lJobs').textContent=`About ${Math.round(jobs)} booked jobs`}
+[c,r,b,j].forEach(x=>x.oninput=calc);calc();
+</script>
+</body>
+</html>

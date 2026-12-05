@@ -1,0 +1,7443 @@
+[
+ {
+  "slug": "jandl-landscapes",
+  "business": "J&L Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Hunt's Cross",
+  "phone": "+447940193012",
+  "whatsapp": "447940193012",
+  "rating": 4.8,
+  "review_count": 62,
+  "highlights": [
+   "turns up when they say",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "al-s-landscaping",
+  "business": "Al's Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Speke",
+  "phone": "+447775203864",
+  "whatsapp": "447775203864",
+  "rating": 5.0,
+  "review_count": 61,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "barlow-paving-and-landscaping",
+  "business": "Barlow Paving & Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447729927233",
+  "whatsapp": "447729927233",
+  "rating": 4.9,
+  "review_count": 47,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "infinity-landscaping",
+  "business": "Infinity Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Speke",
+  "phone": "+447388919955",
+  "whatsapp": "447388919955",
+  "rating": 5.0,
+  "review_count": 51,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "js-roofing",
+  "business": "JS Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Tuebrook",
+  "phone": "+447904128995",
+  "whatsapp": "447904128995",
+  "rating": 4.9,
+  "review_count": 44,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "harrison-e-jones-heating",
+  "business": "Harrison E Jones Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Tarbock Green",
+  "phone": "+447523738285",
+  "whatsapp": "447523738285",
+  "rating": 5.0,
+  "review_count": 115,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "orrell-park-heating-solutions",
+  "business": "Orrell Park Heating Solutions",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Litherland",
+  "phone": "+447879942295",
+  "whatsapp": "447879942295",
+  "rating": 5.0,
+  "review_count": 257,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "manchester-landscaping",
+  "business": "Manchester Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Hyde",
+  "phone": "+447575529717",
+  "whatsapp": "447575529717",
+  "rating": 4.8,
+  "review_count": 51,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "kmr-gardens-and-landscapes",
+  "business": "KMR Gardens & Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Fallowfield",
+  "phone": "+447926900922",
+  "whatsapp": "447926900922",
+  "rating": 4.9,
+  "review_count": 50,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "the-lawn-rangers",
+  "business": "The Lawn Rangers",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Didsbury",
+  "phone": "+447475775525",
+  "whatsapp": "447475775525",
+  "rating": 4.8,
+  "review_count": 158,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "capital-landscapes",
+  "business": "Capital Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Droylsden",
+  "phone": "+447716200206",
+  "whatsapp": "447716200206",
+  "rating": 4.9,
+  "review_count": 88,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "manchester-plumbing-and-heating",
+  "business": "Manchester Plumbing and Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Sale",
+  "phone": "+447813836777",
+  "whatsapp": "447813836777",
+  "rating": 5.0,
+  "review_count": 305,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "mcr-heating-and-plumbing",
+  "business": "MCR Heating and Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Didsbury",
+  "phone": "+447398198853",
+  "whatsapp": "447398198853",
+  "rating": 5.0,
+  "review_count": 138,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "j-kelly-gardening-and-landscaping",
+  "business": "J Kelly Gardening and Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Stirchley",
+  "phone": "+447718620226",
+  "whatsapp": "447718620226",
+  "rating": 4.9,
+  "review_count": 113,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "tanda-birmingham-gardeners",
+  "business": "T&A Birmingham Gardeners",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Harborne",
+  "phone": "+447910692673",
+  "whatsapp": "447910692673",
+  "rating": 4.9,
+  "review_count": 44,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "flowers-landscape-gardening",
+  "business": "Flowers Landscape Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Fordbridge",
+  "phone": "+447773503816",
+  "whatsapp": "447773503816",
+  "rating": 4.5,
+  "review_count": 245,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "j-and-son-trees-and-landscapes",
+  "business": "J and Son Trees and Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447899369847",
+  "whatsapp": "447899369847",
+  "rating": 4.9,
+  "review_count": 180,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "cotton-roofing-services",
+  "business": "Cotton Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447811515151",
+  "whatsapp": "447811515151",
+  "rating": 5.0,
+  "review_count": 113,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "elite-roofing-birmingham",
+  "business": "Elite Roofing Birmingham",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447777804498",
+  "whatsapp": "447777804498",
+  "rating": 5.0,
+  "review_count": 20,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "windsor-roofing-solutions",
+  "business": "Windsor Roofing Solutions",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447948893498",
+  "whatsapp": "447948893498",
+  "rating": 4.9,
+  "review_count": 153,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "your-space-innovations",
+  "business": "Your Space Innovations",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Erdington",
+  "phone": "+447932211899",
+  "whatsapp": "447932211899",
+  "rating": 4.9,
+  "review_count": 179,
+  "highlights": [
+   "quick to sort things",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "power-plus-heating",
+  "business": "Power Plus Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447305928834",
+  "whatsapp": "447305928834",
+  "rating": 5.0,
+  "review_count": 419,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "pipe-guys",
+  "business": "Pipe Guys",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Castle Bromwich",
+  "phone": "+447869837241",
+  "whatsapp": "447869837241",
+  "rating": 4.9,
+  "review_count": 488,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "ellis-plumbing-and-heating",
+  "business": "Ellis Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "King's Heath",
+  "phone": "+447854027655",
+  "whatsapp": "447854027655",
+  "rating": 4.9,
+  "review_count": 126,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "little-crosby-landscapes",
+  "business": "Little Crosby Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Little Crosby",
+  "phone": "+447805458267",
+  "whatsapp": "447805458267",
+  "rating": 5.0,
+  "review_count": 9,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "crosby-and-waterloo-gardening",
+  "business": "Crosby and Waterloo Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447760125461",
+  "whatsapp": "447760125461",
+  "rating": 5.0,
+  "review_count": 3,
+  "highlights": [
+   "leaves everything spotless",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "north-liverpool-garden-services",
+  "business": "North Liverpool Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Bootle",
+  "phone": "+447908572336",
+  "whatsapp": "447908572336",
+  "rating": 5.0,
+  "review_count": 36,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "aspire-landscapes",
+  "business": "Aspire Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447703693246",
+  "whatsapp": "447703693246",
+  "rating": 5.0,
+  "review_count": 19,
+  "highlights": [
+   "properly professional",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "m-walsh-roofing",
+  "business": "M Walsh Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447738051371",
+  "whatsapp": "447738051371",
+  "rating": 4.5,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "all-round-property-repair-and-maintenance",
+  "business": "All-Round Property Repair & Maintenance",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Walton",
+  "phone": "+447722088017",
+  "whatsapp": "447722088017",
+  "rating": 5.0,
+  "review_count": 4,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "woolton-plumbing-and-heating",
+  "business": "Woolton Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Wavertree",
+  "phone": "+447888621700",
+  "whatsapp": "447888621700",
+  "rating": 5.0,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "dfb-heating-and-energy",
+  "business": "DFB Heating and Energy",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447516092282",
+  "whatsapp": "447516092282",
+  "rating": 4.9,
+  "review_count": 158,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "feel-the-heat",
+  "business": "Feel The Heat",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Tuebrook",
+  "phone": "+447456644666",
+  "whatsapp": "447456644666",
+  "rating": 5.0,
+  "review_count": 185,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "liverpool-gas-solutions",
+  "business": "Liverpool Gas Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447957532274",
+  "whatsapp": "447957532274",
+  "rating": 5.0,
+  "review_count": 92,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "response-boiler-repair",
+  "business": "Response Boiler Repair",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447856297070",
+  "whatsapp": "447856297070",
+  "rating": 4.9,
+  "review_count": 174,
+  "highlights": [
+   "properly professional",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "evergreen-landscaping",
+  "business": "Evergreen Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Marple Bridge",
+  "phone": "+447791833143",
+  "whatsapp": "447791833143",
+  "rating": 4.6,
+  "review_count": 41,
+  "highlights": [
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "bennett-landscapes",
+  "business": "Bennett Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Stockport",
+  "phone": "+447974318691",
+  "whatsapp": "447974318691",
+  "rating": 4.9,
+  "review_count": 23,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "rf-landscape-mcr",
+  "business": "RF Landscape MCR",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Salford",
+  "phone": "+447572266617",
+  "whatsapp": "447572266617",
+  "rating": 5.0,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "stockport-and-tameside-grounds-maintenance",
+  "business": "Stockport & Tameside Grounds Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Audenshaw",
+  "phone": "+447947599339",
+  "whatsapp": "447947599339",
+  "rating": 4.9,
+  "review_count": 65,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "all-weather-roofing-solutions",
+  "business": "All Weather Roofing Solutions",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Salford",
+  "phone": "+447983689584",
+  "whatsapp": "447983689584",
+  "rating": 5.0,
+  "review_count": 7,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "rapid-heating-and-plumbing",
+  "business": "Rapid Heating & Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Reddish",
+  "phone": "+447863802078",
+  "whatsapp": "447863802078",
+  "rating": 4.9,
+  "review_count": 206,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "chris-harvey-plumbing-and-heating",
+  "business": "Chris Harvey Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Stockport",
+  "phone": "+447725126271",
+  "whatsapp": "447725126271",
+  "rating": 4.6,
+  "review_count": 18,
+  "highlights": [
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "dan-evans-heating",
+  "business": "Dan Evans Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Cheadle Hulme",
+  "phone": "+447938421060",
+  "whatsapp": "447938421060",
+  "rating": 5.0,
+  "review_count": 11,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "solihull-gardening-and-landscaping",
+  "business": "Solihull Gardening & Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Shirley",
+  "phone": "+447456448151",
+  "whatsapp": "447456448151",
+  "rating": 4.7,
+  "review_count": 65,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "plan-it-landscapes",
+  "business": "Plan-It Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447717166577",
+  "whatsapp": "447717166577",
+  "rating": 5.0,
+  "review_count": 16,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "verde-garden-services",
+  "business": "Verde Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447500448455",
+  "whatsapp": "447500448455",
+  "rating": 5.0,
+  "review_count": 45,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "flawless-developments",
+  "business": "Flawless Developments",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447910044217",
+  "whatsapp": "447910044217",
+  "rating": 5.0,
+  "review_count": 35,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "kings-heath-roofing",
+  "business": "Kings Heath Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Rubery",
+  "phone": "+447894104612",
+  "whatsapp": "447894104612",
+  "rating": 4.8,
+  "review_count": 16,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "j-taylor-roofing-and-building",
+  "business": "J Taylor Roofing & Building",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447786624666",
+  "whatsapp": "447786624666",
+  "rating": 5.0,
+  "review_count": 16,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "warmsafe-solutions",
+  "business": "Warmsafe Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447446990128",
+  "whatsapp": "447446990128",
+  "rating": 4.7,
+  "review_count": 90,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "landb-plumbing-and-heating",
+  "business": "L&B Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Oldbury",
+  "phone": "+447710713090",
+  "whatsapp": "447710713090",
+  "rating": 5.0,
+  "review_count": 47,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "north-landscaping-and-fencing",
+  "business": "North Landscaping & Fencing",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Oldham",
+  "phone": "+447894900233",
+  "whatsapp": "447894900233",
+  "rating": 5.0,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "fairway-landscapes-and-groundwork",
+  "business": "Fairway Landscapes and Groundwork",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Royton",
+  "phone": "+447584659751",
+  "whatsapp": "447584659751",
+  "rating": 5.0,
+  "review_count": 50,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "supreme-landscapes",
+  "business": "Supreme Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Chadderton",
+  "phone": "+447486503752",
+  "whatsapp": "447486503752",
+  "rating": 5.0,
+  "review_count": 76,
+  "highlights": [
+   "properly professional",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "tcb-garden-and-grounds-maintenance",
+  "business": "TCB Garden and Grounds Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Shaw",
+  "phone": "+447853185824",
+  "whatsapp": "447853185824",
+  "rating": 4.9,
+  "review_count": 42,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "m-franklin-gardening",
+  "business": "M Franklin Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Oldham",
+  "phone": "+447949009130",
+  "whatsapp": "447949009130",
+  "rating": 4.9,
+  "review_count": 58,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "heatsave-services",
+  "business": "Heatsave Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447551640221",
+  "whatsapp": "447551640221",
+  "rating": 5,
+  "review_count": 481,
+  "highlights": [
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": "https://heatsaveservices.co.uk/"
+ },
+ {
+  "slug": "nasa-gas-plumbing-and-heating-services",
+  "business": "Nasa Gas Plumbing & Heating Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447584812770",
+  "whatsapp": "447584812770",
+  "rating": 5,
+  "review_count": 481,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.nasaplumbing.co.uk/"
+ },
+ {
+  "slug": "siteworks-property-services",
+  "business": "SiteWorks Property Services",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447930131278",
+  "whatsapp": "447930131278",
+  "rating": 4.9,
+  "review_count": 499,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://cleancutsmcr.co.uk/"
+ },
+ {
+  "slug": "petes-heating-services",
+  "business": "Petes Heating Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447956360942",
+  "whatsapp": "447956360942",
+  "rating": 5,
+  "review_count": 415,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://peteheatingserviceltd.co.uk/"
+ },
+ {
+  "slug": "smartech-gas",
+  "business": "Smartech Gas",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447766303259",
+  "whatsapp": "447766303259",
+  "rating": 5,
+  "review_count": 365,
+  "highlights": [
+   "leaves everything spotless",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.smartechgas.co.uk/"
+ },
+ {
+  "slug": "a-ford-plumbing",
+  "business": "A Ford Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447974546775",
+  "whatsapp": "447974546775",
+  "rating": 5,
+  "review_count": 295,
+  "highlights": [
+   "quick to sort things",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.afordplumbing.co.uk/"
+ },
+ {
+  "slug": "peacock-heating-and-cooling",
+  "business": "Peacock Heating and Cooling",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447720004020",
+  "whatsapp": "447720004020",
+  "rating": 5,
+  "review_count": 284,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.peacockheating.co.uk/"
+ },
+ {
+  "slug": "solla-heating-solutions",
+  "business": "Solla Heating Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447541803064",
+  "whatsapp": "447541803064",
+  "rating": 5,
+  "review_count": 281,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.sollaheating.co.uk/"
+ },
+ {
+  "slug": "harrys-roofing-wirral",
+  "business": "Harrys Roofing Wirral",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447902390369",
+  "whatsapp": "447902390369",
+  "rating": 4.7,
+  "review_count": 348,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.wirral-roofers.com/"
+ },
+ {
+  "slug": "nk-gas-service-and-repairs",
+  "business": "NK Gas Service & Repairs",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447404922458",
+  "whatsapp": "447404922458",
+  "rating": 5,
+  "review_count": 242,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://nkgasservice.co.uk/"
+ },
+ {
+  "slug": "kang-heating-and-plumbing",
+  "business": "Kang Heating & Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447424523591",
+  "whatsapp": "447424523591",
+  "rating": 4.8,
+  "review_count": 302,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.kangheatingplumbing.com/"
+ },
+ {
+  "slug": "tpm-roofing",
+  "business": "TPM Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447517665022",
+  "whatsapp": "447517665022",
+  "rating": 4.9,
+  "review_count": 251,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.tpmroofing.com/"
+ },
+ {
+  "slug": "a-and-m-plumbing-and-heating",
+  "business": "A & M Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447903856087",
+  "whatsapp": "447903856087",
+  "rating": 5,
+  "review_count": 219,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.amplumber.co.uk/"
+ },
+ {
+  "slug": "plumb-on-services",
+  "business": "Plumb-On Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447810793185",
+  "whatsapp": "447810793185",
+  "rating": 5,
+  "review_count": 212,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://www.plumbon.co.uk/"
+ },
+ {
+  "slug": "karl-fischer-garden-grounds-and-tree-maintenance",
+  "business": "Karl Fischer Garden Grounds & Tree Maintenance",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447711890490",
+  "whatsapp": "447711890490",
+  "rating": 5,
+  "review_count": 211,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.karlfischer.co.uk/"
+ },
+ {
+  "slug": "i-fix-gas-and-heating",
+  "business": "I-Fix Gas & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447598278491",
+  "whatsapp": "447598278491",
+  "rating": 5,
+  "review_count": 205,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.ifixgas.co.uk/"
+ },
+ {
+  "slug": "bings-roofing",
+  "business": "Bings Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447477963710",
+  "whatsapp": "447477963710",
+  "rating": 5,
+  "review_count": 201,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://bingsroofing.com/"
+ },
+ {
+  "slug": "matt-s-lawn-mowing",
+  "business": "Matt’s Lawn Mowing",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447999292817",
+  "whatsapp": "447999292817",
+  "rating": 4.9,
+  "review_count": 219,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.mattslawnmowing.co.uk/"
+ },
+ {
+  "slug": "andy-thorne-fencing-and-landscaping",
+  "business": "Andy Thorne Fencing And Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447976904544",
+  "whatsapp": "447976904544",
+  "rating": 4.9,
+  "review_count": 218,
+  "highlights": [
+   "turns up when they say",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.andythorne.co.uk/"
+ },
+ {
+  "slug": "mh-heating-solutions",
+  "business": "MH Heating Solutions",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447974328740",
+  "whatsapp": "447974328740",
+  "rating": 4.9,
+  "review_count": 215,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://mhheatingsolutions.co.uk/"
+ },
+ {
+  "slug": "now-plumbing",
+  "business": "Now Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447539544095",
+  "whatsapp": "447539544095",
+  "rating": 5,
+  "review_count": 191,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "https://nowplumb.co.uk/"
+ },
+ {
+  "slug": "sc-plumbing-and-heating",
+  "business": "SC Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447456937237",
+  "whatsapp": "447456937237",
+  "rating": 5,
+  "review_count": 188,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.sc-plumbingandheating.co.uk/"
+ },
+ {
+  "slug": "taylor-roofing",
+  "business": "Taylor Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447402926246",
+  "whatsapp": "447402926246",
+  "rating": 4.9,
+  "review_count": 209,
+  "highlights": [
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "mere-green-gas-and-plumbing",
+  "business": "Mere Green Gas and Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447885687352",
+  "whatsapp": "447885687352",
+  "rating": 5,
+  "review_count": 185,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.meregreengasandplumbing.co.uk/"
+ },
+ {
+  "slug": "birmingham-boiler-repairs",
+  "business": "Birmingham Boiler Repairs",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447807776411",
+  "whatsapp": "447807776411",
+  "rating": 4.8,
+  "review_count": 225,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://www.birminghamboilerrepairs.uk/"
+ },
+ {
+  "slug": "boiler-medic",
+  "business": "Boiler Medic",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447908221199",
+  "whatsapp": "447908221199",
+  "rating": 5,
+  "review_count": 179,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "gas-safety-manchester",
+  "business": "Gas Safety Manchester",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447546245568",
+  "whatsapp": "447546245568",
+  "rating": 4.9,
+  "review_count": 196,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://gassafetymanchester.co.uk/"
+ },
+ {
+  "slug": "cs-fencing-and-driveways",
+  "business": "CS Fencing and driveways",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447546015179",
+  "whatsapp": "447546015179",
+  "rating": 4.9,
+  "review_count": 189,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.csfencinganddriveways.com/"
+ },
+ {
+  "slug": "weplumb247",
+  "business": "WePlumb247",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447956727247",
+  "whatsapp": "447956727247",
+  "rating": 4.9,
+  "review_count": 188,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://weplumb247.co.uk/"
+ },
+ {
+  "slug": "l17-plumbing-and-heating-services",
+  "business": "L17 Plumbing and Heating Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447714517805",
+  "whatsapp": "447714517805",
+  "rating": 4.9,
+  "review_count": 182,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "mastergas-heating-services",
+  "business": "MasterGas Heating Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447700166944",
+  "whatsapp": "447700166944",
+  "rating": 4.9,
+  "review_count": 167,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://www.mastergasheating.co.uk/"
+ },
+ {
+  "slug": "evolution-roofing-evo-roofing-limited",
+  "business": "Evolution Roofing (evo Roofing Limited)",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447394226502",
+  "whatsapp": "447394226502",
+  "rating": 4.9,
+  "review_count": 158,
+  "highlights": [
+   "turns up when they say",
+   "quick to sort things"
+  ],
+  "website": "https://www.evolutionroofing.co.uk/"
+ },
+ {
+  "slug": "ideal-plumbing-services",
+  "business": "Ideal Plumbing Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447440753962",
+  "whatsapp": "447440753962",
+  "rating": 4.9,
+  "review_count": 157,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.idealplumbingservices.co.uk/"
+ },
+ {
+  "slug": "hockings-plumbing-and-heating-service",
+  "business": "Hockings Plumbing and Heating Service",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447772623824",
+  "whatsapp": "447772623824",
+  "rating": 5,
+  "review_count": 137,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://www.plumbersbury.co.uk/"
+ },
+ {
+  "slug": "touchwood-plumbing-and-heating-services",
+  "business": "Touchwood Plumbing & Heating Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447970048824",
+  "whatsapp": "447970048824",
+  "rating": 4.9,
+  "review_count": 150,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "koni-gas-home-services",
+  "business": "KoNi Gas Home Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447791375417",
+  "whatsapp": "447791375417",
+  "rating": 5,
+  "review_count": 133,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://konigashomeservices.co.uk/"
+ },
+ {
+  "slug": "greenscape-gardeners",
+  "business": "Greenscape Gardeners",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447415578578",
+  "whatsapp": "447415578578",
+  "rating": 5,
+  "review_count": 126,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://greenscape-gardeners.co.uk/"
+ },
+ {
+  "slug": "wirral-gas-fitters",
+  "business": "Wirral Gas Fitters",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447818189162",
+  "whatsapp": "447818189162",
+  "rating": 4.9,
+  "review_count": 137,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.wirralgasfitters.co.uk/"
+ },
+ {
+  "slug": "react-roofing-services",
+  "business": "React Roofing Services",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Dickens Heath",
+  "phone": "+447922230477",
+  "whatsapp": "447922230477",
+  "rating": 4.9,
+  "review_count": 136,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.reactroofingservices.co.uk/"
+ },
+ {
+  "slug": "swainson-gas-services",
+  "business": "Swainson Gas Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447442536165",
+  "whatsapp": "447442536165",
+  "rating": 5,
+  "review_count": 123,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.swainsongas.co.uk/"
+ },
+ {
+  "slug": "safeguard-roofing",
+  "business": "Safeguard Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447759852170",
+  "whatsapp": "447759852170",
+  "rating": 5,
+  "review_count": 122,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://landingsite.ai/"
+ },
+ {
+  "slug": "wirral-plumbers-0242",
+  "business": "Wirral Plumbers",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447974090242",
+  "whatsapp": "447974090242",
+  "rating": 4.8,
+  "review_count": 149,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.rwsparksandpipes.co.uk/"
+ },
+ {
+  "slug": "just-property-care",
+  "business": "Just Property Care",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Northenden",
+  "phone": "+447742645753",
+  "whatsapp": "447742645753",
+  "rating": 4.9,
+  "review_count": 132,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://roofrepairslocal.co.uk/"
+ },
+ {
+  "slug": "proud-gardens-design-and-build",
+  "business": "Proud Gardens Design & Build",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447534410242",
+  "whatsapp": "447534410242",
+  "rating": 4.9,
+  "review_count": 131,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "https://www.proudgardens.co.uk/"
+ },
+ {
+  "slug": "d-w-heating-and-plumbing",
+  "business": "D.W. Heating & Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447964528556",
+  "whatsapp": "447964528556",
+  "rating": 5,
+  "review_count": 112,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "gasgo",
+  "business": "Gasgo",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447908441770",
+  "whatsapp": "447908441770",
+  "rating": 5,
+  "review_count": 110,
+  "highlights": [
+   "properly professional",
+   "honest advice"
+  ],
+  "website": "http://www.gasgocentralheating.co.uk/"
+ },
+ {
+  "slug": "royal-plumbing-and-heating",
+  "business": "Royal Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447986483182",
+  "whatsapp": "447986483182",
+  "rating": 5,
+  "review_count": 105,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://business.google.com/site/l/12174368714464357612?hl=en"
+ },
+ {
+  "slug": "abernethy-arb-and-landscapes",
+  "business": "Abernethy Arb and Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447754347963",
+  "whatsapp": "447754347963",
+  "rating": 4.9,
+  "review_count": 112,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.abernethyarb.co.uk/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=3961947526734732333"
+ },
+ {
+  "slug": "globe-gas-and-plumbing",
+  "business": "Globe Gas and Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447894552610",
+  "whatsapp": "447894552610",
+  "rating": 5,
+  "review_count": 100,
+  "highlights": [
+   "friendly to deal with"
+  ],
+  "website": "https://globegas.co.uk/"
+ },
+ {
+  "slug": "m34-gas",
+  "business": "M34 Gas",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447306087820",
+  "whatsapp": "447306087820",
+  "rating": 5,
+  "review_count": 99,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.m34gas.co.uk/"
+ },
+ {
+  "slug": "gas-guard-boiler-repairs",
+  "business": "Gas Guard boiler repairs",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447877200059",
+  "whatsapp": "447877200059",
+  "rating": 5,
+  "review_count": 99,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://www.boilerrepairssolihull.com/"
+ },
+ {
+  "slug": "brr-roofing-roof-repairs-bury",
+  "business": "BRR Roofing Roof Repairs Bury",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Whitefield",
+  "phone": "+447446775041",
+  "whatsapp": "447446775041",
+  "rating": 4.8,
+  "review_count": 115,
+  "highlights": [
+   "turns up when they say"
+  ],
+  "website": "http://brrroofing.co.uk/"
+ },
+ {
+  "slug": "matt4gas",
+  "business": "Matt4Gas",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447816016682",
+  "whatsapp": "447816016682",
+  "rating": 5,
+  "review_count": 94,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://matt4gas.co.uk/"
+ },
+ {
+  "slug": "sae-gas-and-heating-services",
+  "business": "SAE gas and heating services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447773103849",
+  "whatsapp": "447773103849",
+  "rating": 5,
+  "review_count": 92,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "srh-domestic-and-leisure",
+  "business": "SRH Domestic & Leisure",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447469825047",
+  "whatsapp": "447469825047",
+  "rating": 5,
+  "review_count": 92,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.facebook.com/SRH-Domestic-Gas-Services-105250594226302/"
+ },
+ {
+  "slug": "aspire-garden-services",
+  "business": "Aspire Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447877314009",
+  "whatsapp": "447877314009",
+  "rating": 4.8,
+  "review_count": 108,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.aspiregardenservices.co.uk/"
+ },
+ {
+  "slug": "summit-plumbing-and-heating",
+  "business": "Summit Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447908045029",
+  "whatsapp": "447908045029",
+  "rating": 4.9,
+  "review_count": 98,
+  "highlights": [
+   "leaves everything spotless",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://summitplumbingandheating.co.uk/"
+ },
+ {
+  "slug": "ape-heating",
+  "business": "APE Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447875378461",
+  "whatsapp": "447875378461",
+  "rating": 5,
+  "review_count": 89,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://apeheating.co.uk/?utm_source=google&utm_medium=local&utm_campaign=1&utm_content=primary"
+ },
+ {
+  "slug": "kirkby-plumbing",
+  "business": "Kirkby plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447809830683",
+  "whatsapp": "447809830683",
+  "rating": 4.9,
+  "review_count": 97,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.kirkbyplumbing.com/"
+ },
+ {
+  "slug": "ridgepoint-roofing",
+  "business": "Ridgepoint Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447533289335",
+  "whatsapp": "447533289335",
+  "rating": 4.9,
+  "review_count": 96,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://www.ridgepointroofing.co.uk/"
+ },
+ {
+  "slug": "p-j-todd-garden-services",
+  "business": "P J Todd Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447973824956",
+  "whatsapp": "447973824956",
+  "rating": 4.9,
+  "review_count": 95,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.pjtodd.co.uk/"
+ },
+ {
+  "slug": "gerrards-roofing-services",
+  "business": "Gerrards Roofing Services",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447743960402",
+  "whatsapp": "447743960402",
+  "rating": 4.7,
+  "review_count": 115,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://gerrardsroofingservicesltd.co.uk/"
+ },
+ {
+  "slug": "o-brien-plumbing-and-heating",
+  "business": "O’Brien Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447867487145",
+  "whatsapp": "447867487145",
+  "rating": 5,
+  "review_count": 86,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.obrienplumbingheating.co.uk/"
+ },
+ {
+  "slug": "wirral-plumbers-5493",
+  "business": "Wirral Plumbers",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Bebington",
+  "phone": "+447580395493",
+  "whatsapp": "447580395493",
+  "rating": 4.9,
+  "review_count": 94,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.wirralplumbers.com/"
+ },
+ {
+  "slug": "skk-gas-and-heating",
+  "business": "SKK Gas & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447877877676",
+  "whatsapp": "447877877676",
+  "rating": 4.9,
+  "review_count": 94,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.instagram.com/skkgasheating?igsh=cTllZDdmczE4dnVi&utm_source=qrI%E2%80%99m"
+ },
+ {
+  "slug": "northwest-roofing-and-guttering",
+  "business": "Northwest Roofing & Guttering",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447918390617",
+  "whatsapp": "447918390617",
+  "rating": 4.8,
+  "review_count": 101,
+  "highlights": [
+   "leaves everything spotless",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.northwestroofingandguttering.co.uk/"
+ },
+ {
+  "slug": "g-a-slater-boiler-and-heating-installations",
+  "business": "G.A.SLATER boiler and heating installations",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447792968376",
+  "whatsapp": "447792968376",
+  "rating": 5,
+  "review_count": 81,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.gaslaterboilers.co.uk/"
+ },
+ {
+  "slug": "teddy-rose-landscaping",
+  "business": "Teddy Rose Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447590428479",
+  "whatsapp": "447590428479",
+  "rating": 4.9,
+  "review_count": 88,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.teddyroselandscaping.com/"
+ },
+ {
+  "slug": "your-plumbing-services",
+  "business": "Your plumbing services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447853751794",
+  "whatsapp": "447853751794",
+  "rating": 4.8,
+  "review_count": 96,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.yourplumbingservices.co.uk/"
+ },
+ {
+  "slug": "blu-plumbing",
+  "business": "BLU Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447475056553",
+  "whatsapp": "447475056553",
+  "rating": 4.9,
+  "review_count": 87,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.bluplumbing.co.uk/"
+ },
+ {
+  "slug": "groomed-exteriors",
+  "business": "Groomed Exteriors",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Rubery",
+  "phone": "+447876542408",
+  "whatsapp": "447876542408",
+  "rating": 5,
+  "review_count": 78,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.groomedexteriors.co.uk/"
+ },
+ {
+  "slug": "property-services-4-manchester",
+  "business": "Property Services 4 Manchester",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447482314592",
+  "whatsapp": "447482314592",
+  "rating": 5,
+  "review_count": 78,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://ps4manchester.co.uk/"
+ },
+ {
+  "slug": "jld-gas-and-renewables",
+  "business": "JLD Gas & Renewables",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447725474531",
+  "whatsapp": "447725474531",
+  "rating": 5,
+  "review_count": 78,
+  "highlights": [
+   "properly professional"
+  ],
+  "website": "https://jldgasandrenewables.co.uk/"
+ },
+ {
+  "slug": "collins-gas-and-heating",
+  "business": "Collins Gas & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Agecroft",
+  "phone": "+447828583258",
+  "whatsapp": "447828583258",
+  "rating": 5,
+  "review_count": 78,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.collinsgasandheating.co.uk/"
+ },
+ {
+  "slug": "lloyd-plumbing",
+  "business": "Lloyd Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447402196376",
+  "whatsapp": "447402196376",
+  "rating": 4.8,
+  "review_count": 93,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://www.lloydplumbing.co.uk/"
+ },
+ {
+  "slug": "pgs-gas-and-heating-solutions",
+  "business": "PGS Gas & Heating Solutions",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447703371143",
+  "whatsapp": "447703371143",
+  "rating": 4.9,
+  "review_count": 81,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.facebook.com/PGS-Gas-Heating-Solutions-102195974547095/"
+ },
+ {
+  "slug": "bury-gas",
+  "business": "Bury Gas",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447484658146",
+  "whatsapp": "447484658146",
+  "rating": 5,
+  "review_count": 73,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": null
+ },
+ {
+  "slug": "total-care-grounds-maintenance",
+  "business": "Total Care Grounds Maintenance",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447862700995",
+  "whatsapp": "447862700995",
+  "rating": 5,
+  "review_count": 72,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.totalcaregrounds.co.uk/"
+ },
+ {
+  "slug": "jby-roofing",
+  "business": "JBY Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447585089327",
+  "whatsapp": "447585089327",
+  "rating": 4.9,
+  "review_count": 78,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://jbyroofing.co.uk/"
+ },
+ {
+  "slug": "mark-seeney-roofing-services",
+  "business": "Mark Seeney Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447863119298",
+  "whatsapp": "447863119298",
+  "rating": 4.9,
+  "review_count": 78,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://g.page/mark-seeney-roofing-services"
+ },
+ {
+  "slug": "heatingnplumbing4u",
+  "business": "HeatingnPlumbing4u",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447792699631",
+  "whatsapp": "447792699631",
+  "rating": 5,
+  "review_count": 71,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.heatingnplumbing4u.co.uk/"
+ },
+ {
+  "slug": "royal-blue-heating-and-plumbing",
+  "business": "Royal Blue Heating & Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447809488635",
+  "whatsapp": "447809488635",
+  "rating": 5,
+  "review_count": 71,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://www.royalblueheating.com/"
+ },
+ {
+  "slug": "gas-serve-north-west",
+  "business": "Gas Serve North West",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Eastham",
+  "phone": "+447976765760",
+  "whatsapp": "447976765760",
+  "rating": 4.9,
+  "review_count": 77,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://gasservenw.co.uk/"
+ },
+ {
+  "slug": "handyman-service-solihull",
+  "business": "Handyman Service Solihull",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447575001043",
+  "whatsapp": "447575001043",
+  "rating": 5,
+  "review_count": 69,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://handymansolihull.com/?utm_source=gmb&utm_medium=referral"
+ },
+ {
+  "slug": "rw-heating-and-repairs",
+  "business": "RW Heating & Repairs",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447590892128",
+  "whatsapp": "447590892128",
+  "rating": 5,
+  "review_count": 69,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.rwheatingandrepairs.co.uk/"
+ },
+ {
+  "slug": "moseley-roofing",
+  "business": "Moseley Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447831854918",
+  "whatsapp": "447831854918",
+  "rating": 4.9,
+  "review_count": 75,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.moseleyroofing.co.uk/"
+ },
+ {
+  "slug": "nbs-plumbing-and-heating",
+  "business": "NBS Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447507133204",
+  "whatsapp": "447507133204",
+  "rating": 5,
+  "review_count": 68,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.nbsph.co.uk/"
+ },
+ {
+  "slug": "sb-gas-nw",
+  "business": "Sb Gas (Nw)",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447720258662",
+  "whatsapp": "447720258662",
+  "rating": 4.9,
+  "review_count": 74,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "quality-gas-manchester",
+  "business": "Quality Gas Manchester",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Ellenbrook",
+  "phone": "+447792341936",
+  "whatsapp": "447792341936",
+  "rating": 5,
+  "review_count": 67,
+  "highlights": [
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.qualitygasmcr.co.uk/"
+ },
+ {
+  "slug": "eu-gardening-services",
+  "business": "EU Gardening services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447496786474",
+  "whatsapp": "447496786474",
+  "rating": 4.8,
+  "review_count": 80,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "sky-roofing-and-building-manchester",
+  "business": "Sky Roofing And Building Manchester",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Swinton",
+  "phone": "+447414624138",
+  "whatsapp": "447414624138",
+  "rating": 4.9,
+  "review_count": 73,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://skyroofing.uk/"
+ },
+ {
+  "slug": "dis-plumbing-and-heating",
+  "business": "DIS Plumbing AND Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447527874539",
+  "whatsapp": "447527874539",
+  "rating": 5,
+  "review_count": 66,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.displumheat.co.uk/"
+ },
+ {
+  "slug": "dm-roofing",
+  "business": "DM Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447792703612",
+  "whatsapp": "447792703612",
+  "rating": 4.6,
+  "review_count": 95,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.dm4roofingmanchester.co.uk/"
+ },
+ {
+  "slug": "noor-gas",
+  "business": "Noor Gas",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447427435704",
+  "whatsapp": "447427435704",
+  "rating": 4.9,
+  "review_count": 71,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://noorgasltd.co.uk/"
+ },
+ {
+  "slug": "p-douglas-roofing-and-building",
+  "business": "P Douglas roofing and building",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447910841118",
+  "whatsapp": "447910841118",
+  "rating": 5,
+  "review_count": 65,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://pdouglasroofingandbuilding.uk/"
+ },
+ {
+  "slug": "old-swan-gas-services",
+  "business": "Old Swan Gas Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447914022477",
+  "whatsapp": "447914022477",
+  "rating": 5,
+  "review_count": 65,
+  "highlights": [
+   "turns up when they say",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://oldswangasservices.com/?utm_source=gmb&utm_medium=referral"
+ },
+ {
+  "slug": "gas-tight-northwest",
+  "business": "Gas Tight Northwest",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447469001389",
+  "whatsapp": "447469001389",
+  "rating": 5,
+  "review_count": 65,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://gastightnorthwest.co.uk/"
+ },
+ {
+  "slug": "rkl-plumbing-and-heating",
+  "business": "RKL Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447871850469",
+  "whatsapp": "447871850469",
+  "rating": 4.9,
+  "review_count": 70,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.rklheating.co.uk/"
+ },
+ {
+  "slug": "w-a-r-m-f-heating-and-plumbing",
+  "business": "W.a.r.m.f Heating & Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447944800072",
+  "whatsapp": "447944800072",
+  "rating": 4.7,
+  "review_count": 84,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.cityplumbing.co.uk/"
+ },
+ {
+  "slug": "wirral-roofers",
+  "business": "Wirral Roofers",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447700169288",
+  "whatsapp": "447700169288",
+  "rating": 5,
+  "review_count": 64,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.wirralroofers.uk/"
+ },
+ {
+  "slug": "high-peak-landscape-and-design",
+  "business": "High Peak Landscape & Design",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447488317781",
+  "whatsapp": "447488317781",
+  "rating": 5,
+  "review_count": 63,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "https://highpeaklandscapedesign.co.uk/"
+ },
+ {
+  "slug": "gardens-of-eden",
+  "business": "Gardens Of Eden",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447950150785",
+  "whatsapp": "447950150785",
+  "rating": 5,
+  "review_count": 62,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://gardensofedenlandscaping.co.uk/"
+ },
+ {
+  "slug": "matt-plumbing-and-heating",
+  "business": "Matt Plumbing and Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447576595048",
+  "whatsapp": "447576595048",
+  "rating": 4.7,
+  "review_count": 81,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "https://mattplumbingandheating.co.uk/"
+ },
+ {
+  "slug": "ignite-heating-north-west",
+  "business": "Ignite Heating North West",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447845061498",
+  "whatsapp": "447845061498",
+  "rating": 5,
+  "review_count": 61,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.igniteheating.co.uk/"
+ },
+ {
+  "slug": "manchester-roofing-repairs",
+  "business": "Manchester roofing repairs",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447464975671",
+  "whatsapp": "447464975671",
+  "rating": 5,
+  "review_count": 60,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": "http://manchesterroofingrepairsltd.com/"
+ },
+ {
+  "slug": "bebington-gardening-services",
+  "business": "Bebington Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447702380161",
+  "whatsapp": "447702380161",
+  "rating": 5,
+  "review_count": 59,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://bebington-gardening-services.whiteboar1.chatgpt.site/"
+ },
+ {
+  "slug": "manor-vale-plumbing-and-heating-services",
+  "business": "Manor Vale Plumbing And Heating Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447429415639",
+  "whatsapp": "447429415639",
+  "rating": 5,
+  "review_count": 59,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "https://manorvale.co.uk/"
+ },
+ {
+  "slug": "knight-roofing",
+  "business": "Knight Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447935043231",
+  "whatsapp": "447935043231",
+  "rating": 4.8,
+  "review_count": 69,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.checkatrade.com/trades/knightroofingandbuilding"
+ },
+ {
+  "slug": "dandscaping-co-uk",
+  "business": "Dandscaping.co.uk",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447586538279",
+  "whatsapp": "447586538279",
+  "rating": 5,
+  "review_count": 58,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.dandscaping.co.uk/"
+ },
+ {
+  "slug": "heatwave-manchester",
+  "business": "HeatWave Manchester",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447842799477",
+  "whatsapp": "447842799477",
+  "rating": 5,
+  "review_count": 58,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://heatwavemanchester.co.uk/"
+ },
+ {
+  "slug": "watson-west-midlands",
+  "business": "Watson West Midlands",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447510783234",
+  "whatsapp": "447510783234",
+  "rating": 4.9,
+  "review_count": 63,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.watson-builders.co.uk/landscaping-garden-design-wolverhampton-birmingham"
+ },
+ {
+  "slug": "great-outdoors",
+  "business": "Great Outdoors",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447988306677",
+  "whatsapp": "447988306677",
+  "rating": 5,
+  "review_count": 57,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://creatinggreatoutdoors.co.uk/"
+ },
+ {
+  "slug": "ndh-landscaping-design-and-build",
+  "business": "NDH Landscaping Design and Build",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447384693322",
+  "whatsapp": "447384693322",
+  "rating": 5,
+  "review_count": 57,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://ndhlandscaping.co.uk/"
+ },
+ {
+  "slug": "liverpool-heating-solutions",
+  "business": "Liverpool Heating Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447746152770",
+  "whatsapp": "447746152770",
+  "rating": 5,
+  "review_count": 56,
+  "highlights": [
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.liverpoolheatingsolutions.co.uk/"
+ },
+ {
+  "slug": "local-roofers-manchester",
+  "business": "Local Roofers Manchester",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447383411087",
+  "whatsapp": "447383411087",
+  "rating": 5,
+  "review_count": 55,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "https://localroofersmanchesterltd.co.uk/"
+ },
+ {
+  "slug": "swp-garden-maintenance",
+  "business": "SWP Garden Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447543889451",
+  "whatsapp": "447543889451",
+  "rating": 5,
+  "review_count": 54,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://swpgardening.co.uk/"
+ },
+ {
+  "slug": "jons-landscape-gardening-services",
+  "business": "Jons Landscape Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Field Walk",
+  "phone": "+447931149359",
+  "whatsapp": "447931149359",
+  "rating": 4.7,
+  "review_count": 70,
+  "highlights": [
+   "leaves everything spotless",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.jonsgardeningservices.co.uk/"
+ },
+ {
+  "slug": "merseyside-discount-heating",
+  "business": "Merseyside Discount Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447305667855",
+  "whatsapp": "447305667855",
+  "rating": 4.9,
+  "review_count": 58,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.merseysidediscountheating.co.uk/"
+ },
+ {
+  "slug": "bespoke-outdoor-spaces",
+  "business": "Bespoke Outdoor Spaces",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447904365447",
+  "whatsapp": "447904365447",
+  "rating": 5,
+  "review_count": 53,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": "http://www.bespokeoutdoorspaces.com/"
+ },
+ {
+  "slug": "ph-plumbing-and-heating",
+  "business": "PH Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Greater",
+  "phone": "+447941509951",
+  "whatsapp": "447941509951",
+  "rating": 5,
+  "review_count": 53,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.phplumbing.co.uk/contact-us/"
+ },
+ {
+  "slug": "hudd-roofing-and-developments",
+  "business": "Hudd Roofing & Developments",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447971201143",
+  "whatsapp": "447971201143",
+  "rating": 5,
+  "review_count": 52,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "able-gas-and-heating",
+  "business": "Able Gas & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447973325359",
+  "whatsapp": "447973325359",
+  "rating": 5,
+  "review_count": 52,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://aghl.co.uk/"
+ },
+ {
+  "slug": "solihull-gas-and-heating-solutions",
+  "business": "Solihull Gas and Heating Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447949310321",
+  "whatsapp": "447949310321",
+  "rating": 5,
+  "review_count": 52,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": "https://sghs.co.uk/"
+ },
+ {
+  "slug": "j-avery-plumbing-and-heating",
+  "business": "J.Avery Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447931174886",
+  "whatsapp": "447931174886",
+  "rating": 5,
+  "review_count": 52,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://www.javeryplumbing.co.uk/"
+ },
+ {
+  "slug": "raven-roofing-and-cladding",
+  "business": "Raven Roofing & Cladding",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447503994983",
+  "whatsapp": "447503994983",
+  "rating": 4.9,
+  "review_count": 56,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "honest advice"
+  ],
+  "website": "https://www.ravenroofing.co.uk/"
+ },
+ {
+  "slug": "r-evans-roofing-specialist",
+  "business": "R Evans Roofing Specialist",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447850655692",
+  "whatsapp": "447850655692",
+  "rating": 4.6,
+  "review_count": 73,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "https://www.r-evansroofing.co.uk/"
+ },
+ {
+  "slug": "lancashire-paving-company",
+  "business": "Lancashire Paving Company",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447734215268",
+  "whatsapp": "447734215268",
+  "rating": 5,
+  "review_count": 51,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.lancashirepavingcompany.co.uk/"
+ },
+ {
+  "slug": "the-gasworks",
+  "business": "The GasWorks",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447795295810",
+  "whatsapp": "447795295810",
+  "rating": 5,
+  "review_count": 51,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": "https://www.thegasworks.org.uk/"
+ },
+ {
+  "slug": "birmingham-flat-roofing",
+  "business": "Birmingham Flat Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447596841000",
+  "whatsapp": "447596841000",
+  "rating": 4.8,
+  "review_count": 60,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.birminghamflatroofing.co.uk/"
+ },
+ {
+  "slug": "srb-roofing-and-building",
+  "business": "SRB Roofing & Building",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447986238319",
+  "whatsapp": "447986238319",
+  "rating": 4.9,
+  "review_count": 55,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://srbroofing.com/"
+ },
+ {
+  "slug": "tradeworx-solutions",
+  "business": "Tradeworx Solutions",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447347229518",
+  "whatsapp": "447347229518",
+  "rating": 4.9,
+  "review_count": 55,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": "https://tradeworxsolutionsltd.co.uk/"
+ },
+ {
+  "slug": "cheshire-woodland-driveways-and-landscaping",
+  "business": "Cheshire Woodland Driveways & Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447960888755",
+  "whatsapp": "447960888755",
+  "rating": 5,
+  "review_count": 50,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.cheshirewoodlandlandscaping.co.uk/"
+ },
+ {
+  "slug": "dvsn-plumbing-and-heating",
+  "business": "DVSN Plumbing and Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447568748666",
+  "whatsapp": "447568748666",
+  "rating": 5,
+  "review_count": 50,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "heating-and-plumbing-nationwide",
+  "business": "Heating and Plumbing Nationwide",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447969547382",
+  "whatsapp": "447969547382",
+  "rating": 5,
+  "review_count": 50,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.heatingandplumbingnationwide.co.uk/"
+ },
+ {
+  "slug": "birmingham-s-heating-and-cooling",
+  "business": "Birmingham's Heating & Cooling",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447940753055",
+  "whatsapp": "447940753055",
+  "rating": 5,
+  "review_count": 50,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://birminghamsheatingandcooling.co.uk/?utm_medium=company_profile&utm_source=trustpilot&utm_campaign=domain_click"
+ },
+ {
+  "slug": "j-crews-landscaping-and-gardening-services",
+  "business": "J Crews Landscaping and Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447712622511",
+  "whatsapp": "447712622511",
+  "rating": 4.9,
+  "review_count": 54,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://j-crews-landscaping-and-gardening-services-b5hyg3ak.landingsite.dev/"
+ },
+ {
+  "slug": "sunlight-garden-services",
+  "business": "Sunlight Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447510796808",
+  "whatsapp": "447510796808",
+  "rating": 4.5,
+  "review_count": 77,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.sunlightgardenservices.co.uk/"
+ },
+ {
+  "slug": "dylan-s-heating-and-plumbing",
+  "business": "Dylan’s Heating & Plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447300996002",
+  "whatsapp": "447300996002",
+  "rating": 4.9,
+  "review_count": 53,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.dylansheatingandplumbing.com/"
+ },
+ {
+  "slug": "jrp-roofing-birmingham-and-property-maintenance",
+  "business": "JRP Roofing Birmingham & Property Maintenance",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447391699610",
+  "whatsapp": "447391699610",
+  "rating": 4.8,
+  "review_count": 56,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://jrproofing.co.uk/"
+ },
+ {
+  "slug": "omega-roofing-contractors",
+  "business": "Omega Roofing contractors",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Heswall",
+  "phone": "+447474953382",
+  "whatsapp": "447474953382",
+  "rating": 4.7,
+  "review_count": 61,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://omegaroofingcontractors.co.uk/"
+ },
+ {
+  "slug": "jb-roofing-services",
+  "business": "JB roofing services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447950994887",
+  "whatsapp": "447950994887",
+  "rating": 4.8,
+  "review_count": 55,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.jbroofingservices.com/"
+ },
+ {
+  "slug": "wirral-heating",
+  "business": "Wirral Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Eastham",
+  "phone": "+447756680001",
+  "whatsapp": "447756680001",
+  "rating": 4.9,
+  "review_count": 50,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.wirralheating.com/"
+ },
+ {
+  "slug": "wirral-garden-work",
+  "business": "Wirral Garden Work",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447875744872",
+  "whatsapp": "447875744872",
+  "rating": 5,
+  "review_count": 46,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://wirralgardenwork.co.uk/"
+ },
+ {
+  "slug": "mh-building-and-roofing-services",
+  "business": "MH Building & Roofing Services",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447731828823",
+  "whatsapp": "447731828823",
+  "rating": 5,
+  "review_count": 46,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.mhbuildingandroofingltd.com/"
+ },
+ {
+  "slug": "wirral-plumbing-heating-and-gas",
+  "business": "Wirral Plumbing, Heating & Gas",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Irby",
+  "phone": "+447752692529",
+  "whatsapp": "447752692529",
+  "rating": 4.8,
+  "review_count": 53,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "natural-touch-gardening",
+  "business": "Natural Touch Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447497701672",
+  "whatsapp": "447497701672",
+  "rating": 5,
+  "review_count": 45,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "rob-burgess-heating-and-plumbing-services",
+  "business": "Rob Burgess Heating and Plumbing Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447398974426",
+  "whatsapp": "447398974426",
+  "rating": 5,
+  "review_count": 45,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.rburgess.co.uk/"
+ },
+ {
+  "slug": "bradshaw-landscapes",
+  "business": "Bradshaw Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447753843924",
+  "whatsapp": "447753843924",
+  "rating": 4.9,
+  "review_count": 48,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.bradshawlandscapes.co.uk/"
+ },
+ {
+  "slug": "john-gibbs-and-co",
+  "business": "John Gibbs & Co",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447831292187",
+  "whatsapp": "447831292187",
+  "rating": 4.9,
+  "review_count": 48,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.johngibbsplumbingheating.co.uk/"
+ },
+ {
+  "slug": "maintain-heat",
+  "business": "Maintain-Heat",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Astley",
+  "phone": "+447725029186",
+  "whatsapp": "447725029186",
+  "rating": 5,
+  "review_count": 44,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": "http://www.maintain-heat.co.uk/"
+ },
+ {
+  "slug": "jdc-roofing",
+  "business": "JDC Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447590488064",
+  "whatsapp": "447590488064",
+  "rating": 4.9,
+  "review_count": 47,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.jdcroofingltd.co.uk/"
+ },
+ {
+  "slug": "hughes-garden-maintenance",
+  "business": "Hughes Garden Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447882898739",
+  "whatsapp": "447882898739",
+  "rating": 5,
+  "review_count": 43,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "flotec-plumbing-heating-bathrooms",
+  "business": "Flotec Plumbing Heating Bathrooms",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447768344983",
+  "whatsapp": "447768344983",
+  "rating": 5,
+  "review_count": 43,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.flotecplumbingsolihull.co.uk/"
+ },
+ {
+  "slug": "just-trees",
+  "business": "Just Trees",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447827680228",
+  "whatsapp": "447827680228",
+  "rating": 4.9,
+  "review_count": 46,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "m-d-roofing",
+  "business": "M.D Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447745430635",
+  "whatsapp": "447745430635",
+  "rating": 5,
+  "review_count": 42,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "aandb-roofing-specialists",
+  "business": "A&B Roofing Specialists",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447778869402",
+  "whatsapp": "447778869402",
+  "rating": 5,
+  "review_count": 42,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": "https://abroofingmanchester.co.uk/"
+ },
+ {
+  "slug": "firestone-flat-roofing",
+  "business": "Firestone Flat Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447964704973",
+  "whatsapp": "447964704973",
+  "rating": 4.8,
+  "review_count": 49,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://www.traffordroofers.co.uk/"
+ },
+ {
+  "slug": "griffiths-gas-heating-and-plumbing",
+  "business": "Griffiths Gas Heating & Plumbing",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447715298976",
+  "whatsapp": "447715298976",
+  "rating": 4.8,
+  "review_count": 47,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "lk-property-services",
+  "business": "LK Property services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447715332605",
+  "whatsapp": "447715332605",
+  "rating": 5,
+  "review_count": 39,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://lkgroundsmaintenance.com/"
+ },
+ {
+  "slug": "urban-roof-repairs",
+  "business": "Urban Roof Repairs",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447463841743",
+  "whatsapp": "447463841743",
+  "rating": 5,
+  "review_count": 39,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.urbanroofrepairsltd.co.uk/"
+ },
+ {
+  "slug": "boss-boilers",
+  "business": "Boss Boilers",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447309851098",
+  "whatsapp": "447309851098",
+  "rating": 5,
+  "review_count": 39,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.bossboilers.com/"
+ },
+ {
+  "slug": "city-gas-services-birmingham",
+  "business": "City Gas Services Birmingham",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447866506978",
+  "whatsapp": "447866506978",
+  "rating": 5,
+  "review_count": 39,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://cgsbltd.co.uk/?utm_source=google_profile&utm_campaign=localo&utm_medium=mainlink"
+ },
+ {
+  "slug": "solihull-plumber",
+  "business": "Solihull Plumber",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447855342042",
+  "whatsapp": "447855342042",
+  "rating": 4.6,
+  "review_count": 54,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://emergencyplumbersolihull.co.uk/"
+ },
+ {
+  "slug": "blue-sky-gardens",
+  "business": "Blue Sky Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Strines",
+  "phone": "+447780336365",
+  "whatsapp": "447780336365",
+  "rating": 4.8,
+  "review_count": 45,
+  "highlights": [
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.blueskygardens.co.uk/"
+ },
+ {
+  "slug": "bespoke-garden-designs",
+  "business": "Bespoke Garden Designs",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447805114523",
+  "whatsapp": "447805114523",
+  "rating": 5,
+  "review_count": 38,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.bespokegardendesigns.com/"
+ },
+ {
+  "slug": "rm-thompson",
+  "business": "RM Thompson",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447715618651",
+  "whatsapp": "447715618651",
+  "rating": 5,
+  "review_count": 38,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": "https://rmthompson.co.uk/"
+ },
+ {
+  "slug": "the-roofing-co-nw",
+  "business": "The Roofing Co (NW)",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Romiley",
+  "phone": "+447855190076",
+  "whatsapp": "447855190076",
+  "rating": 5,
+  "review_count": 38,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://roofingnw.co.uk/"
+ },
+ {
+  "slug": "mc-building-services-midlands",
+  "business": "MC Building Services Midlands",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447474292306",
+  "whatsapp": "447474292306",
+  "rating": 5,
+  "review_count": 38,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "mark-heyes-plumbing-and-heating",
+  "business": "Mark Heyes Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447875102028",
+  "whatsapp": "447875102028",
+  "rating": 5,
+  "review_count": 38,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.mhpheating.co.uk/"
+ },
+ {
+  "slug": "gatenby-roofing",
+  "business": "Gatenby Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447834388001",
+  "whatsapp": "447834388001",
+  "rating": 4.9,
+  "review_count": 41,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.gatenbyroofing.co.uk/"
+ },
+ {
+  "slug": "dds-grafters-and-maintenance",
+  "business": "Dds Grafters and Maintenance",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447383543914",
+  "whatsapp": "447383543914",
+  "rating": 4.9,
+  "review_count": 40,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "ivy-s-roofing-and-developments",
+  "business": "Ivy’s Roofing & Developments",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447474460677",
+  "whatsapp": "447474460677",
+  "rating": 4.9,
+  "review_count": 40,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "a1-roofspec",
+  "business": "A1 Roofspec",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447860449698",
+  "whatsapp": "447860449698",
+  "rating": 4.9,
+  "review_count": 40,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.a1roofspec.co.uk/"
+ },
+ {
+  "slug": "premier-roofing-services",
+  "business": "Premier Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447926891781",
+  "whatsapp": "447926891781",
+  "rating": 4.7,
+  "review_count": 47,
+  "highlights": [
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.premierroofingservices.co.uk/"
+ },
+ {
+  "slug": "chm-heating-services",
+  "business": "CHM Heating Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447971131515",
+  "whatsapp": "447971131515",
+  "rating": 5,
+  "review_count": 37,
+  "highlights": [
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "brookbirch-landscapes",
+  "business": "BrookBirch Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447936988725",
+  "whatsapp": "447936988725",
+  "rating": 4.8,
+  "review_count": 43,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "honest advice"
+  ],
+  "website": "http://www.brookbirchlandscapes.co.uk/"
+ },
+ {
+  "slug": "mdk-garden-services",
+  "business": "MDK Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447950980881",
+  "whatsapp": "447950980881",
+  "rating": 4.9,
+  "review_count": 39,
+  "highlights": [
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.mdkgardenservices.co.uk/"
+ },
+ {
+  "slug": "tomlinson-s-landscapes",
+  "business": "Tomlinson's Landscapes",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447763670748",
+  "whatsapp": "447763670748",
+  "rating": 5,
+  "review_count": 36,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.tomlinsonslandscapes.co.uk/"
+ },
+ {
+  "slug": "boiler-group",
+  "business": "Boiler Group",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Reddish",
+  "phone": "+447446907373",
+  "whatsapp": "447446907373",
+  "rating": 5,
+  "review_count": 36,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "https://boilergrouplimited.com/"
+ },
+ {
+  "slug": "plumbing-heating-solutions-midlands",
+  "business": "Plumbing Heating Solutions Midlands",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447864834292",
+  "whatsapp": "447864834292",
+  "rating": 4.9,
+  "review_count": 38,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "sutton-coldfield-roofers",
+  "business": "Sutton Coldfield Roofers",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447490027172",
+  "whatsapp": "447490027172",
+  "rating": 4.8,
+  "review_count": 41,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.suttoncoldfieldroofrepairs.co.uk/"
+ },
+ {
+  "slug": "pave-the-way",
+  "business": "Pave The Way",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447599406136",
+  "whatsapp": "447599406136",
+  "rating": 5,
+  "review_count": 35,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.pavethewayliverpool.co.uk/"
+ },
+ {
+  "slug": "carr-roofing-services",
+  "business": "Carr Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "New Ferry",
+  "phone": "+447546035558",
+  "whatsapp": "447546035558",
+  "rating": 5,
+  "review_count": 34,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://www.carroofing.uk/"
+ },
+ {
+  "slug": "mg-heating",
+  "business": "MG Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447812082525",
+  "whatsapp": "447812082525",
+  "rating": 5,
+  "review_count": 34,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.combirepairs.com/"
+ },
+ {
+  "slug": "lmp-roofing",
+  "business": "LMP Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447432226881",
+  "whatsapp": "447432226881",
+  "rating": 4.8,
+  "review_count": 39,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://lmp-roofing-stockport.co.uk/"
+ },
+ {
+  "slug": "skyline-roofing-and-building",
+  "business": "Skyline roofing and building",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447972756366",
+  "whatsapp": "447972756366",
+  "rating": 4.7,
+  "review_count": 42,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.skylinelimited.co.uk/"
+ },
+ {
+  "slug": "the-roofing-company-wirral",
+  "business": "The Roofing Company Wirral",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447711437367",
+  "whatsapp": "447711437367",
+  "rating": 5,
+  "review_count": 33,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.theroofingcompanywirral.com/"
+ },
+ {
+  "slug": "mark-the-roof-in-kings-heath-birmingham-uk",
+  "business": "Mark The Roof in Kings Heath Birmingham UK",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447976286141",
+  "whatsapp": "447976286141",
+  "rating": 5,
+  "review_count": 33,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "sky-gas",
+  "business": "Sky Gas",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447460508608",
+  "whatsapp": "447460508608",
+  "rating": 5,
+  "review_count": 33,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.skygas.co.uk/"
+ },
+ {
+  "slug": "roscoe-roofing-services",
+  "business": "Roscoe Roofing Services",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447519140139",
+  "whatsapp": "447519140139",
+  "rating": 4.9,
+  "review_count": 35,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "https://instagram.com/roscoeroofingservicesltd"
+ },
+ {
+  "slug": "moorcroft-driveways-and-patios",
+  "business": "Moorcroft Driveways and Patios",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447387730914",
+  "whatsapp": "447387730914",
+  "rating": 5,
+  "review_count": 32,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.moorcroftsdrivewaysandpatios.co.uk/"
+ },
+ {
+  "slug": "high-peak-landscapes",
+  "business": "High Peak Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447984675922",
+  "whatsapp": "447984675922",
+  "rating": 5,
+  "review_count": 32,
+  "highlights": [
+   "friendly to deal with"
+  ],
+  "website": "https://www.highpeaklandscapes.co.uk/"
+ },
+ {
+  "slug": "gas-green-go-boiler-man",
+  "business": "Gas Green Go Boiler Man",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447403204080",
+  "whatsapp": "447403204080",
+  "rating": 5,
+  "review_count": 32,
+  "highlights": [
+   "properly professional",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "crc-crosby-roofing-contractors",
+  "business": "CRC-Crosby Roofing Contractors",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447505187961",
+  "whatsapp": "447505187961",
+  "rating": 4.8,
+  "review_count": 37,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.crccrosbyroofing.co.uk/"
+ },
+ {
+  "slug": "mow-n-go-garden-and-landscape-services",
+  "business": "Mow N Go Garden & Landscape Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447460284744",
+  "whatsapp": "447460284744",
+  "rating": 4.9,
+  "review_count": 34,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://linktr.ee/mowngogardenservices"
+ },
+ {
+  "slug": "rjw-landscaping-service",
+  "business": "RJW Landscaping Service",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447851616296",
+  "whatsapp": "447851616296",
+  "rating": 4.9,
+  "review_count": 34,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://www.rjwlandscaping.co.uk/"
+ },
+ {
+  "slug": "s-tomic-roofing",
+  "business": "S. Tomic Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447521528930",
+  "whatsapp": "447521528930",
+  "rating": 4.9,
+  "review_count": 34,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://stomicroofing.co.uk/"
+ },
+ {
+  "slug": "valhalla-driveways-and-patios",
+  "business": "Valhalla Driveways and Patios",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447377537111",
+  "whatsapp": "447377537111",
+  "rating": 5,
+  "review_count": 31,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://valhalladrivewaysandpatios.co.uk/"
+ },
+ {
+  "slug": "hh-plumbing-and-heating",
+  "business": "HH Plumbing and Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447528638163",
+  "whatsapp": "447528638163",
+  "rating": 5,
+  "review_count": 31,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.streetlyplumber.co.uk/"
+ },
+ {
+  "slug": "ar-roofing-contractors",
+  "business": "AR Roofing Contractors",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447376466599",
+  "whatsapp": "447376466599",
+  "rating": 4.8,
+  "review_count": 35,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "http://www.arroofingcontractors.co.uk/"
+ },
+ {
+  "slug": "s-and-j-building-solutions",
+  "business": "S & J Building Solutions",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447494300004",
+  "whatsapp": "447494300004",
+  "rating": 5,
+  "review_count": 30,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "manchester-heating-services",
+  "business": "Manchester Heating Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447398230231",
+  "whatsapp": "447398230231",
+  "rating": 5,
+  "review_count": 30,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://manchesterheatingservices.co.uk/"
+ },
+ {
+  "slug": "sp-roofing-solutions",
+  "business": "SP Roofing Solutions",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447809747919",
+  "whatsapp": "447809747919",
+  "rating": 4.9,
+  "review_count": 32,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": "https://sproofingsolutions.co.uk/"
+ },
+ {
+  "slug": "sjs-landscaping",
+  "business": "SJS Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447463644581",
+  "whatsapp": "447463644581",
+  "rating": 5,
+  "review_count": 29,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://sjslandscaping.co.uk/"
+ },
+ {
+  "slug": "fireside-gas-heating-ltd",
+  "business": "Fireside Gas Heating Ltd 🔥🔥🔥",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447789862809",
+  "whatsapp": "447789862809",
+  "rating": 5,
+  "review_count": 29,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://firesidegas.co.uk/"
+ },
+ {
+  "slug": "urban-gas-fitters",
+  "business": "Urban Gas Fitters",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447940364835",
+  "whatsapp": "447940364835",
+  "rating": 4.9,
+  "review_count": 31,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.urbangasfitters.com/"
+ },
+ {
+  "slug": "parker-s-garden-maintenance",
+  "business": "Parker's garden maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447889453136",
+  "whatsapp": "447889453136",
+  "rating": 4.7,
+  "review_count": 36,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.facebook.com/share/1ArbTgvAoW/"
+ },
+ {
+  "slug": "clayton-conroy-roofing-and-guttering",
+  "business": "Clayton Conroy Roofing & Guttering",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447831732954",
+  "whatsapp": "447831732954",
+  "rating": 4.8,
+  "review_count": 33,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://claytonconroyroofingandgutteringltd.co.uk/"
+ },
+ {
+  "slug": "sh-gas-and-plumbing-services",
+  "business": "Sh Gas And Plumbing Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447850476497",
+  "whatsapp": "447850476497",
+  "rating": 4.8,
+  "review_count": 33,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "pretty-green",
+  "business": "Pretty Green",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447908099505",
+  "whatsapp": "447908099505",
+  "rating": 5,
+  "review_count": 28,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.prettygreengardens.uk/"
+ },
+ {
+  "slug": "the-lawn-business",
+  "business": "The Lawn Business",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447974201098",
+  "whatsapp": "447974201098",
+  "rating": 5,
+  "review_count": 28,
+  "highlights": [
+   "turns up when they say",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.thelawnbusiness.co.uk/"
+ },
+ {
+  "slug": "simon-parry-landscaping-and-gardening",
+  "business": "Simon Parry Landscaping & Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447970126832",
+  "whatsapp": "447970126832",
+  "rating": 4.9,
+  "review_count": 30,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.simonparrygardening.com/"
+ },
+ {
+  "slug": "bebington-roofing",
+  "business": "Bebington Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447706122700",
+  "whatsapp": "447706122700",
+  "rating": 4.9,
+  "review_count": 30,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "http://www.bebingtonroofing.co.uk/"
+ },
+ {
+  "slug": "amatex-roofing-services",
+  "business": "Amatex roofing services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447518103934",
+  "whatsapp": "447518103934",
+  "rating": 4.9,
+  "review_count": 30,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.amatexroofing.com/"
+ },
+ {
+  "slug": "laidlaw-roofing",
+  "business": "Laidlaw Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447939535875",
+  "whatsapp": "447939535875",
+  "rating": 4.8,
+  "review_count": 32,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.laidlawroofing.co.uk/"
+ },
+ {
+  "slug": "failsworth-landscapes-and-gardens",
+  "business": "Failsworth Landscapes and Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447377373153",
+  "whatsapp": "447377373153",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://trimnhedgegardenmaintenance.com/"
+ },
+ {
+  "slug": "ct-landscapes-and-driveways",
+  "business": "CT Landscapes and driveways",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447853650909",
+  "whatsapp": "447853650909",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "asap-roofing",
+  "business": "Asap Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447476899564",
+  "whatsapp": "447476899564",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://asaproofingrepairs.co.uk/"
+ },
+ {
+  "slug": "da-utility-solutions",
+  "business": "DA Utility Solutions",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447710634565",
+  "whatsapp": "447710634565",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "247-gas-services",
+  "business": "247 Gas Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447519658580",
+  "whatsapp": "447519658580",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.247gasservices.co.uk/"
+ },
+ {
+  "slug": "acg-plumbing-and-heating",
+  "business": "ACG Plumbing & Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447850497547",
+  "whatsapp": "447850497547",
+  "rating": 5,
+  "review_count": 27,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://www.acgplumbing-heating.co.uk/"
+ },
+ {
+  "slug": "heaven-on-earth-landscapes",
+  "business": "Heaven On Earth Landscapes",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447740554210",
+  "whatsapp": "447740554210",
+  "rating": 4.8,
+  "review_count": 31,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.heavenonearthlandscapes.uk/"
+ },
+ {
+  "slug": "blakeway-plumbing-and-heating",
+  "business": "Blakeway Plumbing and Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447530630209",
+  "whatsapp": "447530630209",
+  "rating": 4.9,
+  "review_count": 28,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": "https://www.facebook.com/profile.php?id=100089159984925&mibextid=LQQJ4d"
+ },
+ {
+  "slug": "ontrack-roofing-and-building",
+  "business": "OnTrack Roofing & Building",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447352630934",
+  "whatsapp": "447352630934",
+  "rating": 4.8,
+  "review_count": 30,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "http://ontrackroofingandbuildingltd.co.uk/"
+ },
+ {
+  "slug": "designergarden-space",
+  "business": "DesignerGarden.Space",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447815033327",
+  "whatsapp": "447815033327",
+  "rating": 5,
+  "review_count": 26,
+  "highlights": [
+   "turns up when they say",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.designergarden.space/"
+ },
+ {
+  "slug": "r-a-f-landscapes",
+  "business": "R.A.F Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447854579873",
+  "whatsapp": "447854579873",
+  "rating": 5,
+  "review_count": 26,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://raflandscapes.com/"
+ },
+ {
+  "slug": "will-s-gas-service",
+  "business": "Will’s gas service",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447970517867",
+  "whatsapp": "447970517867",
+  "rating": 5,
+  "review_count": 26,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "epic-landscaping",
+  "business": "Epic Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Maple Stump",
+  "phone": "+447772478080",
+  "whatsapp": "447772478080",
+  "rating": 5,
+  "review_count": 25,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.epiclandscaping.co.uk/"
+ },
+ {
+  "slug": "david-roofing",
+  "business": "David Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447706466471",
+  "whatsapp": "447706466471",
+  "rating": 5,
+  "review_count": 25,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://davidroofing.co.uk/"
+ },
+ {
+  "slug": "brum-heat-and-plumb",
+  "business": "Brum Heat and Plumb",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447592507042",
+  "whatsapp": "447592507042",
+  "rating": 5,
+  "review_count": 25,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "gmh-landscaping",
+  "business": "GMH Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447958800089",
+  "whatsapp": "447958800089",
+  "rating": 4.7,
+  "review_count": 31,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://gmh-landscaping.co.uk/"
+ },
+ {
+  "slug": "integrity-gas-services",
+  "business": "Integrity Gas Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447478540069",
+  "whatsapp": "447478540069",
+  "rating": 4.7,
+  "review_count": 31,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "cormack-roofing",
+  "business": "Cormack Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447903370988",
+  "whatsapp": "447903370988",
+  "rating": 4.5,
+  "review_count": 35,
+  "highlights": [
+   "leaves everything spotless",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.cormackroofing.co.uk/"
+ },
+ {
+  "slug": "parkside-gardening-services",
+  "business": "Parkside Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447771636830",
+  "whatsapp": "447771636830",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "greenershade",
+  "business": "Greenershade",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Brunswick Dock",
+  "phone": "+447821211449",
+  "whatsapp": "447821211449",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "http://www.greenershade.com/"
+ },
+ {
+  "slug": "n-b-landscapes-and-garden-maintenance",
+  "business": "N B Landscapes & Garden Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447967734051",
+  "whatsapp": "447967734051",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://nicsgardens.co.uk/"
+ },
+ {
+  "slug": "pro-patio-landscapes",
+  "business": "Pro-patio landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447393358533",
+  "whatsapp": "447393358533",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.pro-patiolandscapes.co.uk/"
+ },
+ {
+  "slug": "mjd-local-garden-services",
+  "business": "MJD Local Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447724752631",
+  "whatsapp": "447724752631",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "get-laid-drives-and-patios",
+  "business": "Get Laid Drives & Patios",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Staffordshire Knot",
+  "phone": "+447491771279",
+  "whatsapp": "447491771279",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": null
+ },
+ {
+  "slug": "lbj-roofing-services",
+  "business": "LBJ Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447568412202",
+  "whatsapp": "447568412202",
+  "rating": 5,
+  "review_count": 24,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://lbjroofingservices.co.uk/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=17377572933593436529"
+ },
+ {
+  "slug": "vintage-paving-and-landscaping",
+  "business": "Vintage paving & landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447460130483",
+  "whatsapp": "447460130483",
+  "rating": 4.9,
+  "review_count": 25,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "steve-james-landscape-gardener-romiley",
+  "business": "Steve James Landscape Gardener Romiley",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447857450997",
+  "whatsapp": "447857450997",
+  "rating": 5,
+  "review_count": 23,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://stevejameslandscaping.co.uk/"
+ },
+ {
+  "slug": "jands-roofing-services",
+  "business": "J&S Roofing services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447745319278",
+  "whatsapp": "447745319278",
+  "rating": 5,
+  "review_count": 23,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.flatrooferliverpool.co.uk/"
+ },
+ {
+  "slug": "nigel-moran-plumbing-and-heating-services",
+  "business": "Nigel Moran Plumbing & Heating Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447812654856",
+  "whatsapp": "447812654856",
+  "rating": 5,
+  "review_count": 23,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "http://www.nigelmoranplumbingandheating.co.uk/"
+ },
+ {
+  "slug": "ben-ware",
+  "business": "Ben Ware",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Meadow Croft",
+  "phone": "+447729214674",
+  "whatsapp": "447729214674",
+  "rating": 5,
+  "review_count": 23,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "https://www.facebook.com/benware4"
+ },
+ {
+  "slug": "style-earth",
+  "business": "Style Earth",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447801515216",
+  "whatsapp": "447801515216",
+  "rating": 4.7,
+  "review_count": 28,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.styleearth.co.uk/"
+ },
+ {
+  "slug": "trees-of-green-gardens",
+  "business": "Trees Of Green Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Heather Dene",
+  "phone": "+447341554873",
+  "whatsapp": "447341554873",
+  "rating": 4.8,
+  "review_count": 26,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.treesofgreengardens.co.uk/"
+ },
+ {
+  "slug": "c-smith-gardens-and-horticulture",
+  "business": "C Smith Gardens & Horticulture",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "West Kirby",
+  "phone": "+447961787747",
+  "whatsapp": "447961787747",
+  "rating": 4.8,
+  "review_count": 26,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.csmithgardens.co.uk/"
+ },
+ {
+  "slug": "clark-s-gardens",
+  "business": "Clark’s Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447931761338",
+  "whatsapp": "447931761338",
+  "rating": 5,
+  "review_count": 22,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://bloomingmind.wixsite.com/davidclarkgardens"
+ },
+ {
+  "slug": "mclave-landscaping",
+  "business": "McLave Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447801424111",
+  "whatsapp": "447801424111",
+  "rating": 5,
+  "review_count": 22,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.mclavelandscaping.co.uk/contact-us/"
+ },
+ {
+  "slug": "alwoods-landscaping",
+  "business": "Alwoods Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Wardley",
+  "phone": "+447736446516",
+  "whatsapp": "447736446516",
+  "rating": 5,
+  "review_count": 22,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://alwoods.uk/"
+ },
+ {
+  "slug": "premium-roofing-services",
+  "business": "Premium Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Carrington",
+  "phone": "+447542101678",
+  "whatsapp": "447542101678",
+  "rating": 5,
+  "review_count": 22,
+  "highlights": [
+   "fair, honest prices",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://www.premiumroofingservices.net/"
+ },
+ {
+  "slug": "roofing-and-guttering-matters",
+  "business": "Roofing & Guttering Matters",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447866424178",
+  "whatsapp": "447866424178",
+  "rating": 5,
+  "review_count": 22,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "http://www.yourroofingmatters.co.uk/"
+ },
+ {
+  "slug": "greene-haven-garden-company",
+  "business": "Greene Haven Garden Company",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447754007270",
+  "whatsapp": "447754007270",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "friendly to deal with"
+  ],
+  "website": "http://greenehavengardens.co.uk/"
+ },
+ {
+  "slug": "universal-garden-services",
+  "business": "Universal Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447469365901",
+  "whatsapp": "447469365901",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "jdm-gardens",
+  "business": "JDM Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447830317170",
+  "whatsapp": "447830317170",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://jdmgardens.com/"
+ },
+ {
+  "slug": "am-landscape-gardening-bury",
+  "business": "AM Landscape Gardening Bury",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447534946662",
+  "whatsapp": "447534946662",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://a-m-maintenance.co.uk/"
+ },
+ {
+  "slug": "nice-and-tidy-landscapes-and-garden-services",
+  "business": "Nice and Tidy Landscapes and Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447770751355",
+  "whatsapp": "447770751355",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "mn-gas-services",
+  "business": "MN Gas Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447720353354",
+  "whatsapp": "447720353354",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.manchester-gasengineer.co.uk/gas-engineer-in-collyhurst/"
+ },
+ {
+  "slug": "bkb-builders",
+  "business": "BKB Builders",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447405743296",
+  "whatsapp": "447405743296",
+  "rating": 5,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "sc-roofing-and-exteriors",
+  "business": "SC Roofing & Exteriors",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447955020540",
+  "whatsapp": "447955020540",
+  "rating": 4.8,
+  "review_count": 24,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://www.sc-roofingandexteriors.co.uk/"
+ },
+ {
+  "slug": "exacta-paving-and-landscapes",
+  "business": "Exacta Paving and Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447891425931",
+  "whatsapp": "447891425931",
+  "rating": 4.9,
+  "review_count": 22,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.instagram.com/exactapaving/"
+ },
+ {
+  "slug": "midlands-driveways-and-resin",
+  "business": "Midlands Driveways and Resin",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447496834044",
+  "whatsapp": "447496834044",
+  "rating": 4.9,
+  "review_count": 22,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.midlandsdrivewaysandresin.com/"
+ },
+ {
+  "slug": "green-roots-gardening",
+  "business": "Green Roots Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447355101010",
+  "whatsapp": "447355101010",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "lynn-cordall-landscapes",
+  "business": "Lynn Cordall Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447818596270",
+  "whatsapp": "447818596270",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.lynncordalllandscapes.com/"
+ },
+ {
+  "slug": "clarity-landscapes",
+  "business": "Clarity Landscapes",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447927819153",
+  "whatsapp": "447927819153",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "recommended by customers again and again"
+  ],
+  "website": "https://sitelift.site/claritylandscapesltd/"
+ },
+ {
+  "slug": "pjero-services",
+  "business": "Pjero Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447943035899",
+  "whatsapp": "447943035899",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.pjeroservices.co.uk/"
+ },
+ {
+  "slug": "mw-roofing-and-building-services",
+  "business": "MW Roofing & Building Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447771856926",
+  "whatsapp": "447771856926",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://mwroofingandbuilding.co.uk/"
+ },
+ {
+  "slug": "boiler-cover-experts",
+  "business": "Boiler Cover Experts",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447533564588",
+  "whatsapp": "447533564588",
+  "rating": 5,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.boilercoverexperts.co.uk/"
+ },
+ {
+  "slug": "skye-s-the-limit-landscaping-and-fencing",
+  "business": "Skye's the limit landscaping and fencing",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447554427983",
+  "whatsapp": "447554427983",
+  "rating": 4.8,
+  "review_count": 22,
+  "highlights": [
+   "leaves everything spotless",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "trident-roofing-and-building",
+  "business": "Trident roofing and building",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447733716285",
+  "whatsapp": "447733716285",
+  "rating": 4.8,
+  "review_count": 22,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.tridentroofingandbuildingltd.com/"
+ },
+ {
+  "slug": "wilkinson-garden-and-grounds-maintenance",
+  "business": "Wilkinson Garden and Grounds Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447887621170",
+  "whatsapp": "447887621170",
+  "rating": 5,
+  "review_count": 19,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://wilkinson-maintenance.co.uk/"
+ },
+ {
+  "slug": "turner-landscapes-rkc",
+  "business": "Turner Landscapes RKC",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447833215412",
+  "whatsapp": "447833215412",
+  "rating": 5,
+  "review_count": 19,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.turnerlandscapesrkc.co.uk/"
+ },
+ {
+  "slug": "optimal-heating",
+  "business": "Optimal Heating",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Bromborough",
+  "phone": "+447385580265",
+  "whatsapp": "447385580265",
+  "rating": 5,
+  "review_count": 19,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://optimalheatingltd.co.uk/"
+ },
+ {
+  "slug": "ch3-gas-services",
+  "business": "CH3 Gas Services",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447800819347",
+  "whatsapp": "447800819347",
+  "rating": 5,
+  "review_count": 19,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://ch3gasservices.co.uk/"
+ },
+ {
+  "slug": "a-and-b-roofing",
+  "business": "A & B Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447748962775",
+  "whatsapp": "447748962775",
+  "rating": 4.7,
+  "review_count": 23,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.abroofing.uk/"
+ },
+ {
+  "slug": "northern-grounds-and-gardens",
+  "business": "Northern Grounds and Gardens",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447484548325",
+  "whatsapp": "447484548325",
+  "rating": 4.9,
+  "review_count": 20,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://northerngrounds.co.uk/"
+ },
+ {
+  "slug": "wishing-well-gardens-and-landscaping",
+  "business": "Wishing Well Gardens & Landscaping",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447773248672",
+  "whatsapp": "447773248672",
+  "rating": 4.8,
+  "review_count": 21,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.wishing-well-gardens.co.uk/"
+ },
+ {
+  "slug": "jcl-roofing-stockport",
+  "business": "JCL Roofing Stockport",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447792420477",
+  "whatsapp": "447792420477",
+  "rating": 4.8,
+  "review_count": 21,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.jclroofing.co.uk/"
+ },
+ {
+  "slug": "carvil-jones-roofing",
+  "business": "Carvil Jones Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447772202774",
+  "whatsapp": "447772202774",
+  "rating": 4.8,
+  "review_count": 21,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "quick to sort things"
+  ],
+  "website": "http://carviljonesroofing.co.uk/"
+ },
+ {
+  "slug": "gardens-by-peter-lloyd",
+  "business": "Gardens by Peter Lloyd",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447597376414",
+  "whatsapp": "447597376414",
+  "rating": 5,
+  "review_count": 18,
+  "highlights": [
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.gardensbypeterlloyd.co.uk/"
+ },
+ {
+  "slug": "green-and-wood-garden-design",
+  "business": "Green and Wood Garden Design",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447909896388",
+  "whatsapp": "447909896388",
+  "rating": 5,
+  "review_count": 18,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": "http://www.greenandwood.co.uk/"
+ },
+ {
+  "slug": "staffordshire-flat-roofs-and-roofing-services",
+  "business": "Staffordshire Flat Roofs & Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447429922351",
+  "whatsapp": "447429922351",
+  "rating": 5,
+  "review_count": 18,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://staffordshire-roofing.co.uk/"
+ },
+ {
+  "slug": "fateh-home-improvements",
+  "business": "Fateh home improvements",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447877374376",
+  "whatsapp": "447877374376",
+  "rating": 5,
+  "review_count": 18,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "elite-plumbing-and-heating",
+  "business": "Elite Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447894556454",
+  "whatsapp": "447894556454",
+  "rating": 5,
+  "review_count": 18,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.facebook.com/share/14LTU3Sm7ef/?mibextid=wwXIfr"
+ },
+ {
+  "slug": "r-s-s-ground-care-maintenance",
+  "business": "R.S.S Ground Care Maintenance",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447802771892",
+  "whatsapp": "447802771892",
+  "rating": 4.9,
+  "review_count": 19,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://rssgroundcaremaintenanceltd.com/"
+ },
+ {
+  "slug": "harborne-garden-services",
+  "business": "Harborne Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447438328838",
+  "whatsapp": "447438328838",
+  "rating": 4.8,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.harbornegardenservices.co.uk/"
+ },
+ {
+  "slug": "bricks-and-roses",
+  "business": "Bricks & Roses",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447816620841",
+  "whatsapp": "447816620841",
+  "rating": 4.8,
+  "review_count": 20,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://bricksandroses.com/"
+ },
+ {
+  "slug": "lux-and-sons-wirral-gardener",
+  "business": "Lux and sons wirral gardener",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447787243310",
+  "whatsapp": "447787243310",
+  "rating": 4.5,
+  "review_count": 24,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.wirralgardenservices.co.uk/"
+ },
+ {
+  "slug": "josh-s-gardens",
+  "business": "Josh's Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Fletchers Barn",
+  "phone": "+447470822182",
+  "whatsapp": "447470822182",
+  "rating": 5,
+  "review_count": 17,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://joshsgardens.com/"
+ },
+ {
+  "slug": "peter-mccormack-gardening-services",
+  "business": "Peter McCormack Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447779719080",
+  "whatsapp": "447779719080",
+  "rating": 5,
+  "review_count": 17,
+  "highlights": [
+   "fair, honest prices",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "jdk-garden-services",
+  "business": "JDK Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447552501821",
+  "whatsapp": "447552501821",
+  "rating": 5,
+  "review_count": 17,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "roofix-roofing-services",
+  "business": "Roofix Roofing Services",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447402312345",
+  "whatsapp": "447402312345",
+  "rating": 5,
+  "review_count": 17,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "honest advice"
+  ],
+  "website": "https://roofixroofingservices.co.uk/"
+ },
+ {
+  "slug": "pro-gas-247",
+  "business": "Pro Gas 247",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447575850410",
+  "whatsapp": "447575850410",
+  "rating": 5,
+  "review_count": 17,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "http://progas247.co.uk/"
+ },
+ {
+  "slug": "sutton-roofing",
+  "business": "Sutton Roofing",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447967188172",
+  "whatsapp": "447967188172",
+  "rating": 4.8,
+  "review_count": 19,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://www.suttonroofingltd.co.uk/"
+ },
+ {
+  "slug": "rose-gardens",
+  "business": "Rose Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447824808989",
+  "whatsapp": "447824808989",
+  "rating": 4.7,
+  "review_count": 20,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "http://www.landscapes-liverpool.com/"
+ },
+ {
+  "slug": "open-outdoor-design",
+  "business": "Open Outdoor Design",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447950389760",
+  "whatsapp": "447950389760",
+  "rating": 5,
+  "review_count": 16,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.openoutdoordesign.co.uk/"
+ },
+ {
+  "slug": "samurai-cleaning",
+  "business": "Samurai Cleaning",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447506781664",
+  "whatsapp": "447506781664",
+  "rating": 5,
+  "review_count": 16,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "http://www.samuraicleaning.co.uk/"
+ },
+ {
+  "slug": "jjk-roofing-services",
+  "business": "JJK Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447719906304",
+  "whatsapp": "447719906304",
+  "rating": 4.8,
+  "review_count": 18,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "http://roofing-specialists.co.uk/"
+ },
+ {
+  "slug": "harvey-s-gardening-services",
+  "business": "Harvey's Gardening Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447934728039",
+  "whatsapp": "447934728039",
+  "rating": 4.5,
+  "review_count": 22,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "next-generation-roofing",
+  "business": "Next Generation Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447972800754",
+  "whatsapp": "447972800754",
+  "rating": 4.9,
+  "review_count": 16,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.nextgenroofing.co.uk/"
+ },
+ {
+  "slug": "watertight-plumbing-services-crosby",
+  "business": "Watertight Plumbing Services Crosby",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447793046994",
+  "whatsapp": "447793046994",
+  "rating": 4.8,
+  "review_count": 17,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": null
+ },
+ {
+  "slug": "sale-driveways-and-patios",
+  "business": "Sale Driveways And Patios",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Davyhulme",
+  "phone": "+447723719671",
+  "whatsapp": "447723719671",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "properly professional",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.saledrivewaysandpatios.co.uk/"
+ },
+ {
+  "slug": "apple-green-garden-services",
+  "business": "Apple green garden services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447716261623",
+  "whatsapp": "447716261623",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "chorlton-roofing",
+  "business": "Chorlton Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447535306120",
+  "whatsapp": "447535306120",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.chorltonroofingltd.com/"
+ },
+ {
+  "slug": "elite-custom-group",
+  "business": "Elite Custom Group",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447447989911",
+  "whatsapp": "447447989911",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://elitecustom.co.uk/"
+ },
+ {
+  "slug": "yasa-property-services",
+  "business": "YASA Property Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447888890067",
+  "whatsapp": "447888890067",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://yasapropertyservices.co.uk/"
+ },
+ {
+  "slug": "rapid-heating",
+  "business": "Rapid Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447784680468",
+  "whatsapp": "447784680468",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "holistic-gas-and-electrical",
+  "business": "Holistic Gas and Electrical",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447932757288",
+  "whatsapp": "447932757288",
+  "rating": 5,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://sitelift.site/holisticgasandelectrical/index.html"
+ },
+ {
+  "slug": "centralheatplumb",
+  "business": "Centralheatplumb",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447963600369",
+  "whatsapp": "447963600369",
+  "rating": 4.8,
+  "review_count": 16,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://centralheatplumb.com/"
+ },
+ {
+  "slug": "wb-roofing",
+  "business": "WB Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447963563472",
+  "whatsapp": "447963563472",
+  "rating": 4.6,
+  "review_count": 18,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "dw-landscaping-solutions",
+  "business": "DW Landscaping Solutions",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447962109510",
+  "whatsapp": "447962109510",
+  "rating": 5,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://dwlandscaping.co.uk/"
+ },
+ {
+  "slug": "gardenbug-landscaping",
+  "business": "Gardenbug Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447896798562",
+  "whatsapp": "447896798562",
+  "rating": 5,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "best-roofers",
+  "business": "Best Roofers",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447920090103",
+  "whatsapp": "447920090103",
+  "rating": 5,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://best-roofers.co.uk/?utm_source=GMB&utm_medium=GMB&utm_campaign=GMB"
+ },
+ {
+  "slug": "sk4-plumbing",
+  "business": "SK4 plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447458349685",
+  "whatsapp": "447458349685",
+  "rating": 5,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://sk4plumbing.com/"
+ },
+ {
+  "slug": "mjc-plumbing-and-heating",
+  "business": "MJC Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447976740563",
+  "whatsapp": "447976740563",
+  "rating": 4.6,
+  "review_count": 17,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.mjc-plumbingheating.co.uk/"
+ },
+ {
+  "slug": "jae-gardening-services",
+  "business": "Jae gardening services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447376679927",
+  "whatsapp": "447376679927",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://jaegardeningservices.com/"
+ },
+ {
+  "slug": "mandl-garden-and-landscapes",
+  "business": "M&L Garden & Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447584688363",
+  "whatsapp": "447584688363",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "clb-roofing",
+  "business": "CLB Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447500820135",
+  "whatsapp": "447500820135",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "turns up when they say",
+   "fair, honest prices",
+   "friendly to deal with"
+  ],
+  "website": "https://clbroofing.carrd.co/"
+ },
+ {
+  "slug": "collins-plumbing-and-heating",
+  "business": "Collins Plumbing AND Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447460498488",
+  "whatsapp": "447460498488",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "properly professional",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "simon-spencer-plumbing-and-heating",
+  "business": "Simon spencer plumbing and heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Eastham",
+  "phone": "+447970298856",
+  "whatsapp": "447970298856",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://www.cheshirewestgasengineer.co.uk/gas-engineer-in-south-wirral/"
+ },
+ {
+  "slug": "simon-crossley-plumbing-and-heating",
+  "business": "Simon Crossley Plumbing And Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447894523672",
+  "whatsapp": "447894523672",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.facebook.com/stockportplumber"
+ },
+ {
+  "slug": "peel-plumbing-and-heating",
+  "business": "Peel Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447543381808",
+  "whatsapp": "447543381808",
+  "rating": 5,
+  "review_count": 13,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.peelplumbing.co.uk/"
+ },
+ {
+  "slug": "stonecraft-paving-and-landscapes",
+  "business": "Stonecraft Paving & Landscapes",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447500186294",
+  "whatsapp": "447500186294",
+  "rating": 4.7,
+  "review_count": 15,
+  "highlights": [
+   "turns up when they say",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://www.gatleypavingfencing.co.uk/"
+ },
+ {
+  "slug": "elmdon-roofing-services",
+  "business": "Elmdon Roofing Services",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447874347400",
+  "whatsapp": "447874347400",
+  "rating": 4.7,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "elevate-roofing-and-building",
+  "business": "Elevate Roofing & Building",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447448385154",
+  "whatsapp": "447448385154",
+  "rating": 4.8,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": "https://elevateroofingandbuilding.co.uk/"
+ },
+ {
+  "slug": "alan-s-garden-care",
+  "business": "Alan's Garden Care",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Old Trafford",
+  "phone": "+447536177994",
+  "whatsapp": "447536177994",
+  "rating": 4.9,
+  "review_count": 13,
+  "highlights": [
+   "leaves everything spotless",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://alansgardencare.co.uk/"
+ },
+ {
+  "slug": "firswood-gardens",
+  "business": "Firswood Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Old Trafford",
+  "phone": "+447536981445",
+  "whatsapp": "447536981445",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.firswoodgardens.co.uk/"
+ },
+ {
+  "slug": "thornwood-garden-services",
+  "business": "Thornwood Garden Services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447938689547",
+  "whatsapp": "447938689547",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.thornwoodgardenservices.co.uk/"
+ },
+ {
+  "slug": "leo-s-constructionand-landscaping",
+  "business": "Leo's Construction& landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447478880324",
+  "whatsapp": "447478880324",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "friendly to deal with",
+   "recommended by customers again and again"
+  ],
+  "website": "https://leoslandscape.co.uk/contact-us/"
+ },
+ {
+  "slug": "sjt-garden-and-property-maintenance",
+  "business": "SJT Garden & Property Maintenance",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447929221546",
+  "whatsapp": "447929221546",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://sjtgpm.com/"
+ },
+ {
+  "slug": "smart-gardens-landscaping-co",
+  "business": "Smart Gardens Landscaping Co",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447954747985",
+  "whatsapp": "447954747985",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://smartgardenslandscaping.co.uk/"
+ },
+ {
+  "slug": "j-s-c-roofing",
+  "business": "J S C Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447541157823",
+  "whatsapp": "447541157823",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.jsc-roofing.co.uk/"
+ },
+ {
+  "slug": "euro-housing-builders",
+  "business": "Euro Housing Builders",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447904020793",
+  "whatsapp": "447904020793",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "properly professional"
+  ],
+  "website": "https://eurohousing.co.uk/?utm_source=google&utm_medium=gbp&utm_campaign=listing"
+ },
+ {
+  "slug": "gas-and-heating-services",
+  "business": "Gas & Heating Services",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447388554185",
+  "whatsapp": "447388554185",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.gasandheatingliverpool.co.uk/"
+ },
+ {
+  "slug": "pj-plumbing-and-heating",
+  "business": "PJ Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Birkenhead",
+  "phone": "+447729442191",
+  "whatsapp": "447729442191",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "properly professional",
+   "friendly to deal with",
+   "quick to sort things"
+  ],
+  "website": "https://pjplumbingandheating.uk/"
+ },
+ {
+  "slug": "stockport-boiler-service",
+  "business": "Stockport Boiler Service",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447342964083",
+  "whatsapp": "447342964083",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.stockportboilerservice.co.uk/"
+ },
+ {
+  "slug": "crampton-heating-and-gas",
+  "business": "Crampton Heating & Gas",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447503867745",
+  "whatsapp": "447503867745",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": null
+ },
+ {
+  "slug": "gas-save",
+  "business": "Gas Save",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447988987055",
+  "whatsapp": "447988987055",
+  "rating": 5,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "quick to sort things"
+  ],
+  "website": "https://gas-plumbing-heating.co.uk/"
+ },
+ {
+  "slug": "gs-plumbing-and-heating",
+  "business": "GS Plumbing And Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447701369047",
+  "whatsapp": "447701369047",
+  "rating": 4.9,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.gsplumbingheating.uk/"
+ },
+ {
+  "slug": "oakmere-landscaping",
+  "business": "Oakmere Landscaping",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447584373049",
+  "whatsapp": "447584373049",
+  "rating": 4.5,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.oakmere-landscaping.co.uk/"
+ },
+ {
+  "slug": "manchester-flat-roof-solutions",
+  "business": "Manchester Flat Roof Solutions",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Stretford",
+  "phone": "+447570094600",
+  "whatsapp": "447570094600",
+  "rating": 4.5,
+  "review_count": 15,
+  "highlights": [
+   "leaves everything spotless"
+  ],
+  "website": "https://www.manchesterflatroofs.com/"
+ },
+ {
+  "slug": "total-landscape-care-nw",
+  "business": "Total Landscape Care NW",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447538975937",
+  "whatsapp": "447538975937",
+  "rating": 5,
+  "review_count": 11,
+  "highlights": [
+   "properly professional",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "https://totallandscapecarenw.com/"
+ },
+ {
+  "slug": "the-garden-wizard",
+  "business": "The Garden Wizard",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447806778311",
+  "whatsapp": "447806778311",
+  "rating": 5,
+  "review_count": 11,
+  "highlights": [
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": null
+ },
+ {
+  "slug": "wirral-plumbing-and-heating",
+  "business": "Wirral Plumbing & Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447803174039",
+  "whatsapp": "447803174039",
+  "rating": 5,
+  "review_count": 11,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": null
+ },
+ {
+  "slug": "stockport-boiler-repair",
+  "business": "Stockport Boiler Repair",
+  "registered_company": true,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447748888667",
+  "whatsapp": "447748888667",
+  "rating": 5,
+  "review_count": 11,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://stockportboilerrepair.com/"
+ },
+ {
+  "slug": "sean-james-oil-and-gas-heating",
+  "business": "Sean James Oil and Gas Heating",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447701095673",
+  "whatsapp": "447701095673",
+  "rating": 4.5,
+  "review_count": 14,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "http://www.seanjamesheatingandplumbing.co.uk/"
+ },
+ {
+  "slug": "ir-home-and-gardens",
+  "business": "IR Home and Gardens",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447403320721",
+  "whatsapp": "447403320721",
+  "rating": 4.7,
+  "review_count": 12,
+  "highlights": [
+   "fair, honest prices",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.irhomeandgardens.com/"
+ },
+ {
+  "slug": "rainhill-roofing",
+  "business": "Rainhill Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447951683079",
+  "whatsapp": "447951683079",
+  "rating": 4.7,
+  "review_count": 12,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "friendly to deal with"
+  ],
+  "website": "http://www.roofersmerseyside.co.uk/"
+ },
+ {
+  "slug": "nature-s-friend-gardening",
+  "business": "Nature's Friend Gardening",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447305082347",
+  "whatsapp": "447305082347",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "fair, honest prices",
+   "recommended by customers again and again",
+   "honest advice"
+  ],
+  "website": "https://davewillows43.wixsite.com/natures-friend-garde"
+ },
+ {
+  "slug": "clean-and-green-wirral",
+  "business": "Clean & Green Wirral",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447528919029",
+  "whatsapp": "447528919029",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.cleanandgreenwirral.co.uk/"
+ },
+ {
+  "slug": "vision-landscape-design",
+  "business": "Vision Landscape Design",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447588656672",
+  "whatsapp": "447588656672",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "properly professional",
+   "recommended by customers again and again"
+  ],
+  "website": "https://www.visionlandscapedesign.co.uk/"
+ },
+ {
+  "slug": "native-landscape-design",
+  "business": "Native Landscape Design",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447445813512",
+  "whatsapp": "447445813512",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "recommended by customers again and again"
+  ],
+  "website": "http://www.nativelandscapedesign.co.uk/"
+ },
+ {
+  "slug": "affordable-driveway-and-patios",
+  "business": "Affordable Driveway & Patios",
+  "registered_company": true,
+  "trade": "landscaper",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447771416554",
+  "whatsapp": "447771416554",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "recommended by customers"
+  ],
+  "website": "https://adplandscaping.co.uk/"
+ },
+ {
+  "slug": "birmingham-gardeners",
+  "business": "Birmingham Gardeners",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447748805122",
+  "whatsapp": "447748805122",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "friendly to deal with",
+   "quick to sort things",
+   "recommended by customers again and again"
+  ],
+  "website": "http://birminghamgardeners.net/"
+ },
+ {
+  "slug": "impres-garden-services",
+  "business": "Impres Garden services",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Birmingham",
+  "area": "Birmingham",
+  "phone": "+447758916180",
+  "whatsapp": "447758916180",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "fair, honest prices",
+   "recommended by customers again and again"
+  ],
+  "website": "https://impresgardenservices.com/"
+ },
+ {
+  "slug": "elite-roofing-and-property-maintenance",
+  "business": "Elite roofing & property maintenance",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447526332345",
+  "whatsapp": "447526332345",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ },
+ {
+  "slug": "dao-roofing-and-building",
+  "business": "DAO Roofing & Building",
+  "registered_company": true,
+  "trade": "roofer",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447792003956",
+  "whatsapp": "447792003956",
+  "rating": 5,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "properly professional"
+  ],
+  "website": "https://www.daoroofing.co.uk/"
+ },
+ {
+  "slug": "quick-fix-heating-and-plumbing",
+  "business": "Quick fix heating and plumbing",
+  "registered_company": false,
+  "trade": "heating",
+  "city": "Manchester",
+  "area": "Manchester",
+  "phone": "+447494544211",
+  "whatsapp": "447494544211",
+  "rating": 4.9,
+  "review_count": 10,
+  "highlights": [
+   "turns up when they say",
+   "properly professional",
+   "friendly to deal with"
+  ],
+  "website": "https://www.quickfixheatingandplumbing.uk/"
+ },
+ {
+  "slug": "prestige-garden-care",
+  "business": "Prestige garden care",
+  "registered_company": false,
+  "trade": "landscaper",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447739337385",
+  "whatsapp": "447739337385",
+  "rating": 4.6,
+  "review_count": 11,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": "https://www.prestigegardencare.co.uk/"
+ },
+ {
+  "slug": "transform-roofing",
+  "business": "Transform Roofing",
+  "registered_company": false,
+  "trade": "roofer",
+  "city": "Liverpool",
+  "area": "Liverpool",
+  "phone": "+447495518736",
+  "whatsapp": "447495518736",
+  "rating": 4.6,
+  "review_count": 10,
+  "highlights": [
+   "leaves everything spotless",
+   "turns up when they say",
+   "fair, honest prices"
+  ],
+  "website": null
+ }
+]
