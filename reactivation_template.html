@@ -25,6 +25,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .lede{font-size:18px;color:var(--muted);max-width:34em;margin:0 0 26px}
 .offer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin-bottom:22px}
 .offer small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.adnote{font-size:14px;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:-8px 0 18px}.adnote b{color:var(--ink)}
 .facts{display:flex;flex-wrap:wrap;gap:8px}
 .fact{font-size:13px;background:var(--accent-soft);color:var(--accent);padding:5px 10px;border-radius:999px;font-weight:500}
 /* phone */
@@ -86,6 +87,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 30px}
       <h1 id="h1"></h1>
       <p class="lede" id="lede"></p>
       <div class="offer"><small>Example seasonal offer (you choose the wording and price)</small><span id="offerLine"></span></div>
+      <div class="adnote" id="adnote" hidden></div>
       <div class="facts" id="facts"></div>
     </div>
     <div>
@@ -101,9 +103,9 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 30px}
 
   <section>
     <h2>How it would work for <span class="bizName"></span></h2>
-    <p class="sub">No new ads and no new app to learn. It works from the list of people you've already done work for.</p>
+    <p class="sub" id="howSub">No new ads and no new app to learn. It works from the list of people you've already done work for.</p>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3>We gather your past customers</h3><p>From your invoices, job software, phone contacts or an old spreadsheet. We clean it and remove duplicates.</p></div>
+      <div class="step"><div class="n">01</div><h3 id="step1h">We gather your past customers</h3><p id="step1">From your invoices, job software, phone contacts or an old spreadsheet. We clean it and remove duplicates.</p></div>
       <div class="step"><div class="n">02</div><h3>We send one seasonal offer</h3><p id="step2"></p></div>
       <div class="step"><div class="n">03</div><h3>Replies get answered and booked</h3><p>The assistant answers questions in your name and books people in. You get a WhatsApp for every booking, so you only step in when you need to.</p></div>
     </div>
@@ -115,10 +117,10 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 30px}
     <p class="sub">Move the sliders to match your business.</p>
     <div class="calc">
       <div>
-        <div class="row"><label>Past customers on your list <span class="val" id="vC"></span></label><input type="range" id="c" min="100" max="3000" step="50"></div>
+        <div class="row"><label><span id="listLabel">Past customers on your list</span> <span class="val" id="vC"></span></label><input type="range" id="c" min="100" max="3000" step="50"></div>
         <div class="row"><label>Reply rate <span class="val" id="vR"></span></label><input type="range" id="r" min="3" max="25" step="1"></div>
-        <div class="row"><label>Replies that turn into a booked job <span class="val" id="vB"></span></label><input type="range" id="b" min="10" max="70" step="5"></div>
-        <div class="row"><label>Average job value <span class="val" id="vJ"></span></label><input type="range" id="j" min="50" max="3000" step="10"></div>
+        <div class="row"><label><span id="bookLabel">Replies that turn into a booked job</span> <span class="val" id="vB"></span></label><input type="range" id="b" min="10" max="70" step="5"></div>
+        <div class="row"><label><span id="jobLabel">Average job value</span> <span class="val" id="vJ"></span></label><input type="range" id="j" min="50" max="3000" step="10"></div>
       </div>
       <div class="res">
         <div style="font-size:14px;opacity:.85">Estimated work from one campaign</div>
@@ -163,20 +165,52 @@ const T = {
     included:"Anything from a spring tidy-up and jet-wash to new patios, fencing, turf or a full makeover. We'll pop round, look at the space and give you a fixed quote.",
     price:"Every garden's different, so {B} will give you a fixed quote after a quick visit. Booking before 31 January gets you 10% off.",
     problem:"We can definitely help with that. I'll book a quick visit so we can look at it and quote. Which day suits?",
-    problemKw:/fence|patio|grass|lawn|turf|tree|hedge|overgrown|drive|decking|wall/}
+    problemKw:/fence|patio|grass|lawn|turf|tree|hedge|overgrown|drive|decking|wall/},
+  salon:{accent:"#7A3E5C",soft:"#F3E8EE",h1:"Fill your quiet days with clients who <em>already love you.</em>",
+    offerShort:"a come-back offer for their quiet days",step2:"Each lapsed client gets one friendly message inviting them back on your quieter days, with your salon's name on it, not ours.",
+    step1h:"We gather your lapsed clients",step1:"From your booking system (Fresha, Phorest, Timely, Treatwell or a paper book). We find everyone who hasn't been in for 3+ months.",
+    offer:"We've got a few chairs free next week. As one of our clients, we'd love to see you back: book any cut or colour and we'll add a free gloss treatment.",
+    pastJob:"did your hair a while back",thanks:"and we'd love to see you again",slot:"appointment",job:85,
+    listLabel:"Clients who haven't been in for 3+ months",bookLabel:"Replies that turn into a booking",jobLabel:"Average spend per visit",jobMax:300,jobMin:20,customers:"lapsed clients",
+    included:"Any cut, colour or blow-dry from our usual menu, with a free gloss treatment added. We'll book you with your usual stylist if they're free.",
+    price:"Our normal menu prices, with the gloss treatment added free for returning clients. {B} will confirm it when you book, so there are no surprises.",
+    problem:"We can definitely sort that. I'll get you in with one of the team. Which day suits?",
+    problemKw:/colou?r|roots|grey|gray|cut|trim|split|frizz|extension|fringe|wedding|party|blow/,
+    q4:"Can I have my usual stylist?",q4Kw:/stylist|usual|same person|same lady|same girl/,q4Reply:"I'll check their diary first and only offer you days they're in. Shall I look for a slot?",
+    howSub:"No new ads and no new app to learn. It works from the clients already in your booking system.",
+    lede:"{B}, this assistant would message the clients who haven't been back in a while with {O}. It answers their questions in your salon's name and books them straight into your quiet days, so you fill chairs without paying for new clients."},
+  padel:{accent:"#1E5A73",soft:"#E3EEF3",h1:"Fill your off-peak courts with players who <em>already know you.</em>",
+    offerShort:"an off-peak court offer",step2:"Each lapsed player gets one friendly message inviting them back for off-peak sessions, with your club's name on it, not ours.",
+    step1h:"We gather your lapsed players",step1:"From your booking system (Playtomic, MATCHi, ClubSpark) or member list. We find everyone who hasn't booked in the last 6 weeks.",
+    offer:"We've got courts free on weekday mornings and afternoons. Book an off-peak court this week and bring a friend who's never played: their first session is on us.",
+    pastJob:"loved having you on court",thanks:"hope you're keeping your game sharp",slot:"off-peak court",job:36,
+    listLabel:"Players who haven't booked in 6+ weeks",bookLabel:"Replies that turn into a court booking",jobLabel:"Average court booking",jobMax:120,jobMin:10,customers:"lapsed players",
+    included:"A 90-minute court at off-peak times (weekdays, 9am to 5pm). Rackets and balls are available to hire if your friend hasn't played before.",
+    price:"Off-peak courts are at our reduced rate, and your friend's first session is free. {B} will confirm the exact price when you book.",
+    problem:"No problem. I can put you into an open match at your level, so you don't need a partner. Which day suits?",
+    problemKw:/partner|no one|nobody|beginner|lesson|coach|racket|never played|level|team/,
+    q4:"I don't have a partner",q4Kw:/partner|no one to play|nobody to play/,q4Reply:"No problem. I can put you into an open match at your level, so you don't need a partner. Which day suits?",
+    howSub:"No new ads and no new app to learn. It works from the players already in your booking system.",
+    lede:"{B}, this assistant would message the players who haven't booked in a while with {O}. It answers their questions in your club's name and books them into empty court times, so you fill the off-peak without paying for every new player."}
 }[L.trade];
+Object.assign(T, L.override||{});
 
 const $=id=>document.getElementById(id);
+const esc0=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const B=L.business, first=B.split(/[ &]/)[0];
 document.documentElement.style.setProperty('--accent',T.accent);
 document.documentElement.style.setProperty('--accent-soft',T.soft);
 document.querySelectorAll('.bizName').forEach(e=>e.textContent=B);
 $('builtFor').textContent=`Built for ${B} · ${L.area===L.city?L.city:L.area+', '+L.city}`;
 $('h1').innerHTML=T.h1;
-$('lede').textContent=`${B}, this assistant would text the people you've already done work for with ${T.offerShort}. It answers their questions in your name and books them in, so you get work without paying for new leads.`;
+$('lede').textContent=(T.lede||`{B}, this assistant would text the people you've already done work for with {O}. It answers their questions in your name and books them in, so you get work without paying for new leads.`).replace('{B}',B).replace('{O}',T.offerShort);
+if(T.step1){$('step1').textContent=T.step1;$('step1h').textContent=T.step1h}
+if(T.howSub)$('howSub').textContent=T.howSub;
+if(T.listLabel){$('listLabel').textContent=T.listLabel;$('bookLabel').textContent=T.bookLabel;$('jobLabel').textContent=T.jobLabel}
+if(L.ad){const a=$('adnote');a.hidden=false;a.innerHTML=`<b>Saw your ad:</b> “${esc0(L.ad)}”. Ads find new people. This brings back the ${T.customers||'past customers'} who already know you, without paying for every booking.`}
 $('offerLine').textContent=T.offer;
 $('step2').textContent=T.step2;
-const facts=[`★ ${L.rating} from ${L.review_count} Google reviews`,...L.highlights.map(h=>'Customers say: '+h)];
+const facts=[...(L.rating&&L.review_count>=5?[`★ ${L.rating} from ${L.review_count} Google reviews`]:[]),...(L.highlights||[]).map(h=>(L.trade==='padel'?'Players say: ':L.trade==='salon'?'Clients say: ':'Customers say: ')+h)];
 $('facts').innerHTML=facts.map(f=>`<span class="fact">${f}</span>`).join('');
 $('av').textContent=B.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 $('barName').textContent=B;
@@ -192,7 +226,7 @@ function add(text,who){const d=document.createElement('div');d.className='m '+wh
 function say(text,replies,delay=900){quick.innerHTML='';typing.style.display='block';msgs.scrollTop=msgs.scrollHeight;
   setTimeout(()=>{typing.style.display='none';add(text.replace(/\{B\}/g,B),'biz');setReplies(replies)},delay)}
 function setReplies(r){quick.innerHTML='';(r||[]).forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>user(t);quick.appendChild(b)})}
-const MAIN=['Yes, book me in','How much is it?',"What's included?",'Do you cover my area?','Not right now','STOP'];
+const MAIN=['Yes, book me in','How much is it?',"What's included?",T.q4||'Do you cover my area?','Not right now','STOP'];
 const DAYS=(()=>{const o=[],d=new Date();while(o.length<3){d.setDate(d.getDate()+1);if(d.getDay()!==0)o.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}return o})();
 function toast(body){$('toastHead').textContent=`WhatsApp to the owner of ${B}`;$('toastBody').textContent=body;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),6500)}
 function user(t){add(t,'me');respond(t)}
@@ -207,6 +241,7 @@ function respond(t){const s=t.toLowerCase().trim();
   if(/book|yes|yeah|please|go on|interested|sounds good|ok\b|okay/.test(s)){state='day';return say(`Great! I've got a few slots this week. Which day suits you?`,[...DAYS,'Next week'])}
   if(/how much|price|cost|£|charge|expensive|cheap/.test(s))return say(T.price,MAIN.slice(0,1).concat(MAIN.slice(2,5)));
   if(/includ|what do you do|what is it|involve|what's in|whats in/.test(s))return say(T.included,['Yes, book me in','How much is it?','Not right now']);
+  if(T.q4Kw&&T.q4Kw.test(s)){if(L.trade==='padel'){state='day';return say(T.q4Reply,[...DAYS,'Next week'])}return say(T.q4Reply,['Yes, book me in','How much is it?'])}
   if(/area|cover|postcode|come to|near|far|live in/.test(s))return say(`Yes, we cover ${L.area===L.city?'all of '+L.city:L.area+' and across '+L.city}. If you're further out, just tell me your postcode and I'll check.`,['Yes, book me in','How much is it?']);
   if(/not now|not right now|later|maybe|busy|no thanks|no$/.test(s))return say(`No problem at all. Shall I message you again in a couple of months instead?`,['Yes, that works','No thanks','STOP']);
   if(/that works|remind/.test(s))return say(`Done. I'll check back in with you then. Have a good week!`,[]);
@@ -217,11 +252,11 @@ function respond(t){const s=t.toLowerCase().trim();
   return say(`Good question. I'll pass that to ${B} so they can answer you properly. In the meantime, would you like me to hold a slot for you?`,['Yes, book me in','Not right now']);
 }
 $('form').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(!v)return;$('txt').value='';user(v)};
-say(`Hi Sarah 👋 It's ${B}. We ${T.pastJob}, thanks again for using us.\n\n${T.offer}\n\nWant me to save you a slot? (Reply STOP to opt out)`,MAIN,700);
+say(`Hi Sarah 👋 It's ${B}. We ${T.pastJob}, ${T.thanks||'thanks again for using us'}.\n\n${T.offer}\n\nWant me to save you a slot? (Reply STOP to opt out)`,MAIN,700);
 
 // calculator
 const fmt=n=>'£'+Math.round(n).toLocaleString('en-GB');
-const c=$('c'),r=$('r'),b=$('b'),j=$('j');c.value=600;r.value=10;b.value=40;j.value=T.job;
+const c=$('c'),r=$('r'),b=$('b'),j=$('j');c.value=600;r.value=10;b.value=40;if(T.jobMax){j.max=T.jobMax;j.min=T.jobMin;j.step=1}j.value=T.job;
 function calc(){const msgsN=+c.value,rep=msgsN*r.value/100,jobs=rep*b.value/100;
   $('vC').textContent=(+c.value).toLocaleString('en-GB');$('vR').textContent=r.value+'%';$('vB').textContent=b.value+'%';$('vJ').textContent=fmt(j.value);
   $('rev').textContent=fmt(jobs*j.value);$('lMsg').textContent=`${msgsN.toLocaleString('en-GB')} past customers messaged`;
