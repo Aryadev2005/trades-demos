@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A Ford Plumbing: winter revenue system</title>
+<meta property="og:title" content="A Ford Plumbing: winter revenue system">
+<meta property="og:description" content="Built for A Ford Plumbing. Books missed calls, chases quotes, fills quiet days and earns on boiler enquiries.">
+<meta name="description" content="Built for A Ford Plumbing. Books missed calls, chases quotes, fills quiet days and earns on boiler enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#1F5673;--accent-soft:#E3EDF2;--ink:#1D2328;--muted:#5E6A72;--line:#E4E0D8;--bg:#F7F4EE;--card:#fff;--wa-out:#D9FDD3;--good:#2E7D4F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 0;font-size:13px;color:var(--muted)}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero{padding:22px 0 30px;max-width:760px}
+h1{font:600 clamp(32px,4.8vw,54px)/1.06 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0 0 16px}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font:600 clamp(26px,3.2vw,36px)/1.12 Fraunces,Georgia,serif;margin:0 0 8px}
+.lede{font-size:18px;color:var(--muted);margin:0 0 20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{font-size:13px;background:var(--accent-soft);color:var(--accent);padding:5px 10px;border-radius:999px;font-weight:500}
+/* modules */
+.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 22px}
+.mod{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;font:inherit;color:inherit;transition:.15s;position:relative}
+.mod:hover{border-color:var(--accent)}
+.mod.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.mod .k{font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.mod b{display:block;font-size:16px;margin:4px 0 2px}
+.mod span{font-size:13px;color:var(--muted);line-height:1.4;display:block}
+.mod .done{position:absolute;top:12px;right:12px;font-size:12px;color:var(--good);font-weight:600;display:none}
+.mod.ok .done{display:block}
+.stage{display:grid;grid-template-columns:380px 1fr;gap:36px;align-items:start}
+/* phone */
+.phone{background:#111;border-radius:38px;padding:10px;box-shadow:0 30px 60px -20px rgba(20,25,30,.35);width:100%;max-width:380px;margin:0 auto}
+.screen{background:#EFE7DD;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;height:580px}
+.bar{background:var(--accent);color:#fff;padding:16px 16px 12px;display:flex;gap:10px;align-items:center}
+.av{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-weight:600;font-size:14px}
+.bar b{display:block;font-size:15px;line-height:1.2}.bar span{font-size:12px;opacity:.8}
+.msgs{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:85%;padding:8px 11px 6px;border-radius:10px;font-size:14px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.06);white-space:pre-line;animation:in .25s ease}
+.m.biz{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.m.me{background:var(--wa-out);align-self:flex-end;border-top-right-radius:2px}
+.m time{display:block;text-align:right;font-size:10.5px;color:#8a8a8a;margin-top:2px}
+.sys{align-self:center;background:#FFF6D6;color:#6b5a1e;font-size:12.5px;padding:6px 10px;border-radius:8px;text-align:center;max-width:92%;animation:in .25s ease}
+.sys.red{background:#FDE4E1;color:#8B2C20}
+.typing{align-self:flex-start;background:#fff;border-radius:10px;padding:10px 14px;display:none}
+.typing i{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:#aaa;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#F6F1EA;border-top:1px solid #e2d9cc;min-height:52px}
+.quick button{border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;padding:7px 12px;font:500 13px Inter,sans-serif;cursor:pointer}
+.quick button:hover{background:var(--accent);color:#fff}
+.hint{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+/* side */
+.side h3{font-size:20px;margin:0 0 6px}
+.side p{margin:0 0 14px;color:var(--muted)}
+.why{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.why small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.diary{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.dh b{font-size:15px}
+.total{font:600 22px Fraunces,Georgia,serif;color:var(--good)}
+.job{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);animation:in .3s ease}
+.job:last-child{border-bottom:0}
+.job b{display:block;font-size:14.5px}.job span{font-size:13px;color:var(--muted)}
+.job .v{font-weight:600;white-space:nowrap}
+.src{display:inline-block;font-size:11px;font-weight:600;padding:2px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-right:6px}
+.empty{padding:22px 16px;color:var(--muted);font-size:14px;text-align:center}
+.toast{position:fixed;right:20px;top:20px;max-width:330px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;font-size:14px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4);transform:translateY(-160%);transition:transform .4s ease;z-index:9}
+.toast.show{transform:none}.toast small{display:block;opacity:.65;font-size:12px;margin-bottom:2px}
+section{padding:56px 0 8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:40em}
+/* calc */
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.grp{margin-bottom:18px}.grp:last-child{margin-bottom:0}
+.grp h4{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--accent)}
+.row{margin-bottom:10px}
+.row label{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.val{font-weight:600}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.res{background:var(--accent);color:#fff;border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.big{font:600 44px/1.05 Fraunces,Georgia,serif;margin:6px 0 4px}
+.res ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px}
+.res li{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid rgba(255,255,255,.18)}
+.yr{font-size:14px;opacity:.85}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .n{font:600 13px Inter;color:var(--accent);margin-bottom:6px}
+.step h3{margin:0 0 6px;font-size:16px}.step p{margin:0;font-size:14px;color:var(--muted)}
+.cta{text-align:center;padding:64px 0 40px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:600}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:20px 0 34px}
+@media(max-width:900px){.mods{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}.calc{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.toast{left:12px;right:12px;max-width:none}}
+</style>
+</head>
+<body>
+<div class="toast" id="toast"><small id="toastHead"></small><span id="toastBody"></span></div>
+<div class="wrap">
+  <div class="top"><span class="tag"><span class="dot"></span>Built for A Ford Plumbing · Manchester</span><span>Preview by Codzo</span></div>
+
+  <div class="hero">
+    <h1>More paid jobs this winter, <em>without more hours on the phone.</em></h1>
+    <p class="lede">One system that works in the background while you're on the tools. It books the calls you miss, chases the quotes that go quiet, fills slow days with your past customers and gets you paid on boiler enquiries you can't take.</p>
+    <div class="facts"><span class="fact">★ 5.0 on Google</span><span class="fact">295 reviews</span><span class="fact">Keeps your number</span><span class="fact">You approve every message</span></div>
+  </div>
+
+  <div class="mods" id="mods">
+    <button class="mod on" data-s="missed"><span class="done">✓ booked</span><span class="k">01 · Catch</span><b>Missed calls</b><span>Texts back in seconds and books the job</span></button>
+    <button class="mod" data-s="quote"><span class="done">✓ won</span><span class="k">02 · Close</span><b>Quote chaser</b><span>Follows up quotes that went quiet</span></button>
+    <button class="mod" data-s="winter"><span class="done">✓ booked</span><span class="k">03 · Fill</span><b>Winter pipe check</b><span>Brings past customers back on slow days</span></button>
+    <button class="mod" data-s="boiler"><span class="done">✓ earned</span><span class="k">04 · Earn</span><b>Boiler referrals</b><span>Passes gas work on and pays you for it</span></button>
+  </div>
+
+  <div class="stage">
+    <div>
+      <div class="phone"><div class="screen">
+        <div class="bar"><div class="av">AF</div><div><b>A Ford Plumbing</b><span>replies instantly, even mid-job</span></div></div>
+        <div class="msgs" id="msgs"></div>
+        <div class="quick" id="quick"></div>
+      </div></div>
+      <p class="hint">You're the customer. Tap a reply.</p>
+    </div>
+    <div class="side">
+      <h3 id="sTitle"></h3>
+      <p id="sDesc"></p>
+      <div class="why"><small>Why it makes money</small><span id="sWhy"></span></div>
+      <div class="diary">
+        <div class="dh"><b>Your diary this week</b><span class="total" id="tot">£0</span></div>
+        <div id="jobs"><div class="empty">Jobs the system books show up here. Play through the four tabs above.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>What it could add each month</h2>
+    <p class="sub">Example numbers. Move the sliders to match how your weeks actually go.</p>
+    <div class="calc">
+      <div>
+        <div class="grp"><h4>01 Missed calls</h4>
+          <div class="row"><label>Callers a week who'd ring someone else <span class="val" id="vA"></span></label><input type="range" id="a" min="0" max="10" step="1" value="2"></div>
+          <div class="row"><label>Average job value <span class="val" id="vJ"></span></label><input type="range" id="j" min="60" max="600" step="10" value="150"></div></div>
+        <div class="grp"><h4>02 Quotes</h4>
+          <div class="row"><label>Quotes a month that go quiet <span class="val" id="vQ"></span></label><input type="range" id="q" min="0" max="20" step="1" value="6"></div>
+          <div class="row"><label>Average quote value <span class="val" id="vQV"></span></label><input type="range" id="qv" min="100" max="3000" step="50" value="350"></div>
+          <div class="row"><label>Won back by follow-up <span class="val" id="vW"></span></label><input type="range" id="w" min="5" max="40" step="5" value="20"></div></div>
+        <div class="grp"><h4>03 Past customers</h4>
+          <div class="row"><label>Past customers on your list <span class="val" id="vP"></span></label><input type="range" id="p" min="50" max="2000" step="50" value="300"></div>
+          <div class="row"><label>Who book the winter check <span class="val" id="vB"></span></label><input type="range" id="bk" min="1" max="15" step="1" value="4"></div>
+          <div class="row"><label>Winter check price <span class="val" id="vC"></span></label><input type="range" id="c" min="0" max="120" step="5" value="65"></div></div>
+        <div class="grp"><h4>04 Boiler referrals</h4>
+          <div class="row"><label>Boiler enquiries a month <span class="val" id="vR"></span></label><input type="range" id="r" min="0" max="20" step="1" value="4"></div>
+          <div class="row"><label>Referral fee per job <span class="val" id="vF"></span></label><input type="range" id="f" min="10" max="60" step="5" value="25"></div></div>
+      </div>
+      <div class="res">
+        <div style="font-size:14px;opacity:.85">Extra work a month, roughly</div>
+        <div class="big" id="out"></div>
+        <div class="yr" id="yr"></div>
+        <ul><li><span>Missed calls booked</span><b id="o1"></b></li><li><span>Quotes won back</span><b id="o2"></b></li><li><span>Winter checks <small>(one campaign)</small></span><b id="o3"></b></li><li><span>Boiler referral fees</span><b id="o4"></b></li></ul>
+      </div>
+    </div>
+    <p class="note">These are estimates, not promises. The winter check is one campaign spread over a month. Prices, wording and your referral partner are all yours to choose.</p>
+  </section>
+
+  <section>
+    <h2>How it gets set up</h2>
+    <p class="sub">You don't need a new app or a new number. You keep working exactly as you do now.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>20-minute call</h3><p>We agree your wording, your prices, your working hours and which slots it can offer.</p></div>
+      <div class="step"><div class="n">02</div><h3>We plug it in</h3><p>Calls you don't answer get an instant text. Quotes and past customers go in from your phone contacts, invoices or spreadsheet.</p></div>
+      <div class="step"><div class="n">03</div><h3>You get the bookings</h3><p>You get a WhatsApp for every booking, and you can take over any conversation whenever you like.</p></div>
+    </div>
+    <p class="note">We only message people who can lawfully be contacted, and every marketing message includes an opt-out. Gas work is only ever passed to a Gas Safe registered engineer.</p>
+  </section>
+
+  <div class="cta">
+    <h2>Want this running before the cold snap?</h2>
+    <p class="sub" style="margin:0 auto 26px">10 minutes on the phone. I'll show you how it would work on your own calls and customers.</p>
+    <a class="btn" href="https://wa.me/447576232092?text=Hi%20Aryadev%2C%20saw%20the%20A%20Ford%20Plumbing%20demo" target="_blank" rel="noopener">WhatsApp Aryadev</a>
+  </div>
+</div>
+<footer>A preview built for A Ford Plumbing by Codzo. Not affiliated with or published by the business. Customer names and jobs are examples.</footer>
+
+<script>
+const S = {
+ missed:{title:"01 · Never lose a missed call",
+  desc:"When you can't pick up because you're under a sink or driving, the caller gets a text within seconds. It finds out the problem and books them in before they ring the next plumber.",
+  why:"Most people who reach voicemail just call someone else. In winter those calls are leaks and bursts, and they're the best-paid jobs of the year.",
+  steps:[
+   {sys:"📞 Missed call · 07700 900412 · 10:42 (you're on a job)",red:true},
+   {biz:"Hi, it's A Ford Plumbing. Sorry I missed you, I'm on a job right now. What's the problem? I'll get you sorted."},
+   {opts:[["Pipe's leaking under the kitchen sink!","leak"],["Toilet won't stop running","toilet"]]},
+   {biz:"Thanks. If water's still coming through, turn off your stopcock. It's usually under the kitchen sink. What's your postcode?",when:"leak"},
+   {biz:"No problem, that's usually a quick fix. What's your postcode?",when:"toilet"},
+   {opts:[["M20 4BX","pc"]]},
+   {biz:"I can be with you today 2–4pm or tomorrow 8–10am. Which suits?"},
+   {opts:[["Today 2–4pm please","t"],["Tomorrow morning","m"]]},
+   {biz:"Booked ✅ You'll get a text when I'm on my way. Thanks!"},
+   {book:{t:"Leak repair · M20",d:"Missed call → booked in 2 mins",v:150,src:"Missed call"},toast:["New job from a missed call","Leak repair, M20. Added to your diary."]}
+  ]},
+ quote:{title:"02 · Win back quiet quotes",
+  desc:"When a quote has had no reply for two days, it sends a friendly nudge in your name, answers simple questions and offers a date. If there's still nothing, it tries once more on day 7, then stops.",
+  why:"Quotes usually go quiet because people get busy, not because they said no. One polite follow-up wins a good share of them back, and you don't have to chase anyone.",
+  steps:[
+   {sys:"Quote sent 2 days ago · New bathroom sink & taps · £340 · no reply"},
+   {biz:"Hi Sarah, just checking you got the quote for the new sink and taps (£340, including parts and taking the old one away). Any questions, just ask. I've got a slot free next Thursday if you'd like it."},
+   {opts:[["Sorry, been mad busy! Thursday works","yes"],["Any chance it's cheaper?","price"]]},
+   {biz:"Totally understand. That price covers the parts, fitting and taking the old one away, so there are no extras on the day. Shall I hold Thursday for you?",when:"price"},
+   {opts:[["Go on then, Thursday","yes2"]],when:"price"},
+   {biz:"Brilliant, Thursday's yours ✅ I'll text the day before to confirm the time."},
+   {book:{t:"Sink & taps fit",d:"Quote chased → won",v:340,src:"Quote"},toast:["Quote won","Sarah accepted £340. Booked for Thursday."]}
+  ]},
+ winter:{title:"03 · Fill slow days with past customers",
+  desc:"One friendly message goes to people you've already done work for, offering a winter pipe check before the freeze. Replies are answered and booked into your quiet slots.",
+  why:"Your 295 five-star reviews show these customers already trust you. A frozen or burst pipe is far more expensive than a check, so the offer sells itself.",
+  steps:[
+   {sys:"Sent to your past customers · 'Winter pipe check' campaign"},
+   {biz:"Hi Dave, it's A Ford Plumbing. You had some work done with us a while back. With the cold snap coming, I'm doing winter pipe checks for past customers: outside taps, loft and garage pipes, lagging and stopcock, all in about 30 mins for £65. Want a slot? (Reply STOP to opt out)"},
+   {opts:[["Yes please, what have you got?","y"],["What does it cover?","what"]]},
+   {biz:"I check every exposed pipe and outside tap, lag anything at risk, test your stopcock so you can turn the water off fast, and point out anything that could burst. You get a quick written note at the end.",when:"what"},
+   {opts:[["Sounds good, book me in","y2"]],when:"what"},
+   {biz:"I've got Tuesday 9am or Wednesday 3pm."},
+   {opts:[["Tuesday 9am","tu"],["Wednesday 3pm","we"]]},
+   {biz:"Booked ✅ See you then. It's worth knowing where your stopcock is before the frost anyway!"},
+   {book:{t:"Winter pipe check",d:"Past customer → booked from one text",v:65,src:"Winter"},toast:["Past customer booked","Winter pipe check added to a quiet slot."]}
+  ]},
+ boiler:{title:"04 · Get paid on gas work you don't do",
+  desc:"When a customer asks about a boiler, it doesn't just say no. It passes them to a Gas Safe registered engineer you've agreed to work with, and you get a referral fee for every job.",
+  why:"In winter, lots of your customers will ask about boilers. Right now those enquiries go nowhere. This way you keep the customer happy and still earn from it.",
+  steps:[
+   {me:"Hi, can you service my boiler before Christmas?"},
+   {biz:"Thanks for asking! I don't do gas work myself, but I work with a Gas Safe registered engineer local to you. Want me to pass your details on? They'll be in touch today."},
+   {opts:[["Yes please","y"],["Are they any good?","good"]]},
+   {biz:"They're the engineer I recommend to my own customers, and they're on the Gas Safe Register. If you need any plumbing done while they're there, just let me know.",when:"good"},
+   {opts:[["Great, pass my details on","y2"]],when:"good"},
+   {biz:"Done ✅ They'll call you today. If you ever need plumbing, you know where I am."},
+   {book:{t:"Boiler referral",d:"Passed to Gas Safe partner",v:25,src:"Referral"},toast:["Referral fee earned","Boiler enquiry passed to your Gas Safe partner."]}
+  ]}
+};
+const msgs=document.getElementById('msgs'),quick=document.getElementById('quick');
+let run=0,path=new Set(),booked={},total=0;
+const now=()=>{const d=new Date();return d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function add(cls,txt){const el=document.createElement('div');el.className=cls;el.textContent=txt;if(cls.startsWith('m')){const t=document.createElement('time');t.textContent=now();el.appendChild(t)}msgs.appendChild(el);msgs.scrollTop=msgs.scrollHeight}
+async function typing(id){const t=document.createElement('div');t.className='typing';t.style.display='block';t.innerHTML='<i></i><i></i><i></i>';msgs.appendChild(t);msgs.scrollTop=msgs.scrollHeight;await wait(900);t.remove();return id===run}
+function toast(h,b){document.getElementById('toastHead').textContent=h;document.getElementById('toastBody').textContent=b;const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3600)}
+function renderJobs(){const j=document.getElementById('jobs');const list=Object.values(booked);if(!list.length)return;j.innerHTML=list.map(x=>`<div class="job"><div><b><span class="src">${x.src}</span>${x.t}</b><span>${x.d}</span></div><div class="v">£${x.v}</div></div>`).join('');document.getElementById('tot').textContent='£'+total}
+async function play(key){
+ const id=++run;path=new Set();msgs.innerHTML='';quick.innerHTML='';
+ const s=S[key];document.getElementById('sTitle').textContent=s.title;document.getElementById('sDesc').textContent=s.desc;document.getElementById('sWhy').textContent=s.why;
+ document.querySelectorAll('.mod').forEach(m=>m.classList.toggle('on',m.dataset.s===key));
+ for(const st of s.steps){
+  if(id!==run)return;
+  if(st.when&&!path.has(st.when))continue;
+  if(st.sys){await wait(400);if(id!==run)return;add('sys'+(st.red?' red':''),st.sys)}
+  else if(st.me){await wait(500);if(id!==run)return;add('m me',st.me)}
+  else if(st.biz){if(!await typing(id))return;add('m biz',st.biz)}
+  else if(st.opts){const pick=await new Promise(res=>{quick.innerHTML='';st.opts.forEach(([label,k])=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>res([label,k]);quick.appendChild(b)})});if(id!==run)return;quick.innerHTML='';add('m me',pick[0]);path.add(pick[1])}
+  else if(st.book){if(!booked[key]){booked[key]=st.book;total+=st.book.v;renderJobs()}document.querySelector(`.mod[data-s="${key}"]`).classList.add('ok');toast(...st.toast);
+   const next=Object.keys(S).find(k=>!booked[k]);if(next){const b=document.createElement('button');b.textContent='Next: '+S[next].title.split('· ')[1]+' →';b.onclick=()=>play(next);quick.appendChild(b)}else{const b=document.createElement('button');b.textContent='See what it adds up to ↓';b.onclick=()=>document.querySelector('section').scrollIntoView({behavior:'smooth'});quick.appendChild(b)}}
+ }
+}
+document.querySelectorAll('.mod').forEach(m=>m.onclick=()=>play(m.dataset.s));
+play('missed');
+// calculator
+const $=id=>document.getElementById(id),gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+function calc(){const a=+$('a').value,j=+$('j').value,q=+$('q').value,qv=+$('qv').value,w=+$('w').value,p=+$('p').value,bk=+$('bk').value,c=+$('c').value,r=+$('r').value,f=+$('f').value;
+ $('vA').textContent=a;$('vJ').textContent=gbp(j);$('vQ').textContent=q;$('vQV').textContent=gbp(qv);$('vW').textContent=w+'%';$('vP').textContent=p;$('vB').textContent=bk+'%';$('vC').textContent=gbp(c);$('vR').textContent=r;$('vF').textContent=gbp(f);
+ const o1=a*j*4.33,o2=q*qv*w/100,o3=p*bk/100*c,o4=r*f,t=o1+o2+o3+o4;
+ $('o1').textContent=gbp(o1);$('o2').textContent=gbp(o2);$('o3').textContent=gbp(o3);$('o4').textContent=gbp(o4);$('out').textContent=gbp(t);
+ $('yr').textContent='Missed calls, quotes and referrals alone come to about '+gbp((o1+o2+o4)*12)+' a year.'}
+document.querySelectorAll('input[type=range]').forEach(i=>i.oninput=calc);calc();
+</script>
+</body>
+</html>
