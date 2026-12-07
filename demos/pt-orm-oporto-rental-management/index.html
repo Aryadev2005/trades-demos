@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Owner Engine for ORM- Oporto Rental Management</title>
+<meta name="description" content="More property owners messaging you first. Private preview.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trades-demos.vercel.app/pt-orm-oporto-rental-management/">
+<meta property="og:title" content="Owner Engine for ORM- Oporto Rental Management">
+<meta property="og:description" content="More property owners messaging you first. Private preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<!-- Owner Engine demo for Portugal holiday-rental managers. build_pt.py replaces the CONFIG block from pt_leads.json. -->
+<script id="config" type="application/json">
+/*CONFIG*/{
+  "business": "ORM- Oporto Rental Management",
+  "domain": "oportorentalm.com",
+  "town": "Porto",
+  "concelho": "Porto",
+  "region": "Porto & North",
+  "lang": "en",
+  "focus": "apartments",
+  "villas": 573,
+  "apartments": 8744,
+  "new_villas_12m": 48,
+  "new_apts_12m": 678,
+  "samples": [
+    {
+      "Denominacao": "Serralves 756 studio",
+      "Freguesia": "União das freguesias de Lordelo do Ouro e Massarelos",
+      "NrUtentes": 2,
+      "DataRegisto": 1796430326000
+    },
+    {
+      "Denominacao": "The Moon - Lunar Eclipse Apartment 2",
+      "Freguesia": "Bonfim",
+      "NrUtentes": 2,
+      "DataRegisto": 1796430324000
+    },
+    {
+      "Denominacao": "The Moon - Waxing Gibbous Apartment (1)",
+      "Freguesia": "Bonfim",
+      "NrUtentes": 2,
+      "DataRegisto": 1796430323000
+    },
+    {
+      "Denominacao": "The Moon - Moonshine Apartment (R/C)",
+      "Freguesia": "Bonfim",
+      "NrUtentes": 4,
+      "DataRegisto": 1796430322000
+    },
+    {
+      "Denominacao": "Apto Firmeza 157",
+      "Freguesia": "União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "NrUtentes": 2,
+      "DataRegisto": 1796395583000
+    },
+    {
+      "Denominacao": "Vera Cruz 1I",
+      "Freguesia": "Bonfim",
+      "NrUtentes": 4,
+      "DataRegisto": 1796384323000
+    }
+  ],
+  "reply_wa": "447576232092",
+  "built_by": "Aryadev Chatterjee, Codzo"
+}/*END*/
+</script>
+<style>
+:root{
+  --ocean:#0F3B4C; --ocean-2:#16506A; --sand:#F6F1E8; --paper:#FCFAF6; --terra:#C0603A;
+  --ink:#14191C; --muted:#5F676C; --line:#E4DED3; --ok:#2E7D5B;
+  --sans:'Inter Tight',system-ui,-apple-system,sans-serif; --serif:'Newsreader',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.banner{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:9px 16px;opacity:.95}
+.banner b{color:#F2C9A8}
+header.hero{background:var(--ocean);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+header.hero:after{content:"";position:absolute;right:-180px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,201,168,.22),transparent 65%)}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#F2C9A8;font-weight:600}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.6vw,54px);line-height:1.08;margin:14px 0 18px;max-width:880px;letter-spacing:-.01em}
+.hero p.sub{font-size:19px;max-width:680px;color:rgba(255,255,255,.82)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px;max-width:820px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.stat span{font-size:13px;color:rgba(255,255,255,.72)}
+.src{font-size:12px;color:rgba(255,255,255,.55);margin-top:12px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin-bottom:10px;letter-spacing:-.01em}
+.lead{color:var(--muted);font-size:17px;max-width:680px;margin-bottom:28px}
+.browser{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 24px 60px -30px rgba(15,59,76,.35)}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#F1EEE8;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#D8D2C7;display:block}
+.bar .url{margin-left:10px;font-size:12.5px;color:var(--muted);background:#fff;border-radius:8px;padding:4px 12px;flex:1;max-width:420px}
+.owner{display:grid;grid-template-columns:1.05fr .95fr;gap:0}
+.owner .pitch{padding:38px 34px;background:linear-gradient(160deg,var(--sand),#fff)}
+.owner .pitch h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.15;margin-bottom:12px}
+.owner .pitch p{color:var(--muted);margin-bottom:18px}
+.ticks{list-style:none;padding:0;display:grid;gap:9px;font-size:15px}
+.ticks li:before{content:"✓";color:var(--ok);font-weight:700;margin-right:9px}
+.langs{display:flex;gap:6px;flex-wrap:wrap;margin-top:20px}
+.langs span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#fff}
+.calc{padding:34px;border-left:1px solid var(--line)}
+.calc h4{font-size:15px;font-weight:600;margin-bottom:16px}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px}
+select,input{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.result{margin-top:18px;background:var(--ocean);color:#fff;border-radius:12px;padding:16px 18px}
+.result b{font-size:26px;font-weight:600;letter-spacing:-.02em;display:block}
+.result small{color:rgba(255,255,255,.7);font-size:12px}
+.btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;font-weight:600;border:0;border-radius:10px;padding:13px 18px;font-size:15px;cursor:pointer;width:100%;text-align:center;margin-top:12px}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:#F7F4EE;font-weight:600}
+td .tag{font-size:12px;background:#E7F2EC;color:var(--ok);padding:3px 8px;border-radius:999px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.step em{font-style:normal;font-size:13px;color:var(--terra);font-weight:700}
+.step h3{font-size:18px;margin:8px 0 6px}
+.step p{color:var(--muted);font-size:15px}
+.offer{background:var(--ocean);color:#fff;border-radius:20px;padding:40px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.offer h2{color:#fff}
+.offer p{color:rgba(255,255,255,.8);font-size:17px}
+.offer ul{margin-top:16px;padding-left:0;list-style:none;display:grid;gap:8px;color:rgba(255,255,255,.88)}
+.offer ul li:before{content:"→";color:#F2C9A8;margin-right:9px}
+.offer .btn{font-size:17px;padding:16px}
+footer{padding:28px 0 40px;font-size:13px;color:var(--muted)}
+.empty{color:var(--muted);font-size:15px;padding:18px;border:1px dashed var(--line);border-radius:12px;background:#fff}
+@media(max-width:820px){.owner,.offer{grid-template-columns:1fr}.calc{border-left:0;border-top:1px solid var(--line)}.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.hide-m{display:none}}
+</style>
+</head>
+<body>
+<div class="banner" id="banner"></div>
+<header class="hero"><div class="wrap">
+  <div class="kicker" id="kicker"></div>
+  <h1 id="h1"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="stats" id="stats"></div>
+  <div class="src" id="src"></div>
+</div></header>
+
+<section><div class="wrap">
+  <h2 id="s1h"></h2>
+  <p class="lead" id="s1p"></p>
+  <div class="browser">
+    <div class="bar"><i></i><i></i><i></i><div class="url" id="url"></div></div>
+    <div class="owner">
+      <div class="pitch">
+        <h3 id="oh"></h3>
+        <p id="op"></p>
+        <ul class="ticks" id="oticks"></ul>
+        <div class="langs" id="langs"></div>
+      </div>
+      <div class="calc">
+        <h4 id="ch"></h4>
+        <div class="row">
+          <div><label id="lbBed"></label><select id="bed"></select></div>
+          <div><label id="lbPool"></label><select id="pool"></select></div>
+        </div>
+        <label id="lbBeach"></label><select id="beach"></select>
+        <div class="result"><small id="rlab"></small><b id="rval"></b><small id="rnote"></small></div>
+        <label id="lbWa"></label><input id="wa" placeholder="+44 …">
+        <button class="btn" id="cta" type="button"></button>
+        <p class="note" id="cnote"></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 id="s2h"></h2>
+  <p class="lead" id="s2p"></p>
+  <div id="tbl"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 id="s3h"></h2>
+  <p class="lead" id="s3p"></p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section style="border:0"><div class="wrap">
+  <div class="offer">
+    <div><h2 id="offh"></h2><p id="offp"></p><ul id="offl"></ul></div>
+    <div><a class="btn" id="offbtn" target="_blank" rel="noopener"></a><p class="note" style="color:rgba(255,255,255,.65)" id="offnote"></p></div>
+  </div>
+</div></section>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+const C=JSON.parse(document.getElementById('config').textContent.replace('/*CONFIG*/','').replace('/*END*/',''));
+const PT=C.lang==='pt', V=C.focus!=='apartments';
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n==null?'':Number(n).toLocaleString(PT?'pt-PT':'en-GB');
+const place=C.concelho||C.town||C.region;
+const unitEN=V?'holiday villas':'holiday-rental apartments', unitPT=V?'moradias em Alojamento Local':'apartamentos em Alojamento Local';
+const total=V?C.villas:C.apartments, fresh=V?C.new_villas_12m:C.new_apts_12m;
+const hasStats=total!=null;
+const T=PT?{
+  banner:`Pré-visualização criada para <b>${esc(C.business)}</b> por ${esc(C.built_by)}. Página privada, não indexada.`,
+  kicker:`Motor de Proprietários · ${C.business}`,
+  h1:hasStats&&fresh?`${fmt(fresh)} novas ${unitPT} registadas em ${place} nos últimos 12 meses. Cada uma é um proprietário a escolher gestor.`:`Quando um proprietário em ${C.town||C.region} procura “gestão de alojamento local”, a ${C.business} aparece primeiro?`,
+  sub:`Isto é a página e o sistema que põe a ${C.business} à frente desses proprietários, antes de falarem com mais alguém.`,
+  stats:hasStats?[[fmt(total),`${V?'moradias':'apartamentos'} em AL registados em ${place}`],[fmt(fresh),'novos registos nos últimos 12 meses'],['< 60 s','do pedido do proprietário ao seu WhatsApp']]:[[C.region,'mercado-alvo'],['5 línguas','PT · EN · DE · NL · FR'],['< 60 s','do pedido ao seu WhatsApp']],
+  src:hasStats?'Fonte: Registo Nacional de Alojamento Local (RNAL), Turismo de Portugal, dados abertos.':'',
+  s1h:'O que o proprietário vê',s1p:`Uma página só para proprietários, na língua deles, com uma estimativa de rendimento. O contacto chega ao WhatsApp da ${C.business}.`,
+  url:`${C.domain}/proprietarios`,
+  oh:`Tem ${V?'uma moradia':'um apartamento'} em ${C.town||place}? Veja quanto pode render com a ${C.business}.`,
+  op:'Gestão completa: preços, reservas, hóspedes, limpeza, manutenção e licença AL. Relatórios mensais claros.',
+  ticks:['Estimativa em 30 segundos','Sem compromisso, sem exclusividade forçada','Equipa local, resposta no próprio dia'],
+  ch:'Estimativa de rendimento anual',bed:'Quartos',pool:'Piscina',beach:'Distância à praia',
+  poolO:['Com piscina','Sem piscina'],beachO:['A pé (< 1 km)','Curta viagem de carro','Interior / campo'],
+  rlab:'Receita bruta estimada por ano',rnote:`Valores de exemplo. Calibrados com os dados reais da ${C.business} antes do lançamento.`,
+  wa:'O seu WhatsApp',cta:'Receber a minha estimativa detalhada',cnote:`O pedido chega ao WhatsApp da ${C.business} em menos de um minuto.`,
+  s2h:`Novos registos perto de si`,s2p:`Os registos mais recentes em ${place} no RNAL. No sistema real, a ${C.business} vê esta lista todos os dias e sabe exatamente que zonas trabalhar.`,
+  th:['Alojamento','Freguesia','Hóspedes','Registado'],empty:'Lista disponível no painel real assim que o registo regional for ligado.',
+  s3h:'Como funciona',s3p:'Três peças, montadas por nós, a trabalhar para a sua equipa.',
+  steps:[['01','Ser encontrado',`Página de proprietários em PT, EN, DE, NL e FR, otimizada para Google e para respostas de IA (ChatGPT, Gemini) quando alguém pergunta “melhor gestão de alojamento local em ${C.town||place}”.`],['02','Captar',`A estimativa de rendimento transforma visitas em contactos. Cada pedido chega ao WhatsApp da ${C.business} com quartos, zona e piscina.`],['03','Converter','Seguimento automático, relatório de rendimento em PDF com a sua marca e lembretes até o proprietário assinar.']],
+  offh:'A configuração é por nossa conta.',offp:`Só paga quando o sistema começar a trazer contactos de proprietários à ${C.business}.`,
+  offl:['Página de proprietários em 5 línguas','Estimador de rendimento + WhatsApp','Seguimento automático e relatórios','Pronto em 7 dias'],
+  offbtn:'Responder SIM no WhatsApp',offmsg:`SIM, quero ver o Motor de Proprietários para a ${C.business}`,offnote:`Feito por ${C.built_by}.`,
+  foot:`Pré-visualização privada para ${C.business}. Dados de registo: RNAL / Turismo de Portugal (dados abertos). Valores do estimador são exemplos.`
+}:{
+  banner:`Preview built for <b>${esc(C.business)}</b> by ${esc(C.built_by)}. Private page, not indexed.`,
+  kicker:`Owner Engine · ${C.business}`,
+  h1:hasStats&&fresh?`${fmt(fresh)} new ${unitEN} registered in ${place} in the last 12 months. Every one is an owner choosing a manager.`:`When a property owner in ${C.town||C.region} searches “holiday rental management”, does ${C.business} come up first?`,
+  sub:`This is the page and system that puts ${C.business} in front of those owners before they speak to anyone else.`,
+  stats:hasStats?[[fmt(total),`licensed ${V?'holiday villas':'holiday apartments'} in ${place}`],[fmt(fresh),'new registrations in the last 12 months'],['< 60 s','from owner enquiry to your WhatsApp']]:[[C.region,'target market'],['5 languages','EN · PT · DE · NL · FR'],['< 60 s','from enquiry to your WhatsApp']],
+  src:hasStats?'Source: Portugal’s national AL register (RNAL), Turismo de Portugal open data.':'',
+  s1h:'What owners see',s1p:`A page made only for owners, in their own language, with an instant earnings estimate. The lead lands on ${C.business}’s WhatsApp.`,
+  url:`${C.domain}/owners`,
+  oh:`Own ${V?'a villa':'an apartment'} in ${C.town||place}? See what it could earn with ${C.business}.`,
+  op:'Full management: pricing, bookings, guests, cleaning, maintenance and your AL licence. Clear monthly owner reports.',
+  ticks:['Estimate in 30 seconds','No obligation, no lock-in','Local team, same-day replies'],
+  ch:'Annual earnings estimate',bed:'Bedrooms',pool:'Pool',beach:'Distance to beach',
+  poolO:['Private pool','No pool'],beachO:['Walk (< 1 km)','Short drive','Inland / countryside'],
+  rlab:'Estimated gross rental income per year',rnote:`Example figures. Calibrated with ${C.business}’s real booking data before launch.`,
+  wa:'Your WhatsApp',cta:'Send me my detailed estimate',cnote:`The enquiry reaches ${C.business} on WhatsApp in under a minute.`,
+  s2h:'Fresh on the register near you',s2p:`The latest registrations in ${place} on the national AL register. In the live system ${C.business} sees this list every day, so you know exactly which areas to work.`,
+  th:['Property','Parish','Guests','Registered'],empty:'This list switches on in the live dashboard once the regional register is connected.',
+  s3h:'How it works',s3p:'Three pieces, set up by us, working for your team.',
+  steps:[['01','Get found',`An owners’ page in English, Portuguese, German, Dutch and French, built to rank on Google and to be the answer when owners ask ChatGPT or Gemini for “the best villa management in ${C.town||place}”.`],['02','Capture',`The earnings estimator turns visits into enquiries. Each one hits ${C.business}’s WhatsApp with bedrooms, area and pool already filled in.`],['03','Convert','Automatic follow-ups, a branded earnings report PDF for the owner, and reminders until they sign.']],
+  offh:'Setup is on us.',offp:`You only pay once it’s bringing ${C.business} owner enquiries.`,
+  offl:['Owners’ page in 5 languages','Earnings estimator wired to your WhatsApp','Automatic follow-ups and owner reports','Live in 7 days'],
+  offbtn:'Reply YES on WhatsApp',offmsg:`YES, show me the Owner Engine for ${C.business}`,offnote:`Built by ${C.built_by}.`,
+  foot:`Private preview for ${C.business}. Register data: RNAL / Turismo de Portugal open data. Estimator figures are examples.`
+};
+document.documentElement.lang=PT?'pt-PT':'en';
+const $=id=>document.getElementById(id);
+$('banner').innerHTML=T.banner;
+['kicker','h1','sub','src','s1h','s1p','url','oh','op','ch','rlab','rnote','cnote','s2h','s2p','s3h','s3p','offh','offp','offnote','foot'].forEach(k=>$(k).textContent=T[k]);
+$('lbBed').textContent=T.bed;$('lbPool').textContent=T.pool;$('lbBeach').textContent=T.beach;$('lbWa').textContent=T.wa;$('cta').textContent=T.cta;
+$('stats').innerHTML=T.stats.map(s=>`<div class="stat"><b></b><span></span></div>`).join('');
+[...$('stats').children].forEach((el,i)=>{el.querySelector('b').textContent=T.stats[i][0];el.querySelector('span').textContent=T.stats[i][1]});
+$('oticks').innerHTML=T.ticks.map(()=>'<li></li>').join('');[...$('oticks').children].forEach((li,i)=>li.textContent=T.ticks[i]);
+$('langs').innerHTML=['🇬🇧 English','🇵🇹 Português','🇩🇪 Deutsch','🇳🇱 Nederlands','🇫🇷 Français'].map(l=>`<span>${l}</span>`).join('');
+$('bed').innerHTML=(V?[1,2,3,4,5,6]:[0,1,2,3]).map(n=>`<option value="${n}" ${n===(V?3:1)?'selected':''}>${n===0?'T0':n}</option>`).join('');
+$('pool').innerHTML=T.poolO.map((o,i)=>`<option value="${i}">${o}</option>`).join('');
+$('beach').innerHTML=T.beachO.map((o,i)=>`<option value="${i}">${o}</option>`).join('');
+if(!V){$('pool').value=1}
+function calc(){
+  const b=+$('bed').value, pool=$('pool').value==='0', beach=+$('beach').value;
+  const nightly=V?({1:95,2:140,3:200,4:270,5:350,6:430}[b]):({0:80,1:100,2:135,3:175}[b]);
+  let adr=nightly*(pool&&V?1.2:1)*[1.12,1,0.85][beach];
+  const occ=V?[0.42,0.58]:[0.62,0.78];
+  const lo=Math.round(adr*365*occ[0]/500)*500, hi=Math.round(adr*365*occ[1]/500)*500;
+  $('rval').textContent=`€${fmt(lo)} – €${fmt(hi)}`;
+}
+['bed','pool','beach'].forEach(id=>$(id).addEventListener('change',calc));calc();
+$('cta').addEventListener('click',()=>{$('cnote').textContent=PT?'✓ Demonstração: no sistema real, este pedido chega agora ao vosso WhatsApp.':'✓ Demo: in the live system this enquiry now lands on your WhatsApp.'});
+const rows=(C.samples||[]);
+if(rows.length){
+  const d=ms=>new Date(ms).toLocaleDateString(PT?'pt-PT':'en-GB',{month:'short',year:'numeric'});
+  $('tbl').innerHTML=`<table><thead><tr>${T.th.map((h,i)=>`<th class="${i===2?'hide-m':''}">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(()=>'<tr><td></td><td></td><td class="hide-m"></td><td></td></tr>').join('')}</tbody></table>`;
+  [...$('tbl').querySelectorAll('tbody tr')].forEach((tr,i)=>{const r=rows[i],td=tr.children;td[0].textContent=r.Denominacao;td[1].textContent=r.Freguesia;td[2].textContent=r.NrUtentes||'';td[3].innerHTML='<span class="tag"></span>';td[3].firstChild.textContent=d(r.DataRegisto)});
+}else{$('tbl').innerHTML=`<div class="empty"></div>`;$('tbl').firstChild.textContent=T.empty}
+$('steps').innerHTML=T.steps.map(()=>'<div class="step"><em></em><h3></h3><p></p></div>').join('');
+[...$('steps').children].forEach((el,i)=>{el.querySelector('em').textContent=T.steps[i][0];el.querySelector('h3').textContent=T.steps[i][1];el.querySelector('p').textContent=T.steps[i][2]});
+$('offl').innerHTML=T.offl.map(()=>'<li></li>').join('');[...$('offl').children].forEach((li,i)=>li.textContent=T.offl[i]);
+$('offbtn').textContent=T.offbtn;$('offbtn').href=`https://wa.me/${C.reply_wa}?text=${encodeURIComponent(T.offmsg)}`;
+</script>
+</body>
+</html>
