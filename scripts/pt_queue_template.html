@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portugal villa managers · WhatsApp queue</title>
+<style>
+:root{--ink:#14191C;--muted:#5F676C;--line:#E4DED3;--ocean:#0F3B4C;--terra:#C0603A;--ok:#2E7D5B;--paper:#FCFAF6}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--paper);color:var(--ink)}
+header{position:sticky;top:0;background:var(--ocean);color:#fff;padding:14px 18px;z-index:5}
+header h1{font-size:18px;font-weight:600}header p{font-size:13px;opacity:.8;margin-top:3px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.bar button,.bar select{font:inherit;font-size:13px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:#fff;color:var(--ocean)}
+.count{margin-left:auto;font-size:13px;background:rgba(255,255,255,.12);padding:6px 10px;border-radius:8px}
+main{max-width:860px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.card.sent{opacity:.5}.card.replied{border-color:var(--ok);box-shadow:0 0 0 2px #E7F2EC}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.top b{font-size:16px}.meta{font-size:13px;color:var(--muted)}
+.pill{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:#EEF3F5;color:var(--ocean)}
+.pill.PT{background:#F7EBE5;color:var(--terra)}
+pre{white-space:pre-wrap;font:inherit;font-size:14px;line-height:1.45;background:#F7F4EE;border-radius:10px;padding:12px;margin:10px 0}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts a,.acts button{font:inherit;font-size:14px;font-weight:600;text-decoration:none;border-radius:9px;padding:9px 13px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.acts .wa{background:#1FA855;color:#fff;border-color:#1FA855}
+.tip{font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px;line-height:1.5}
+</style></head><body>
+<header><h1>Portugal villa & holiday-rental managers · first pitch</h1>
+<p id="sub"></p>
+<div class="bar">
+<button data-f="all" class="on">All</button><button data-f="EN">English</button><button data-f="PT">Português</button>
+<select id="region"><option value="">All regions</option></select>
+<button data-f="todo">Not sent</button><button data-f="replied">Replied</button>
+<span class="count" id="count"></span></div></header>
+<main>
+<div class="tip"><b>How to send.</b> Tap <b>Open WhatsApp</b>, check the message, send, then tap <b>Mark sent</b>. Keep to about 20 new chats a day per number, and send between 9 and 11am Lisbon time (2:30 to 4:30pm IST). If someone says no, delete their demo folder and push. Numbers come from each company's own website: “site WhatsApp button” is the strongest, and “mobile on site” may not have WhatsApp.</div>
+<div id="list"></div></main>
+<script>
+const ROWS=/*ROWS*/[];
+const KEY='pt-queue-v1';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+let filt='all',reg='';
+const today=new Date().toISOString().slice(0,10);
+const regs=[...new Set(ROWS.map(r=>r.region))];const sel=document.getElementById('region');
+regs.forEach(r=>{const o=document.createElement('option');o.value=r;o.textContent=r;sel.appendChild(o)});
+sel.onchange=()=>{reg=sel.value;draw()};
+document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;draw()});
+function draw(){
+  const list=document.getElementById('list');list.innerHTML='';
+  const rows=ROWS.filter(r=>(!reg||r.region===reg)&&(filt==='all'||(filt==='EN'||filt==='PT'?r.lang===filt:filt==='todo'?!st[r.id]?.sent:st[r.id]?.replied)));
+  rows.forEach(r=>{
+    const s=st[r.id]||{};const c=document.createElement('div');c.className='card'+(s.sent?' sent':'')+(s.replied?' replied':'');
+    c.innerHTML=`<div class="top"><b></b><span class="pill ${r.lang}">${r.lang}</span><span class="meta m1"></span></div><div class="meta m2"></div><pre></pre>
+    <div class="acts"><a class="wa" target="_blank" rel="noopener">Open WhatsApp</a><a class="demo" target="_blank" rel="noopener">View demo</a><button class="cp">Copy</button><button class="ms"></button><button class="rp"></button></div>`;
+    c.querySelector('b').textContent=r.b;c.querySelector('.m1').textContent=`${r.town} · ${r.region}`;
+    c.querySelector('.m2').textContent=`+${r.wa} · ${r.src} · ${r.site}`;c.querySelector('pre').textContent=r.msg;
+    c.querySelector('.wa').href=`https://wa.me/${r.wa}?text=${encodeURIComponent(r.msg)}`;c.querySelector('.demo').href=r.demo;
+    c.querySelector('.cp').onclick=e=>{navigator.clipboard?.writeText(r.msg);e.target.textContent='Copied'};
+    const ms=c.querySelector('.ms');ms.textContent=s.sent?'Sent ✓ (undo)':'Mark sent';
+    ms.onclick=()=>{st[r.id]={...s,sent:!s.sent,day:!s.sent?today:null};save();draw()};
+    const rp=c.querySelector('.rp');rp.textContent=s.replied?'Replied ✓':'Mark replied';
+    rp.onclick=()=>{st[r.id]={...s,replied:!s.replied};save();draw()};
+    list.appendChild(c)});
+  const sentToday=Object.values(st).filter(v=>v.sent&&v.day===today).length,sent=Object.values(st).filter(v=>v.sent).length,rep=Object.values(st).filter(v=>v.replied).length;
+  document.getElementById('count').textContent=`Today ${sentToday}/20 · Sent ${sent}/${ROWS.length} · Replies ${rep}`;
+  document.getElementById('sub').textContent=`${ROWS.length} managers · ${ROWS.filter(r=>r.lang==='EN').length} in English, ${ROWS.filter(r=>r.lang==='PT').length} in Portuguese · Algarve first`;
+}
+draw();
+</script></body></html>

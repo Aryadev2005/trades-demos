@@ -30,7 +30,8 @@ def build(lead):
     en = lead["lang"] != "pt"
     mod = "Moradia" if lead["focus"] == "villas" else "Apartamento"
     cfg = {**DEFAULTS,
-           "business": lead["business"], "domain": lead["domain"], "lang": lead["lang"],
+           "business": lead["business"],
+           "domain": lead["domain"] if not lead["domain"].startswith("maps.") else lead["slug"][3:] + ".pt", "lang": lead["lang"],
            "town": EN_NAMES.get(town, town) if en else town,
            "concelho": (EN_NAMES.get(conc, conc) if en else conc) if conc else None,
            "region": lead["region"], "focus": lead["focus"],

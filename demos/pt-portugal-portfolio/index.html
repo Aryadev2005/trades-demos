@@ -206,7 +206,7 @@ const hasStats=total!=null;
 const T=PT?{
   banner:`Pré-visualização criada para <b>${esc(C.business)}</b> por ${esc(C.built_by)}. Página privada, não indexada.`,
   kicker:`Motor de Proprietários · ${C.business}`,
-  h1:hasStats&&fresh?`${fmt(fresh)} novas ${unitPT} registadas em ${place} nos últimos 12 meses. Cada uma é um proprietário a escolher gestor.`:`Quando um proprietário em ${C.town||C.region} procura “gestão de alojamento local”, a ${C.business} aparece primeiro?`,
+  h1:hasStats&&fresh?(V?`${fmt(fresh)} novas moradias em Alojamento Local registadas em ${place} nos últimos 12 meses. Cada uma é um proprietário a escolher gestor.`:`${fmt(fresh)} novos apartamentos em Alojamento Local registados em ${place} nos últimos 12 meses. Cada um é um proprietário a escolher gestor.`):`Quando um proprietário em ${C.town||C.region} procura “gestão de alojamento local”, a ${C.business} aparece primeiro?`,
   sub:`Isto é a página e o sistema que põe a ${C.business} à frente desses proprietários, antes de falarem com mais alguém.`,
   stats:hasStats?[[fmt(total),`${V?'moradias':'apartamentos'} em AL registados em ${place}`],[fmt(fresh),'novos registos nos últimos 12 meses'],['< 60 s','do pedido do proprietário ao seu WhatsApp']]:[[C.region,'mercado-alvo'],['5 línguas','PT · EN · DE · NL · FR'],['< 60 s','do pedido ao seu WhatsApp']],
   src:hasStats?'Fonte: Registo Nacional de Alojamento Local (RNAL), Turismo de Portugal, dados abertos.':'',

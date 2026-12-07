@@ -53,3 +53,19 @@ Any field you leave out falls back to the defaults in `template.html`.
 > Hi James, saw Cork Roofers on Google: 92 reviews at 4.9, which is brilliant. But anyone who Googles you after a recommendation has nothing to click. I built you a quick site from your own reviews: [link]. If you like it, I can make it yours this week.
 
 Send it on WhatsApp or by text to the number on their listing, around 9 to 10am local time.
+
+## Portugal holiday-rental managers (Owner Engine demos)
+
+One page per manager showing how they'd win more property owners: real numbers from Portugal's open AL register (licensed villas and new registrations in their municipality, the latest registrations near them), an owners' page with an earnings estimator, and the offer. English or Portuguese per lead.
+
+```bash
+python3 build_pt.py                                   # rebuild every demo from pt_leads.json
+python3 scripts/pt_queue.py                           # out/Portugal Villa Managers WhatsApp Queue.html
+export GOOGLE_MAPS_API_KEY=...
+python3 scripts/places_to_pt_managers.py --dry-run    # find more managers on Google Maps
+python3 scripts/places_to_pt_managers.py              # add them, build demos, rebuild the queue
+```
+
+- WhatsApp numbers live only in `out/pt_contacts.json` (git-ignored), never in the repo.
+- Estimator figures are labelled as examples on the page. Don't send a page that claims real earnings.
+- If a manager says no, delete their `demos/pt-…` folder and their entry in `pt_leads.json`, then push.
