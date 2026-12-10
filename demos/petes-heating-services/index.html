@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Book OS for Pete's Heating Services</title>
+<meta name="claude:search" content="An interactive demo of Full Book OS, a revenue system for a UK heating engineer. Visitors click through eleven modules, including an instant boiler price estimator with an automated five-step install pipeline, a winter boiler-service campaign, missed-call text-back, quote follow-ups, old boiler replacement offers, landlord gas safety reminders, frost alerts, warranty reminders, care plans, review requests and invoice chasing, each with a working simulation. Styled like a premium proposal with a dark flame-lit cover, glass cards, a phone mock-up and one pricing plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: premium, calm, money-first: a private-bank statement for a tradesman
+   IDEA: a sealed proposal: a dark cover with Pete's flame, then the working system inside
+   PICTURE: the glowing £ total over a flame-lit cover, and a phone that books jobs by itself
+   COLOUR and TYPE: warm off-white body, charcoal cover, flame red to ember orange; Manrope 800 / Inter
+   LAYOUT: cover, sticky pill tabs, one working panel per module, the case for it, one plan */
+:root{color-scheme:light dark;--bg:light-dark(#faf8f6,#111315);--ink:light-dark(#191614,#f1eeeb);--mut:light-dark(#6b645e,#a39d97);--line:light-dark(#ece6e0,#2a2d31);--card:light-dark(#ffffff,#1a1d21);--red:#e8452c;--ember:#ff8a4c;--red2:light-dark(#fdece7,#3a1d17);--blue:light-dark(#1f6f8b,#5fb3d1);--blue2:light-dark(#e6f1f5,#16303a);--ok:light-dark(#16794a,#4cc98a);--sh:0 1px 2px rgba(25,18,12,.05),0 14px 40px rgba(25,18,12,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(28px,4.5vw,64px) max(5vw,16px)}
+.small{font-size:13px;color:var(--mut)}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:0;padding:10px 20px;font-weight:600;transition:transform .15s,box-shadow .2s}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;box-shadow:0 8px 22px rgba(232,69,44,.28)}.btn:hover:not(:disabled){transform:translateY(-1px)}.btn:disabled{opacity:.55;cursor:default;box-shadow:none}.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;background:#15110f;color:#f6efe9;isolation:isolate}
+.hero::before{content:"";position:absolute;top:-35%;right:-15%;width:min(80vw,950px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(232,69,44,.6),rgba(232,69,44,.14) 55%,transparent);z-index:-1}
+.hero::after{content:"";position:absolute;bottom:-45%;left:-20%;width:min(70vw,800px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(255,138,76,.16),transparent);z-index:-1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(28px,5vw,56px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Manrope,sans-serif}
+.tag{border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:99px;font-size:13px;color:rgba(246,239,233,.8)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+.prep{font-size:15px;color:rgba(246,239,233,.7);margin-bottom:6px}.prep b{color:#fff;font-weight:600}
+.big{font:800 clamp(56px,9.5vw,116px)/1 Manrope,sans-serif;letter-spacing:-.035em;background:linear-gradient(180deg,#fff 30%,#ffc6b5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:50ch;margin:16px 0 0;color:rgba(246,239,233,.82)}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.trust span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:6px 12px;border-radius:99px;font-size:13px}
+.mods{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px);border-radius:24px;padding:22px 22px 16px;box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.mods h3{font-size:15px;font-weight:700;margin-bottom:8px;color:rgba(246,239,233,.75)}
+.mrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.bar{height:8px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--ember));border-radius:6px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.mrow b{text-align:right;white-space:nowrap;font-weight:600}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.mrow{grid-template-columns:7em minmax(0,1fr) 4.8em}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+   <div class="logo"><svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8452c"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient></defs><path d="M15 3c2 5 8 8 8 15a8 8 0 0 1-16 0c0-4 2-6 4-8 0 3 1 5 3 5-1-4 0-8 1-12z" fill="url(#fl)"/><path d="M15 15c1 2 3 3 3 6a3 3 0 0 1-6 0c0-2 2-3 3-6z" fill="#15110f"/></svg>Full Book OS</div>
+   <span class="tag">Private demo · sample data</span>
+  </div>
+  <div class="hgrid">
+   <div>
+    <div class="prep">Prepared for <b>Pete Randhawa</b>, Pete's Heating Services Ltd</div>
+    <div class="big" id="total">£0</div>
+    <p>What one winter could bring in from customers you already have: services booked, old boilers replaced, landlord certificates renewed, missed calls caught and quiet quotes won back. You just turn up and do the work.</p>
+    <div class="trust"><span>Gas Safe registered</span><span>31+ years' experience</span><span>West Midlands</span></div>
+   </div>
+   <div class="mods"><h3>Where it comes from</h3><div id="mods"></div></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+.tabs button{flex:none;background:transparent;color:var(--mut)}.tabs button{border-radius:99px}.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);box-shadow:var(--sh)}
+.panel{display:none}.panel.on{display:block}
+.phead{display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap;margin-bottom:22px}
+.phead h2{font-size:clamp(30px,4.2vw,44px)}.phead p{margin:8px 0 0;color:var(--mut);max-width:60ch}
+.g2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+@media(max-width:860px){.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--sh)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--sh)}.stat b{display:block;font:800 30px/1.15 Manrope,sans-serif;letter-spacing:-.02em;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-size:13px;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1px solid var(--line)}td{padding:10px 6px;border-bottom:1px solid var(--line)}td.n{text-align:right;white-space:nowrap}
+.chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-wait{background:var(--card);color:var(--mut);border:1px solid var(--line)}.c-sent{background:var(--blue2);color:var(--blue)}.c-ok{background:light-dark(#e2f4ea,#173326);color:var(--ok)}.c-hot{background:var(--red2);color:var(--red)}
+.phone{position:relative;width:min(320px,100%);margin:0 auto;border:11px solid #111;border-radius:46px;box-shadow:0 40px 80px rgba(25,18,12,.22),inset 0 0 0 1px #333;background:light-dark(#efeae2,#0b0d10);min-height:520px;display:flex;flex-direction:column;overflow:hidden}
+.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#111;border-radius:12px;z-index:2}
+.ph-top{background:#1b1613;color:#fff;padding:38px 16px 12px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}.ph-top::before{content:"P";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--ember));font-weight:800;font-size:14px;flex:none}
+.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;max-height:440px}
+.msg{max-width:85%;padding:8px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:pop .3s ease}
+.me{align-self:flex-end;background:light-dark(#d9fdd3,#1f3b2a);border-bottom-right-radius:4px}.them{align-self:flex-start;background:light-dark(#fff,#23272d);border-bottom-left-radius:4px}
+.sys{align-self:center;font-size:12px;color:var(--mut);background:var(--card);padding:4px 10px;border-radius:99px}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<nav class="tabs" aria-label="Modules"><div class="wrap" role="tablist" id="tabs"></div></nav>
+
+<main>
+<section class="panel band" id="p-push"><div class="wrap">
+ <div class="phead"><div><h2>Winter service push</h2><p>Every past customer who hasn't had a boiler service this year gets a friendly text with a winter offer. They pick a slot and it lands in your diary.</p></div><button class="btn" id="pushBtn">Send offer to 312 past customers</button></div>
+ <div class="stats" id="pushStats"></div>
+ <div class="g2">
+  <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Last job</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="pushRows"></tbody></table><p class="small">Showing 10 of 312. Sample customers.</p></div>
+  <div class="phone"><div class="ph-top">Pete's Heating Services</div><div class="chat"><div class="sys">Text sent to past customers</div><div class="msg me">Hi Sarah, it's Pete from Pete's Heating. Your boiler's due its annual service before the cold really sets in. This month only: full service £79 (normally £99). Reply YES and I'll send you a few slots 👍</div><div class="msg them">Yes please! Thursday any good?</div><div class="msg me">Thursday 10am or 2pm free. Which suits?</div><div class="msg them">2pm</div><div class="sys">Booked: Thu 2pm · £79 · added to diary</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-calls"><div class="wrap">
+ <div class="phead"><div><h2>Missed-call text-back</h2><p>You're under a boiler, the phone rings, you can't answer. Within 60 seconds the caller gets a text, explains the problem, and gets booked before they ring the next firm on Google.</p></div><button class="btn" id="callBtn">Simulate a missed call</button></div>
+ <div class="g2">
+  <div><div class="stats" id="callStats"></div><div class="card"><h3 style="font-size:20px;margin-bottom:10px">Missed calls this month</h3><table class="stack"><thead><tr><th>Time</th><th>Problem</th><th>Outcome</th></tr></thead><tbody id="callRows"></tbody></table><p class="small">Sample calls.</p></div></div>
+  <div class="phone"><div class="ph-top">Incoming · 07700 900 4XX</div><div class="chat" id="callChat"><div class="sys">Press "Simulate a missed call"</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-quotes"><div class="wrap">
+ <div class="phead"><div><h2>Quote chaser</h2><p>Boiler replacement quotes that went quiet get a polite follow-up on day 2, day 5 and day 10. One recovered £3k install pays for the whole system for a year.</p></div><button class="btn" id="quoteBtn">Run today's follow-ups</button></div>
+ <div class="stats" id="quoteStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Quote</th><th>Sent</th><th>Follow-ups</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="quoteRows"></tbody></table><p class="small">Sample quotes.</p></div>
+</div></section>
+
+<style>
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:22px}
+.tier{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--card);box-shadow:var(--sh)}.tier.pop{border:2px solid var(--red)}
+.tier .p{font-size:34px;font-weight:800}.tier ul{padding-left:18px;margin:10px 0 0;font-size:15px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--red);height:44px}
+.res{font-size:clamp(36px,6vw,56px);font-weight:800;color:var(--red);white-space:nowrap;line-height:1}
+@media(max-width:600px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="panel band" id="p-plans"><div class="wrap">
+ <div class="phead"><div><h2>Annual care plans</h2><p>Customers who just booked a service get offered a monthly plan. You get paid every month, all year, including summer when the phone goes quiet.</p></div></div>
+ <div class="tiers">
+  <div class="tier"><h3>Service plan</h3><div class="p">£12<span class="small">/month</span></div><ul><li>Annual boiler service</li><li>Priority booking</li></ul></div>
+  <div class="tier pop"><h3>Cover plan</h3><div class="p">£16<span class="small">/month</span></div><ul><li>Everything in Service</li><li>No call-out fee</li><li>10% off parts</li></ul></div>
+  <div class="tier"><h3>Total plan</h3><div class="p">£24<span class="small">/month</span></div><ul><li>Everything in Cover</li><li>Labour included on repairs</li><li>Same-day breakdowns</li></ul></div>
+ </div>
+ <div class="card calc">
+  <div><label for="subs"><b>How many customers sign up?</b> <span id="subsN">40</span></label><input type="range" id="subs" min="0" max="300" step="5" value="40"><p class="small" style="margin:0">Assumes the average customer takes the Cover plan at £16/month.</p></div>
+  <div style="text-align:right"><div class="res" id="arr">£0</div><div class="small">a year, recurring</div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-reviews"><div class="wrap">
+ <div class="phead"><div><h2>Review requests</h2><p>After every job the customer gets one short text asking for a Google review. More reviews put you higher on Google Maps, so you win more of the calls in the first place.</p></div><button class="btn" id="revBtn">Send today's requests</button></div>
+ <div class="stats" id="revStats"></div>
+ <div class="g2">
+  <div class="card"><table class="stack"><thead><tr><th>Job finished</th><th>Customer</th><th>Status</th></tr></thead><tbody id="revRows"></tbody></table><p class="small">Sample jobs.</p></div>
+  <div class="phone" style="min-height:300px"><div class="ph-top">Pete's Heating Services</div><div class="chat"><div class="msg me">Thanks for having me round today, Ian. If you're happy with the service, a quick Google review would really help a small local business 🙏 [review link]</div><div class="sys">Sent 1 hour after the job closes</div></div></div>
+ </div>
+</div></section>
+
+<style>
+.est{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:28px}
+@media(max-width:860px){.est{grid-template-columns:1fr}}
+.q{margin-bottom:14px}.q>span{display:block;font-weight:600;margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}.opts button{background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:8px 14px;font-weight:500}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.quote{background:linear-gradient(150deg,#15110f,#3a1710 70%,#6b2414);box-shadow:var(--sh);color:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.quote .res{color:#fff}.quote ul{margin:0;padding-left:18px;font-size:15px}
+.quote .btn{align-self:flex-start}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;text-align:left;color:var(--ink);font-weight:500;min-height:88px}
+.step small{display:block;color:var(--mut);font-size:13px}.step.done{border-color:var(--ok)}.step.cur{border-color:var(--red);background:var(--red2)}
+@media(max-width:720px){.steps{grid-template-columns:1fr 1fr}.step{min-height:0}}
+.auto li{margin-bottom:6px}
+</style>
+<section class="panel band" id="p-install"><div class="wrap">
+ <div class="phead"><div><h2>Installs on autopilot</h2><p>Pete's five-step install process, from free consultation to customer handover, with the admin done for him. Customers get a price in 60 seconds, and every text, reminder, deposit and handover pack goes out on its own.</p></div></div>
+ <div class="est">
+  <div class="card" id="estForm">
+   <h3 style="font-size:20px;margin-bottom:14px">Step 1, done online: get your new boiler price</h3>
+   <div class="q"><span>Your home</span><div class="opts" data-k="home"></div></div>
+   <div class="q"><span>Bathrooms</span><div class="opts" data-k="bath"></div></div>
+   <div class="q"><span>Current boiler</span><div class="opts" data-k="cur"></div></div>
+   <div class="q"><span>Moving the boiler?</span><div class="opts" data-k="move"></div></div>
+   <p class="small" style="margin:0">What a customer sees on Pete's website. Sample prices; Pete sets his own.</p>
+  </div>
+  <div class="quote">
+   <div class="small" style="color:#fff;opacity:.9">Your fixed-price estimate</div>
+   <div class="res" id="estP">£0</div>
+   <div id="estRec"></div>
+   <ul><li>Fitted by Pete: Gas Safe registered, 31+ years</li><li>Old boiler removed, system flushed</li><li>West Midlands, no hidden costs</li></ul>
+   <button class="btn" id="surveyBtn">Book my free survey</button>
+  </div>
+ </div>
+ <div class="steps" id="steps"></div>
+ <div class="g2">
+  <div class="card"><h3 style="font-size:20px;margin-bottom:6px" id="stTitle"></h3><p class="small" id="stWas" style="margin:0 0 12px"></p><ul class="auto" id="stAuto"></ul></div>
+  <div class="phone" style="min-height:420px"><div class="ph-top">Pete's Heating Services</div><div class="chat" id="instChat"><div class="sys">Press "Book my free survey" to run a job</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-boilers"><div class="wrap">
+ <div class="phead"><div><h2>Old boiler finder</h2><p>Every past customer with a boiler 12+ years old gets flagged. They get a fixed-price replacement offer before it breaks down mid-winter. One install is worth about 38 services.</p></div><button class="btn" id="boilBtn">Send upgrade offer to 37 old boilers</button></div>
+ <div class="stats" id="boilStats"></div>
+ <div class="g2">
+  <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Boiler</th><th>Age</th><th>Status</th></tr></thead><tbody id="boilRows"></tbody></table><p class="small">Showing 6 of 37. Sample customers.</p></div>
+  <div class="phone" style="min-height:380px"><div class="ph-top">Pete's Heating Services</div><div class="chat"><div class="msg me">Hi Graham, Pete here. Your boiler's coming up to 15 years old now, which is when breakdowns and repair bills start piling up. I can fit a new A-rated combi at a fixed price, with a long manufacturer warranty, before the worst of winter. Want a free survey this week?</div><div class="msg them">Been meaning to sort it. Yes, Wednesday?</div><div class="sys">Survey booked: Wed 9am</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-cp12"><div class="wrap">
+ <div class="phead"><div><h2>Landlord gas safety</h2><p>Landlords need a gas safety certificate (CP12) on every rental, every year. The system remembers each renewal date, reminds the landlord at 60, 30 and 7 days, and books it in. Guaranteed repeat work.</p></div><button class="btn" id="cpBtn">Send this month's reminders</button></div>
+ <div class="stats" id="cpStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Landlord</th><th>Properties</th><th>Certificate expires</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="cpRows"></tbody></table><p class="small">Sample landlords. £70 per certificate.</p></div>
+</div></section>
+
+<style>
+.fc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center;font-size:13px}
+.day b{display:block;font-size:22px;font-weight:800}.day.cold{background:var(--blue2);border-color:var(--blue);color:var(--blue)}
+@media(max-width:480px){.fc{gap:4px}.day b{font-size:17px}}
+</style>
+<section class="panel band" id="p-cold"><div class="wrap">
+ <div class="phead"><div><h2>Cold snap alert</h2><p>When the forecast drops below zero, past customers get a heads-up about frozen condensate pipes and a quick check-up offer, the day before the calls start flooding in.</p></div><button class="btn" id="coldBtn">Simulate a cold snap</button></div>
+ <div class="fc" id="fc"></div>
+ <div class="g2">
+  <div><div class="stats" id="coldStats"></div><p class="small">Sample forecast and figures.</p></div>
+  <div class="phone" style="min-height:330px"><div class="ph-top">Pete's Heating Services</div><div class="chat" id="coldChat"><div class="sys">Waiting for a frost forecast</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-warranty"><div class="wrap">
+ <div class="phead"><div><h2>Warranty keeper</h2><p>Most boiler warranties only stay valid with a yearly service. Customers who are about to miss theirs get a reminder, so "should I bother?" becomes "I'd better book".</p></div><button class="btn" id="warBtn">Send warranty reminders</button></div>
+ <div class="stats" id="warStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Boiler fitted</th><th>Service due by</th><th>Status</th></tr></thead><tbody id="warRows"></tbody></table><p class="small">Sample customers.</p></div>
+</div></section>
+
+<section class="panel band" id="p-invoices"><div class="wrap">
+ <div class="phead"><div><h2>Invoice chaser</h2><p>Every finished job gets a payment link the same day. Late payers get polite reminders at 3, 7 and 14 days, so Pete stops chasing money in the evenings.</p></div><button class="btn" id="invBtn">Chase overdue invoices</button></div>
+ <div class="stats" id="invStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Invoice</th><th>Customer</th><th>Job</th><th>Overdue</th><th>Status</th><th class="n">Amount</th></tr></thead><tbody id="invRows"></tbody></table><p class="small">Sample invoices. Collected money isn't counted in the total at the top.</p></div>
+</div></section>
+</main>
+
+<style>
+.roi{border-top:1px solid var(--line)}
+.roig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.roig div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--sh)}
+.roig b{display:block;font:800 clamp(32px,4.5vw,46px)/1.05 Manrope,sans-serif;letter-spacing:-.03em;margin-bottom:6px}
+.roig .hl b{color:var(--red)}
+.live{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;counter-reset:d}
+.live div{border-top:3px solid var(--red);padding-top:14px}.live b{font:700 17px Manrope,sans-serif;display:block;margin-bottom:4px}
+@media(max-width:760px){.roig,.live{grid-template-columns:1fr}}
+.price{background:#15110f;color:#f6efe9;position:relative;overflow:hidden;isolation:isolate}
+.price::before{content:"";position:absolute;bottom:-50%;right:-10%;width:min(80vw,900px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(232,69,44,.45),transparent);z-index:-1}
+.pcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,44px);backdrop-filter:blur(14px)}
+@media(max-width:760px){.pcard{grid-template-columns:1fr}}
+.pp{font:800 clamp(52px,8vw,84px)/1 Manrope,sans-serif;letter-spacing:-.035em;margin:18px 0 4px}
+.pm{font:700 24px Manrope,sans-serif;color:#ffc6b5}
+.feat{columns:2 220px;column-gap:28px;padding:0;margin:0;list-style:none}
+.feat li{break-inside:avoid;padding:8px 0 8px 28px;position:relative;border-bottom:1px solid rgba(255,255,255,.08)}
+.feat li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--ember);border-bottom:2px solid var(--ember);transform:rotate(-45deg)}
+.wa{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px;box-shadow:0 10px 26px rgba(232,69,44,.35)}
+</style>
+<section class="roi band"><div class="wrap">
+ <h2 style="font-size:clamp(30px,4.5vw,46px);max-width:20ch">Pays for itself with one boiler install</h2>
+ <p style="color:var(--mut);max-width:60ch;margin:12px 0 0">The first year of Full Book OS costs less than a single new boiler from the demo above. Everything after that is extra work in your diary.</p>
+ <div class="roig">
+  <div><b>£2,288</b>Your first year, all in: £500 setup plus 12 months at £149</div>
+  <div><b>£2,540</b>One boiler install from the Installs tab, sample job</div>
+  <div class="hl"><b id="tot2">£0</b>What a full winter could bring in, sample figures</div>
+ </div>
+ <div class="live">
+  <div><b>Day 1 · 20-minute call</b>We take your customer list, your prices and your free slots.</div>
+  <div><b>Days 2–5 · We build it</b>Every text written in your voice, your diary connected.</div>
+  <div><b>Day 6 · You approve</b>You read every message before anything goes out.</div>
+  <div><b>Day 7 · Switched on</b>Bookings start landing. You get a report every month.</div>
+ </div>
+</div></section>
+
+<section class="price band"><div class="wrap">
+ <div class="pcard">
+  <div>
+   <h2 style="font-size:clamp(30px,4.5vw,44px)">Full Book OS</h2>
+   <p style="color:rgba(246,239,233,.78);margin:10px 0 0">Everything on this page, set up for Pete's Heating Services.</p>
+   <div class="pp">£500</div><div style="color:rgba(246,239,233,.7)">one-time setup</div>
+   <div class="pm" style="margin-top:14px">then £149/month</div>
+   <a class="wa" href="https://wa.me/447576232092">WhatsApp Aryadev · +44 7576 232092</a>
+  </div>
+  <ul class="feat">
+   <li>Installs on autopilot: instant online price to handover</li><li>Winter service push to past customers</li><li>Missed-call text-back</li><li>Quote chaser for boiler installs</li><li>Old boiler finder</li><li>Landlord gas safety reminders</li><li>Cold snap alerts</li><li>Warranty keeper</li><li>Care plans with monthly billing</li><li>Review requests after every job</li><li>Invoice and payment chaser</li><li>Monthly "what it brought in" report</li>
+  </ul>
+ </div>
+ <p style="margin:22px 0 0;color:rgba(246,239,233,.65);font-size:15px">Just want to start with the winter push? £199 setup, then £40/month once it's paid for itself.</p>
+</div></section>
+
+<script>
+{
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const MODS=[['Quote chaser',8550],['Old boilers',6300],['Gas safety',2800],['Winter push',3239],['Warranty',1738],['Missed calls',1640],['Cold snap',1530],['Care plans',608]];
+const TOTAL=MODS.reduce((a,m)=>a+m[1],0),MAX=Math.max(...MODS.map(m=>m[1]));
+document.getElementById('mods').innerHTML=MODS.map(m=>`<div class="mrow"><span>${m[0]}</span><div class="bar"><i style="width:0" data-w="${m[1]/MAX*100}"></i></div><b>${gbp(m[1])}</b></div>`).join('')+'<div class="small" style="color:rgba(246,239,233,.6);margin-top:10px">Sample figures for illustration</div>';
+const tot=document.getElementById('total');let t0=null;
+const count=ts=>{if(!t0)t0=ts;const p=Math.min((ts-t0)/1200,1);tot.textContent=gbp(TOTAL*(1-(1-p)**3));if(p<1)requestAnimationFrame(count)};
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.getElementById('tot2').textContent=gbp(TOTAL);
+if(rm)tot.textContent=gbp(TOTAL);else requestAnimationFrame(count);
+setTimeout(()=>document.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%'),100);
+
+const stat=(el,a)=>document.getElementById(el).innerHTML=a.map(s=>`<div class="stat"><span class="small">${s[0]}</span><b>${s[1]}</b></div>`).join('');
+
+/* tabs */
+const TABS=[['push','Winter push'],['calls','Missed calls'],['quotes','Quote chaser'],['install','Installs'],['boilers','Old boilers'],['cp12','Gas safety'],['cold','Cold snap'],['warranty','Warranty'],['plans','Care plans'],['reviews','Reviews'],['invoices','Invoices']];
+const tabs=document.getElementById('tabs');
+tabs.innerHTML=TABS.map(t=>`<button role="tab" id="t-${t[0]}" aria-controls="p-${t[0]}">${t[1]}</button>`).join('');
+const show=id=>{TABS.forEach(t=>{const on=t[0]===id;document.getElementById('t-'+t[0]).setAttribute('aria-selected',on);document.getElementById('p-'+t[0]).classList.toggle('on',on)});try{localStorage.setItem('fbo-tab',id)}catch(e){}};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.id.slice(2))});
+let start='push';try{start=localStorage.getItem('fbo-tab')||'push'}catch(e){}
+show(TABS.some(t=>t[0]===start)?start:'push');
+
+/* winter push */
+const CUST=[['Sarah Whitfield','Boiler repair · Mar 2025'],['Tom Adeyemi','Service · Nov 2024'],['Linda Marsh','Radiator fit · Jun 2025'],['Imran Bhatti','Service · Oct 2024'],['Claire O’Neill','Thermostat · Feb 2025'],['Gary Hollis','Service · Dec 2024'],['Priya Shah','Powerflush · Apr 2025'],['Dave Kerr','Leak fix · Jan 2025'],['Helen Moss','Service · Nov 2024'],['Mark Doyle','Boiler repair · Sep 2025']];
+const OUT=['ok','ok','sent','ok','sent','ok','sent','ok','ok','sent'];
+let pushed=false;
+const pushStats=(s,r,b)=>stat('pushStats',[['Texts sent',s],['Replied',r],['Booked',b],['Booked value',gbp(b*79)]]);
+const pushRows=p=>document.getElementById('pushRows').innerHTML=CUST.map((c,i)=>{const st=!p?['c-wait','Not sent']:OUT[i]==='ok'?['c-ok','Booked']:['c-sent','Sent'];return`<tr><td data-l="Customer">${c[0]}</td><td data-l="Last job">${c[1]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${p&&OUT[i]==='ok'?'£79':'—'}</td></tr>`}).join('');
+pushStats(0,0,0);pushRows(false);
+document.getElementById('pushBtn').addEventListener('click',e=>{if(pushed)return;pushed=true;e.target.disabled=true;e.target.textContent='Sending…';let k=0;const iv=setInterval(()=>{k++;const p=k/20;pushStats(Math.round(312*p),Math.round(58*p),Math.round(41*p));if(k>=20){clearInterval(iv);pushRows(true);e.target.textContent='Sent · 41 booked'}},rm?1:90)});
+
+/* missed calls */
+const CALLS=[['Mon 08:12','No hot water','Booked · £95'],['Mon 13:40','Boiler pressure dropping','Booked · £95'],['Tue 09:05','New boiler quote','Survey booked'],['Wed 17:22','Radiator cold','Booked · £75'],['Thu 07:58','Boiler won’t fire','Booked · £95']];
+stat('callStats',[['Missed calls caught','27'],['Replied to text','19'],['Booked','11'],['Booked value',gbp(1640)]]);
+document.getElementById('callRows').innerHTML=CALLS.map(c=>`<tr><td data-l="Time">${c[0]}</td><td data-l="Problem">${c[1]}</td><td data-l="Outcome"><span class="chip c-ok">${c[2]}</span></td></tr>`).join('');
+const SCRIPT=[['sys','Missed call · you were on a job'],['me','Hi, it’s Pete’s Heating. Sorry I missed you, I’m on a job right now. What’s the problem? I’ll get you sorted today.'],['them','Boiler’s showing an error and no heating. Got a baby in the house'],['me','Sorry to hear that. I can be with you today between 4 and 5pm. Call-out is £95. Shall I book you in?'],['them','Yes please, thank you!!'],['sys','Booked: today 4–5pm · £95 · added to diary'],['sys','Pete notified on his phone']];
+let running=false;
+document.getElementById('callBtn').addEventListener('click',e=>{if(running)return;running=true;e.target.disabled=true;const ch=document.getElementById('callChat');ch.innerHTML='';SCRIPT.forEach((m,i)=>setTimeout(()=>{const d=document.createElement('div');d.className=m[0]==='sys'?'sys':'msg '+m[0];d.textContent=m[1];ch.appendChild(d);ch.scrollTop=ch.scrollHeight;if(i===SCRIPT.length-1){running=false;e.target.disabled=false;e.target.textContent='Run it again'}},rm?0:i*1100))});
+
+/* quotes */
+const Q=[['J. Patel','Combi boiler replacement',3100,'14 Nov',2],['R. Edwards','System boiler + cylinder',4250,'18 Nov',2],['K. Morgan','Combi boiler replacement',2850,'21 Nov',1],['A. Lewis','Full central heating',6400,'24 Nov',1],['S. Grant','Combi swap',2600,'27 Nov',1],['M. Byrne','Boiler + 4 radiators',3900,'1 Dec',0]];
+const WON=[0,2,4];let chased=false;
+const qRender=()=>{document.getElementById('quoteRows').innerHTML=Q.map((q,i)=>{const won=chased&&WON.includes(i),fu=chased?Math.min(q[4]+1,3):q[4];const st=won?['c-ok','Accepted']:chased?['c-sent','Followed up']:fu?['c-sent','Chasing']:['c-hot','Went quiet'];return`<tr><td data-l="Customer">${q[0]}</td><td data-l="Quote">${q[1]}</td><td data-l="Sent">${q[3]}</td><td data-l="Follow-ups">${fu} of 3</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${gbp(q[2])}</td></tr>`}).join('');
+ const won=chased?WON.reduce((a,i)=>a+Q[i][2],0):0;stat('quoteStats',[['Open quotes',chased?3:6],['Quiet quotes chased',6],['Recovered',chased?3:0],['Recovered value',gbp(won)]])};
+qRender();
+document.getElementById('quoteBtn').addEventListener('click',e=>{chased=true;qRender();e.target.disabled=true;e.target.textContent='3 quotes recovered'});
+
+/* care plans */
+const subs=document.getElementById('subs'),arr=document.getElementById('arr'),sn=document.getElementById('subsN');
+const calc=()=>{sn.textContent=subs.value;arr.textContent=gbp(subs.value*16*12)};
+subs.addEventListener('input',calc);calc();
+
+/* reviews */
+const R=[['Today 11:20','Ian Fraser'],['Today 09:45','Nadia Rahman'],['Yesterday','Phil Turner'],['Yesterday','Joanne Price'],['Mon','Steve Collins']];
+let rsent=false;
+const rRender=()=>{document.getElementById('revRows').innerHTML=R.map((r,i)=>`<tr><td data-l="Job finished">${r[0]}</td><td data-l="Customer">${r[1]}</td><td data-l="Status"><span class="chip ${i<2&&!rsent?'c-wait':i%2?'c-sent':'c-ok'}">${i<2&&!rsent?'Not sent':i%2?'Request sent':'Reviewed ★★★★★'}</span></td></tr>`).join('');
+ stat('revStats',[['Requests sent',rsent?64:62],['New Google reviews',rsent?24:23],['Rating','4.6 → 4.8']])};
+rRender();
+document.getElementById('revBtn').addEventListener('click',e=>{rsent=true;rRender();e.target.disabled=true;e.target.textContent='Sent'});
+
+/* installs: estimator */
+const OPT={home:[['Flat',0],['Terraced',0],['Semi',100],['Detached',250]],bath:[['1',0],['2',350],['3+',1100]],cur:[['Combi',0],['System',800],['Regular',900],['Back boiler',1300]],move:[['No',0],['Yes',450]]};
+const sel={home:1,bath:0,cur:0,move:0};
+const est=()=>{const add=Object.keys(OPT).reduce((a,k)=>a+OPT[k][sel[k]][1],0),lo=2250+add;
+ document.getElementById('estP').textContent=gbp(lo)+' – '+gbp(lo+450);
+ document.getElementById('estRec').textContent='Recommended: '+(sel.bath===2?'system boiler + hot water cylinder':'high-efficiency combi boiler')+', smart thermostat included';
+ document.querySelectorAll('#estForm .opts').forEach(o=>{const k=o.dataset.k;o.innerHTML=OPT[k].map((x,i)=>`<button aria-pressed="${sel[k]===i}" data-i="${i}">${x[0]}</button>`).join('')})};
+document.getElementById('estForm').addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;sel[b.parentElement.dataset.k]=+b.dataset.i;est()});
+est();
+
+/* installs: pipeline */
+const ST=[
+ ['Free consultation','Was: phone calls, voicemails, driving out to look',['Instant online price, 24/7','Customer uploads photos of the boiler and meter','Survey picked from Pete’s free slots','Reminder text the night before'],[['me','Thanks Rachel. Your estimate for a new combi is £2,350–£2,800. Pete can do a free survey Tue 10am or Thu 4pm. Reply 1 or 2.'],['them','1 please'],['sys','Survey booked: Tue 10am']]],
+ ['Detailed quotation','Was: typing quotes at night, then waiting',['Quote built from Pete’s survey checklist on his phone','Good, better, best options sent by text','Accept online + £300 deposit to lock a date','Day 2, 5 and 10 follow-ups if it goes quiet'],[['me','Hi Rachel, your fixed quote is ready: 3 options, no hidden costs. Tap to choose one and pay a £300 deposit to lock your install date: [link]'],['them','Went for the middle one 👍'],['sys','Accepted · £300 deposit paid · Mon 14th booked']]],
+ ['Professional installation','Was: ringing round to confirm, customers not ready',['Install date in Pete’s diary','Parts list ready for the merchant order','Day-before text with what to prepare','"On my way" text in the morning'],[['me','Pete arrives 8am Monday. Please clear the boiler cupboard. Heating and hot water will be off for most of the day.'],['me','Morning Rachel, Pete’s on his way, there in 15 mins.']]],
+ ['Testing & commissioning','Was: paperwork in the van, things forgotten',['Commissioning checklist on Pete’s phone','Photos saved to the job','Reminders until the Gas Safe notification and warranty registration are done'],[['sys','Checklist complete · 8 photos saved'],['sys','Reminder for Pete: Gas Safe notification + warranty registration']]],
+ ['Customer handover','Was: explaining everything twice, chasing payment',['Handover pack by text: manual, warranty, how to top up pressure','Final invoice with a payment link','Review request an hour later','Care plan offer + next service booked for 12 months'],[['me','All done, Rachel! Your handover pack (manual, warranty, how to top up the pressure) is here: [link]. Final balance £2,240, pay here: [link]'],['them','Paid. Thanks Pete, brilliant job'],['me','Thank you! If you’re happy, a Google review would mean a lot: [link]'],['sys','Paid · review requested · care plan offered · service due next December']]]];
+let cur=-1,playing=false;
+const stRender=v=>{const i=Math.max(v,0);document.getElementById('steps').innerHTML=ST.map((s,j)=>`<button class="step ${j<cur?'done':j===cur?'cur':''}" data-j="${j}"><small>Step ${j+1}${j<cur?' · done':''}</small>${s[0]}</button>`).join('');
+ document.getElementById('stTitle').textContent='Step '+(i+1)+': '+ST[i][0];document.getElementById('stWas').textContent=ST[i][1];
+ document.getElementById('stAuto').innerHTML=ST[i][2].map(a=>`<li>${a}</li>`).join('')};
+stRender(0);
+document.getElementById('steps').addEventListener('click',e=>{const b=e.target.closest('.step');if(b&&!playing)stRender(+b.dataset.j)});
+document.getElementById('surveyBtn').addEventListener('click',e=>{if(playing)return;playing=true;e.target.disabled=true;cur=0;const ch=document.getElementById('instChat');ch.innerHTML='';let d=0;
+ ST.forEach((s,j)=>{setTimeout(()=>{cur=j;stRender(j)},d);s[3].forEach(m=>{d+=rm?0:1000;setTimeout(()=>{const el=document.createElement('div');el.className=m[0]==='sys'?'sys':'msg '+m[0];el.textContent=m[1];ch.appendChild(el);ch.scrollTop=ch.scrollHeight},d)});d+=rm?0:700});
+ setTimeout(()=>{cur=ST.length;stRender(4);playing=false;e.target.disabled=false;e.target.textContent='Run another job'},d)});
+
+/* shared: count stats up over ~1.8s */
+const tick=(fn,done)=>{let k=0;const iv=setInterval(()=>{k++;fn(k/20);if(k>=20){clearInterval(iv);done&&done()}},rm?1:90)};
+
+/* old boilers */
+const B=[['Graham Ellis','Baxi combi',15,'s'],['Sue Thornton','Ideal back boiler',22,'i'],['Kevin Shaw','Vaillant combi',13,'r'],['Angela Reid','Potterton system',18,'i'],['Martin Cole','Worcester combi',12,'r'],['Fiona Hart','Glow-worm combi',16,'s']];
+let boiled=false;
+const bRender=p=>{document.getElementById('boilRows').innerHTML=B.map(b=>{const st=!boiled?['c-hot','Flagged']:b[3]==='i'?['c-ok','Install booked']:b[3]==='s'?['c-ok','Survey booked']:['c-sent','Offer sent'];return`<tr><td data-l="Customer">${b[0]}</td><td data-l="Boiler">${b[1]}</td><td data-l="Age">${b[2]} yrs</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td></tr>`}).join('');
+ stat('boilStats',[['Boilers 12+ yrs',37],['Replied',Math.round(9*p)],['Surveys booked',Math.round(4*p)],['Installs won',Math.round(2*p)],['Install value',gbp(6300*p)]])};
+bRender(0);
+document.getElementById('boilBtn').addEventListener('click',e=>{if(boiled)return;boiled=true;e.target.disabled=true;e.target.textContent='Sending…';tick(bRender,()=>e.target.textContent='2 installs won')});
+
+/* landlord gas safety */
+const L=[['Harris Lettings',9,'12 Jan'],['R. Malik',4,'19 Jan'],['Oakwood Properties',14,'28 Jan'],['J. Fenton',2,'3 Feb'],['Northgate Rentals',11,'9 Feb'],['C. Owusu',6,'17 Feb']];
+let cpd=false;
+const cpRender=()=>{document.getElementById('cpRows').innerHTML=L.map((l,i)=>{const st=!cpd?(i<3?['c-hot','Due in 30 days']:['c-wait','Due in 60 days']):(i<5?['c-ok','Booked']:['c-sent','Reminder sent']);return`<tr><td data-l="Landlord">${l[0]}</td><td data-l="Properties">${l[1]}</td><td data-l="Expires">${l[2]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${gbp(l[1]*70)}</td></tr>`}).join('');
+ stat('cpStats',[['Landlords',L.length],['Certificates due',46],['Booked',cpd?40:0],['Booked value',gbp(cpd?2800:0)]])};
+cpRender();
+document.getElementById('cpBtn').addEventListener('click',e=>{cpd=true;cpRender();e.target.disabled=true;e.target.textContent='40 certificates booked'});
+
+/* cold snap */
+const FC=[['Mon',6],['Tue',4],['Wed',2],['Thu',-4],['Fri',-3],['Sat',1],['Sun',3]];
+let snapped=false;
+const fcRender=()=>document.getElementById('fc').innerHTML=FC.map(d=>`<div class="day ${snapped&&d[1]<0?'cold':''}">${d[0]}<b>${d[1]}°</b></div>`).join('');
+const cStats=p=>stat('coldStats',[['Customers texted',Math.round(380*p)],['Replied',Math.round(29*p)],['Booked',Math.round(18*p)],['Booked value',gbp(1530*p)]]);
+fcRender();cStats(0);
+const COLD=[['sys','Frost alert: −4°C forecast for Thursday'],['me','Hi Paula, Pete here. It’s dropping to −4°C on Thursday. If your boiler’s outside pipe freezes, the boiler cuts out. Want me to pop round and lag it before then? £85 for a check-up + pipe protection.'],['them','Yes! That happened to us last year. Wednesday?'],['sys','Booked: Wed 3pm · £85']];
+document.getElementById('coldBtn').addEventListener('click',e=>{if(snapped)return;snapped=true;e.target.disabled=true;fcRender();const ch=document.getElementById('coldChat');ch.innerHTML='';
+ COLD.forEach((m,i)=>setTimeout(()=>{const d=document.createElement('div');d.className=m[0]==='sys'?'sys':'msg '+m[0];d.textContent=m[1];ch.appendChild(d)},rm?0:i*900));
+ tick(cStats,()=>e.target.textContent='18 jobs booked')});
+
+/* warranty keeper */
+const W=[['Lucy Barnes','Mar 2022','15 Jan'],['Owen Price','Jan 2023','22 Jan'],['Sana Iqbal','Feb 2021','2 Feb'],['Rob Walsh','Nov 2022','8 Feb'],['Emma Clarke','Dec 2023','20 Feb']];
+let warned=false;
+const wRender=()=>{document.getElementById('warRows').innerHTML=W.map((w,i)=>{const st=!warned?['c-hot','Warranty at risk']:i%3===2?['c-sent','Reminder sent']:['c-ok','Service booked'];return`<tr><td data-l="Customer">${w[0]}</td><td data-l="Fitted">${w[1]}</td><td data-l="Due by">${w[2]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td></tr>`}).join('');
+ stat('warStats',[['Warranties at risk',31],['Reminded',warned?31:0],['Services booked',warned?22:0],['Booked value',gbp(warned?1738:0)]])};
+wRender();
+document.getElementById('warBtn').addEventListener('click',e=>{warned=true;wRender();e.target.disabled=true;e.target.textContent='22 services booked'});
+
+/* invoices */
+const I=[['#1042','T. Adeyemi','Boiler service',12,79],['#1047','D. Kerr','Leak repair',9,185],['#1051','Harris Lettings','Gas safety × 9',8,630],['#1053','P. Shah','Powerflush',6,420],['#1058','M. Doyle','Boiler repair',4,240],['#1060','Oakwood Properties','Gas safety × 14',3,980]];
+const PAID=[0,2,3,5];let inv=false;
+const iRender=()=>{const out=I.reduce((a,x)=>a+x[4],0),col=inv?PAID.reduce((a,i)=>a+I[i][4],0):0;
+ document.getElementById('invRows').innerHTML=I.map((x,i)=>{const st=inv&&PAID.includes(i)?['c-ok','Paid']:inv?['c-sent','Reminder sent']:['c-hot','Overdue'];return`<tr><td data-l="Invoice">${x[0]}</td><td data-l="Customer">${x[1]}</td><td data-l="Job">${x[2]}</td><td data-l="Overdue">${x[3]} days</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Amount">${gbp(x[4])}</td></tr>`}).join('');
+ stat('invStats',[['Overdue',gbp(out-col)],['Collected',gbp(col)],['Invoices chased',inv?I.length:0]])};
+iRender();
+document.getElementById('invBtn').addEventListener('click',e=>{inv=true;iRender();e.target.disabled=true;e.target.textContent='Collected '+gbp(PAID.reduce((a,i)=>a+I[i][4],0))});
+}
+</script>
+</body>
+</html>
