@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Full Book OS for Pete's Heating Services</title>
-<meta name="claude:search" content="An interactive demo of Full Book OS, a revenue system for a UK heating engineer. Visitors click through eleven modules, including an instant boiler price estimator with an automated five-step install pipeline, a winter boiler-service campaign, missed-call text-back, quote follow-ups, old boiler replacement offers, landlord gas safety reminders, frost alerts, warranty reminders, care plans, review requests and invoice chasing, each with a working simulation. Styled like a premium proposal with a dark flame-lit cover, glass cards, a phone mock-up and one pricing plan.">
+<meta name="claude:search" content="An interactive demo of Full Book OS, a revenue system for a UK heating engineer. Visitors click through eleven modules, including an instant boiler price estimator with an automated five-step install pipeline, a winter boiler-service campaign, missed-call text-back, quote follow-ups, old boiler replacement offers, landlord gas safety reminders, frost alerts, warranty reminders, care plans, review requests and invoice chasing, each with a working simulation. Styled like a premium proposal with a dark flame-lit cover, glass cards, a phone mock-up and two pricing plans.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -244,8 +244,14 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 @media(max-width:760px){.roig,.live{grid-template-columns:1fr}}
 .price{background:#15110f;color:#f6efe9;position:relative;overflow:hidden;isolation:isolate}
 .price::before{content:"";position:absolute;bottom:-50%;right:-10%;width:min(80vw,900px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(232,69,44,.45),transparent);z-index:-1}
-.pcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,44px);backdrop-filter:blur(14px)}
-@media(max-width:760px){.pcard{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:18px;align-items:stretch}
+.lite{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column}
+.lite ul{padding:0;margin:18px 0 0;list-style:none}.lite li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid rgba(255,255,255,.08)}.lite li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--ember);border-bottom:2px solid var(--ember);transform:rotate(-45deg)}
+.lite .wa{background:transparent;border:1px solid rgba(255,255,255,.3);box-shadow:none;align-self:flex-start}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+@media(max-width:960px){.plans{grid-template-columns:1fr}}
+.pcard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,44px);backdrop-filter:blur(14px)}
+@media(max-width:1100px){.pcard{grid-template-columns:1fr}}
 .pp{font:800 clamp(52px,8vw,84px)/1 Manrope,sans-serif;letter-spacing:-.035em;margin:18px 0 4px}
 .pm{font:700 24px Manrope,sans-serif;color:#ffc6b5}
 .feat{columns:2 220px;column-gap:28px;padding:0;margin:0;list-style:none}
@@ -270,19 +276,31 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 </div></section>
 
 <section class="price band"><div class="wrap">
+ <h2 style="font-size:clamp(30px,4.5vw,46px);margin-bottom:24px">Two ways to start</h2>
+ <div class="plans">
+ <div class="lite">
+  <h3 style="font-size:26px">Winter push</h3>
+  <p style="color:rgba(246,239,233,.78);margin:10px 0 0">Start small: get your past customers booked in for a winter service.</p>
+  <div class="pp" style="font-size:clamp(48px,6vw,64px)">£199</div><div style="color:rgba(246,239,233,.7)">one-time setup</div>
+  <div class="pm" style="margin-top:14px;font-size:20px">then £40/month, only once your bookings have covered the setup</div>
+  <ul><li>Winter service offer to past customers</li><li>Replies and bookings handled</li><li>Monthly "what it brought in" report</li><li>Upgrade to Full Book OS any time</li></ul>
+  <a class="wa" href="https://wa.me/447576232092">Start with the winter push</a>
+ </div>
  <div class="pcard">
   <div>
+   <span class="badge">Everything included</span>
    <h2 style="font-size:clamp(30px,4.5vw,44px)">Full Book OS</h2>
    <p style="color:rgba(246,239,233,.78);margin:10px 0 0">Everything on this page, set up for Pete's Heating Services.</p>
    <div class="pp">£500</div><div style="color:rgba(246,239,233,.7)">one-time setup</div>
    <div class="pm" style="margin-top:14px">then £149/month</div>
-   <a class="wa" href="https://wa.me/447576232092">WhatsApp Aryadev · +44 7576 232092</a>
+   <a class="wa" href="https://wa.me/447576232092">Get Full Book OS</a>
   </div>
   <ul class="feat">
    <li>Installs on autopilot: instant online price to handover</li><li>Winter service push to past customers</li><li>Missed-call text-back</li><li>Quote chaser for boiler installs</li><li>Old boiler finder</li><li>Landlord gas safety reminders</li><li>Cold snap alerts</li><li>Warranty keeper</li><li>Care plans with monthly billing</li><li>Review requests after every job</li><li>Invoice and payment chaser</li><li>Monthly "what it brought in" report</li>
   </ul>
  </div>
- <p style="margin:22px 0 0;color:rgba(246,239,233,.65);font-size:15px">Just want to start with the winter push? £199 setup, then £40/month once it's paid for itself.</p>
+ </div>
+ <p style="margin:22px 0 0;color:rgba(246,239,233,.65);font-size:15px">Questions? WhatsApp Aryadev at Codzo: +44 7576 232092</p>
 </div></section>
 
 <script>
