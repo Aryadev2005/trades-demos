@@ -20,5 +20,8 @@ for l in leads:
                .replace("__CFG__", json.dumps({k: v for k, v in l.items() if k not in PRIVATE}, ensure_ascii=False).replace("</", "<\\/")))
     out = os.path.join(ROOT, "demos", "r", l["slug"])
     os.makedirs(out, exist_ok=True)
+    cur = os.path.join(out, "index.html")
+    if os.path.exists(cur) and "Full Book OS" in open(cur).read():
+        continue  # hand-built Full Book OS demo: never overwrite it with the basic template
     open(os.path.join(out, "index.html"), "w").write(page)
 print("built", len(only) or len(leads))

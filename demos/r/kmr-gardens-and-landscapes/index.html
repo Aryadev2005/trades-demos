@@ -1,232 +1,445 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>KMR Gardens &amp; Landscapes: past-customer booking assistant</title>
-<meta property="og:title" content="KMR Gardens &amp; Landscapes: past-customer booking assistant">
-<meta property="og:description" content="Built for KMR Gardens &amp; Landscapes. Texts your past customers a early spring booking offer and books the replies in for you.">
-<meta name="description" content="Built for KMR Gardens &amp; Landscapes. Texts your past customers a early spring booking offer and books the replies in for you.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Book OS for KMR Gardens &amp; Landscapes</title>
+<meta name="claude:search" content="An interactive demo of Full Book OS, a revenue system for a UK landscaping business. Visitors click through modules including an instant garden project price estimator with an automated five-step project pipeline, a spring booking campaign to past customers, missed-call text-back, quote follow-ups, an upgrade finder, letting-agent tidy-ups, storm alerts, a seasonal reminder planner, garden maintenance plans, review requests and invoice chasing, each with a working simulation. Styled like a premium proposal with a dark green cover, glass cards, a phone mock-up and two pricing plans.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--accent:#2F5D50;--accent-soft:#E7EFEB;--ink:#1D2328;--muted:#5E6A72;--line:#E4E0D8;--bg:#F7F4EE;--card:#FFFFFF;--wa:#E9F7E2;--wa-out:#D9FDD3}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:13px;color:var(--muted)}
-.tag{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:28px 0 56px}
-h1{font:600 clamp(32px,4.6vw,52px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0 0 18px}
-h1 em{font-style:normal;color:var(--accent)}
-.lede{font-size:18px;color:var(--muted);max-width:34em;margin:0 0 26px}
-.offer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin-bottom:22px}
-.offer small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
-.facts{display:flex;flex-wrap:wrap;gap:8px}
-.fact{font-size:13px;background:var(--accent-soft);color:var(--accent);padding:5px 10px;border-radius:999px;font-weight:500}
-/* phone */
-.phone{background:#111;border-radius:38px;padding:10px;box-shadow:0 30px 60px -20px rgba(20,25,30,.35);max-width:380px;margin:0 auto;width:100%}
-.screen{background:#EFE7DD;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;height:600px}
-.bar{background:var(--accent);color:#fff;padding:16px 16px 12px;display:flex;gap:10px;align-items:center}
-.av{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-weight:600;font-size:14px}
-.bar b{display:block;font-size:15px;line-height:1.2}.bar span{font-size:12px;opacity:.8}
-.msgs{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px}
-.m{max-width:84%;padding:8px 11px 6px;border-radius:10px;font-size:14px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.06);white-space:pre-line;animation:in .25s ease}
-.m.biz{background:#fff;align-self:flex-start;border-top-left-radius:2px}
-.m.me{background:var(--wa-out);align-self:flex-end;border-top-right-radius:2px}
-.m time{display:block;text-align:right;font-size:10.5px;color:#8a8a8a;margin-top:2px}
-.typing{align-self:flex-start;background:#fff;border-radius:10px;padding:10px 14px;display:none}
-.typing i{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:#aaa;animation:b 1s infinite}
-.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-@keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
-@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.quick{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#F6F1EA;border-top:1px solid #e2d9cc}
-.quick button{border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;padding:6px 11px;font:500 13px Inter,sans-serif;cursor:pointer}
-.quick button:hover{background:var(--accent);color:#fff}
-.input{display:flex;gap:8px;padding:8px 10px 12px;background:#F6F1EA}
-.input input{flex:1;border:0;border-radius:999px;padding:10px 14px;font:inherit;font-size:14px;outline:none}
-.input button{border:0;border-radius:50%;width:40px;height:40px;background:var(--accent);color:#fff;font-size:16px;cursor:pointer}
-.hint{text-align:center;font-size:13px;color:var(--muted);margin-top:14px}
-.toast{position:fixed;right:20px;top:20px;max-width:320px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;font-size:14px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4);transform:translateY(-140%);transition:transform .4s ease;z-index:9}
-.toast.show{transform:none}.toast small{display:block;opacity:.65;font-size:12px;margin-bottom:4px}
-/* sections */
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font:600 clamp(26px,3vw,34px)/1.15 Fraunces,Georgia,serif;margin:0 0 10px}
-.sub{color:var(--muted);margin:0 0 30px;max-width:40em}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.step .n{font:600 14px Inter;color:var(--accent);margin-bottom:8px}
-.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
-.calc label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
-.calc .row{margin-bottom:20px}
-.calc input[type=range]{width:100%;accent-color:var(--accent)}
-.calc .val{float:right;color:var(--accent);font-weight:600}
-.res{background:var(--accent);color:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center}
-.res .big{font:600 46px/1 Fraunces,Georgia,serif;margin:6px 0 14px}
-.res ul{list-style:none;padding:0;margin:0;font-size:15px;opacity:.92}.res li{padding:4px 0;border-top:1px solid rgba(255,255,255,.18)}
-.note{font-size:13px;color:var(--muted);margin-top:12px}
-.cta{text-align:center;padding:64px 0 80px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;font-size:16px}
-.btn:hover{filter:brightness(.95)}
-footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 30px}
-@media (max-width:860px){.hero,.calc{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{gap:32px}.screen{height:540px}}
+/* VOICE: premium, calm, money-first: a private-bank statement for a landscaper
+   IDEA: a sealed proposal: a dark garden-green cover with KMR's leaf, then the working system inside
+   PICTURE: the glowing £ total over a green-lit cover, and a phone that books jobs by itself
+   COLOUR and TYPE: warm off-white body, deep forest cover, leaf green to spring lime; Manrope 800 / Inter
+   LAYOUT: cover, sticky pill tabs, one working panel per module, the case for it, one plan */
+:root{color-scheme:light dark;--bg:light-dark(#faf8f6,#111315);--ink:light-dark(#191614,#f1eeeb);--mut:light-dark(#6b645e,#a39d97);--line:light-dark(#ece6e0,#2a2d31);--card:light-dark(#ffffff,#1a1d21);--red:#2f8f4e;--ember:#8fcf57;--red2:light-dark(#e8f5ec,#16301f);--blue:light-dark(#1f6f8b,#5fb3d1);--blue2:light-dark(#e6f1f5,#16303a);--ok:light-dark(#16794a,#4cc98a);--sh:0 1px 2px rgba(25,18,12,.05),0 14px 40px rgba(25,18,12,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(28px,4.5vw,64px) max(5vw,16px)}
+.small{font-size:13px;color:var(--mut)}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:0;padding:10px 20px;font-weight:600;transition:transform .15s,box-shadow .2s}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;box-shadow:0 8px 22px rgba(47,143,78,.28)}.btn:hover:not(:disabled){transform:translateY(-1px)}.btn:disabled{opacity:.55;cursor:default;box-shadow:none}.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="toast" id="toast"><small id="toastHead"></small><span id="toastBody"></span></div>
-<div class="wrap">
-  <div class="top"><span class="tag"><span class="dot"></span><span id="builtFor"></span></span><span>Demo by Codzo</span></div>
 
-  <div class="hero">
-    <div>
-      <h1 id="h1"></h1>
-      <p class="lede" id="lede"></p>
-      <div class="offer"><small>Example seasonal offer (you choose the wording and price)</small><span id="offerLine"></span></div>
-      <div class="facts" id="facts"></div>
-    </div>
-    <div>
-      <div class="phone"><div class="screen">
-        <div class="bar"><div class="av" id="av"></div><div><b id="barName"></b><span>usually replies instantly</span></div></div>
-        <div class="msgs" id="msgs"><div class="typing" id="typing"><i></i><i></i><i></i></div></div>
-        <div class="quick" id="quick"></div>
-        <form class="input" id="form"><input id="txt" placeholder="Type a reply as the customer…" autocomplete="off"><button aria-label="Send">➤</button></form>
-      </div></div>
-      <p class="hint">You're the customer here. Tap a reply or type anything.</p>
-    </div>
+<style>
+.hero{position:relative;overflow:hidden;background:#0e1a12;color:#f6efe9;isolation:isolate}
+.hero::before{content:"";position:absolute;top:-35%;right:-15%;width:min(80vw,950px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(47,143,78,.6),rgba(47,143,78,.14) 55%,transparent);z-index:-1}
+.hero::after{content:"";position:absolute;bottom:-45%;left:-20%;width:min(70vw,800px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(143,207,87,.16),transparent);z-index:-1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(28px,5vw,56px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Manrope,sans-serif}
+.tag{border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:99px;font-size:13px;color:rgba(246,239,233,.8)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+.prep{font-size:15px;color:rgba(246,239,233,.7);margin-bottom:6px}.prep b{color:#fff;font-weight:600}
+.big{font:800 clamp(56px,9.5vw,116px)/1 Manrope,sans-serif;letter-spacing:-.035em;background:linear-gradient(180deg,#fff 30%,#cdeeb0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:50ch;margin:16px 0 0;color:rgba(246,239,233,.82)}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.trust span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:6px 12px;border-radius:99px;font-size:13px}
+.mods{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px);border-radius:24px;padding:22px 22px 16px;box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.mods h3{font-size:15px;font-weight:700;margin-bottom:8px;color:rgba(246,239,233,.75)}
+.mrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.bar{height:8px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--ember));border-radius:6px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.mrow b{text-align:right;white-space:nowrap;font-weight:600}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.mrow{grid-template-columns:7em minmax(0,1fr) 4.8em}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+   <div class="logo"><svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2f8f4e"/><stop offset="1" stop-color="#8fcf57"/></linearGradient></defs><path d="M25 4C13 4 5 10 5 19c0 3 1 5 2 7 2-7 7-12 14-15-6 4-10 9-12 16 2 1 4 1 6 1 9 0 12-9 10-24z" fill="url(#fl)"/></svg>Full Book OS</div>
+   <span class="tag">Private demo · sample data</span>
   </div>
-
-  <section>
-    <h2>How it would work for <span class="bizName"></span></h2>
-    <p class="sub">No new ads and no new app to learn. It works from the list of people you've already done work for.</p>
-    <div class="steps">
-      <div class="step"><div class="n">01</div><h3>We gather your past customers</h3><p>From your invoices, job software, phone contacts or an old spreadsheet. We clean it and remove duplicates.</p></div>
-      <div class="step"><div class="n">02</div><h3>We send one seasonal offer</h3><p id="step2"></p></div>
-      <div class="step"><div class="n">03</div><h3>Replies get answered and booked</h3><p>The assistant answers questions in your name and books people in. You get a WhatsApp for every booking, so you only step in when you need to.</p></div>
-    </div>
-    <p class="note">We only message people who can lawfully be contacted, and every message has an opt-out. Try typing STOP in the demo.</p>
-  </section>
-
-  <section>
-    <h2>What one campaign could be worth</h2>
-    <p class="sub">Move the sliders to match your business.</p>
-    <div class="calc">
-      <div>
-        <div class="row"><label>Past customers on your list <span class="val" id="vC"></span></label><input type="range" id="c" min="100" max="3000" step="50"></div>
-        <div class="row"><label>Reply rate <span class="val" id="vR"></span></label><input type="range" id="r" min="3" max="25" step="1"></div>
-        <div class="row"><label>Replies that turn into a booked job <span class="val" id="vB"></span></label><input type="range" id="b" min="10" max="70" step="5"></div>
-        <div class="row"><label>Average job value <span class="val" id="vJ"></span></label><input type="range" id="j" min="50" max="3000" step="10"></div>
-      </div>
-      <div class="res">
-        <div style="font-size:14px;opacity:.85">Estimated work from one campaign</div>
-        <div class="big" id="rev"></div>
-        <ul><li id="lMsg"></li><li id="lRep"></li><li id="lJobs"></li></ul>
-      </div>
-    </div>
-    <p class="note">This is a rough estimate. Real results depend on your list, your offer and the time of year.</p>
-  </section>
-
-  <div class="cta">
-    <h2 id="ctaH"></h2>
-    <p class="sub" style="margin:0 auto 26px">A 15-minute call. I'll show you how it would run on your real customer list.</p>
-    <a class="btn" id="ctaBtn" target="_blank" rel="noopener">WhatsApp Aryadev</a>
+  <div class="hgrid">
+   <div>
+    <div class="prep">Prepared for <b>KMR Gardens &amp; Landscapes</b>, Fallowfield, Manchester</div>
+    <div class="big" id="total">£0</div>
+    <p>What one season could bring in from customers you already have: spring work booked early, quiet patio quotes won back, one-off jobs turned into maintenance plans, letting-agent tidy-ups and missed calls caught. You just turn up and do the work.</p>
+    <div class="trust"><span>4.9★ from 50 Google reviews</span><span>Customers say: spotless, professional, friendly</span><span>Fallowfield, Manchester</span></div>
+   </div>
+   <div class="mods"><h3>Where it comes from</h3><div id="mods"></div></div>
   </div>
-</div>
-<footer>A demo built for <span class="bizName"></span> by Codzo. Not affiliated with or published by the business.</footer>
+ </div>
+</header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+.tabs button{flex:none;background:transparent;color:var(--mut)}.tabs button{border-radius:99px}.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);box-shadow:var(--sh)}
+.panel{display:none}.panel.on{display:block}
+.phead{display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap;margin-bottom:22px}
+.phead h2{font-size:clamp(30px,4.2vw,44px)}.phead p{margin:8px 0 0;color:var(--mut);max-width:60ch}
+.g2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+@media(max-width:860px){.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--sh)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--sh)}.stat b{display:block;font:800 30px/1.15 Manrope,sans-serif;letter-spacing:-.02em;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-size:13px;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1px solid var(--line)}td{padding:10px 6px;border-bottom:1px solid var(--line)}td.n{text-align:right;white-space:nowrap}
+.chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-wait{background:var(--card);color:var(--mut);border:1px solid var(--line)}.c-sent{background:var(--blue2);color:var(--blue)}.c-ok{background:light-dark(#e2f4ea,#173326);color:var(--ok)}.c-hot{background:light-dark(#fdeee4,#3a2214);color:light-dark(#b4440f,#f49a61)}
+.phone{position:relative;width:min(320px,100%);margin:0 auto;border:11px solid #111;border-radius:46px;box-shadow:0 40px 80px rgba(25,18,12,.22),inset 0 0 0 1px #333;background:light-dark(#efeae2,#0b0d10);min-height:520px;display:flex;flex-direction:column;overflow:hidden}
+.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#111;border-radius:12px;z-index:2}
+.ph-top{background:#132219;color:#fff;padding:38px 16px 12px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}.ph-top::before{content:"K";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--ember));font-weight:800;font-size:14px;flex:none}
+.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;max-height:440px}
+.msg{max-width:85%;padding:8px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:pop .3s ease}
+.me{align-self:flex-end;background:light-dark(#d9fdd3,#1f3b2a);border-bottom-right-radius:4px}.them{align-self:flex-start;background:light-dark(#fff,#23272d);border-bottom-left-radius:4px}
+.sys{align-self:center;font-size:12px;color:var(--mut);background:var(--card);padding:4px 10px;border-radius:99px}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<nav class="tabs" aria-label="Modules"><div class="wrap" role="tablist" id="tabs"></div></nav>
+
+<main>
+<section class="panel band" id="p-push"><div class="wrap">
+ <div class="phead"><div><h2>Spring booking push</h2><p>Spring diaries fill up with whoever gets in first. Every past customer gets a friendly text now with a spring garden offer. They pick a date and it lands in your diary, months before the rush.</p></div><button class="btn" id="pushBtn">Send offer to 260 past customers</button></div>
+ <div class="stats" id="pushStats"></div>
+ <div class="g2">
+  <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Last job</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="pushRows"></tbody></table><p class="small">Showing 10 of 260. Sample customers.</p></div>
+  <div class="phone"><div class="ph-top">KMR Gardens &amp; Landscapes</div><div class="chat"><div class="sys">Text sent to past customers</div><div class="msg me">Hi Sarah, it's KMR Gardens &amp; Landscapes. We're booking spring garden resets now, before the diary fills: lawn scarified and fed, hedges shaped, beds weeded and mulched. £249 (normally £320) if you book this month. Reply YES and I'll send you a few dates 🌱</div><div class="msg them">Yes please! Early March?</div><div class="msg me">Sat 7th or Tue 10th March free. Which suits?</div><div class="msg them">Sat 7th</div><div class="sys">Booked: Sat 7 Mar · £249 · added to diary</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-calls"><div class="wrap">
+ <div class="phead"><div><h2>Missed-call text-back</h2><p>You're on the mower or the digger, the phone rings, you can't answer. Within 60 seconds the caller gets a text, explains the problem, and gets booked before they ring the next firm on Google.</p></div><button class="btn" id="callBtn">Simulate a missed call</button></div>
+ <div class="g2">
+  <div><div class="stats" id="callStats"></div><div class="card"><h3 style="font-size:20px;margin-bottom:10px">Missed calls this month</h3><table class="stack"><thead><tr><th>Time</th><th>Problem</th><th>Outcome</th></tr></thead><tbody id="callRows"></tbody></table><p class="small">Sample calls.</p></div></div>
+  <div class="phone"><div class="ph-top">Incoming · 07700 900 4XX</div><div class="chat" id="callChat"><div class="sys">Press "Simulate a missed call"</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-quotes"><div class="wrap">
+ <div class="phead"><div><h2>Quote chaser</h2><p>Patio, turf and garden makeover quotes that went quiet get a polite follow-up on day 2, day 5 and day 10. One recovered patio pays for the whole system for a year.</p></div><button class="btn" id="quoteBtn">Run today's follow-ups</button></div>
+ <div class="stats" id="quoteStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Quote</th><th>Sent</th><th>Follow-ups</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="quoteRows"></tbody></table><p class="small">Sample quotes.</p></div>
+</div></section>
+
+<style>
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:22px}
+.tier{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--card);box-shadow:var(--sh)}.tier.pop{border:2px solid var(--red)}
+.tier .p{font-size:34px;font-weight:800}.tier ul{padding-left:18px;margin:10px 0 0;font-size:15px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--red);height:44px}
+.res{font-size:clamp(36px,6vw,56px);font-weight:800;color:var(--red);white-space:nowrap;line-height:1}
+@media(max-width:600px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="panel band" id="p-plans"><div class="wrap">
+ <div class="phead"><div><h2>Garden maintenance plans</h2><p>One-off customers get offered a regular garden care plan after every job. You get paid every month, all year, including the winter months when the phone goes quiet.</p></div></div>
+ <div class="tiers">
+  <div class="tier"><h3>Lawn care</h3><div class="p">£35<span class="small">/month</span></div><ul><li>Lawn cut every 2 weeks in season</li><li>Spring and autumn feed</li></ul></div>
+  <div class="tier pop"><h3>Garden care</h3><div class="p">£65<span class="small">/month</span></div><ul><li>Everything in Lawn care</li><li>Hedges trimmed twice a year</li><li>Beds weeded and edged</li></ul></div>
+  <div class="tier"><h3>Full care</h3><div class="p">£110<span class="small">/month</span></div><ul><li>Everything in Garden care</li><li>Weekly visits in season</li><li>Winter tidy and leaf clearance</li></ul></div>
+ </div>
+ <div class="card calc">
+  <div><label for="subs"><b>How many customers sign up?</b> <span id="subsN">25</span></label><input type="range" id="subs" min="0" max="150" step="1" value="25"><p class="small" style="margin:0">Assumes the average customer takes the Garden care plan at £65/month. Sample prices.</p></div>
+  <div style="text-align:right"><div class="res" id="arr">£0</div><div class="small">a year, recurring</div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-reviews"><div class="wrap">
+ <div class="phead"><div><h2>Review requests</h2><p>After every job the customer gets one short text asking for a Google review. More reviews put you higher on Google Maps, so you win more of the calls in the first place.</p></div><button class="btn" id="revBtn">Send today's requests</button></div>
+ <div class="stats" id="revStats"></div>
+ <div class="g2">
+  <div class="card"><table class="stack"><thead><tr><th>Job finished</th><th>Customer</th><th>Status</th></tr></thead><tbody id="revRows"></tbody></table><p class="small">Sample jobs.</p></div>
+  <div class="phone" style="min-height:300px"><div class="ph-top">KMR Gardens &amp; Landscapes</div><div class="chat"><div class="msg me">Thanks for having us today, Ian. Hope you enjoy the new-look garden! If you're happy with the work, a quick Google review would really help a small local business 🙏 [review link]</div><div class="sys">Sent 1 hour after the job closes</div></div></div>
+ </div>
+</div></section>
+
+<style>
+.est{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:28px}
+@media(max-width:860px){.est{grid-template-columns:1fr}}
+.q{margin-bottom:14px}.q>span{display:block;font-weight:600;margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}.opts button{background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:8px 14px;font-weight:500}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.quote{background:linear-gradient(150deg,#0e1a12,#173322 70%,#24502f);box-shadow:var(--sh);color:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.quote .res{color:#fff}.quote ul{margin:0;padding-left:18px;font-size:15px}
+.quote .btn{align-self:flex-start}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;text-align:left;color:var(--ink);font-weight:500;min-height:88px}
+.step small{display:block;color:var(--mut);font-size:13px}.step.done{border-color:var(--ok)}.step.cur{border-color:var(--red);background:var(--red2)}
+@media(max-width:720px){.steps{grid-template-columns:1fr 1fr}.step{min-height:0}}
+.auto li{margin-bottom:6px}
+</style>
+<section class="panel band" id="p-install"><div class="wrap">
+ <div class="phead"><div><h2>Projects on autopilot</h2><p>Every garden project, from the first visit to the final handover, with the admin done for you. Customers get a price in 60 seconds, and every text, reminder, deposit and aftercare guide goes out on its own.</p></div></div>
+ <div class="est">
+  <div class="card" id="estForm">
+   <h3 style="font-size:20px;margin-bottom:14px">Step 1, done online: price your garden project</h3>
+   <div class="q"><span>What are you after?</span><div class="opts" data-k="home"></div></div>
+   <div class="q"><span>Size of the area</span><div class="opts" data-k="bath"></div></div>
+   <div class="q"><span>Access to the garden</span><div class="opts" data-k="cur"></div></div>
+   <div class="q"><span>Garden lighting?</span><div class="opts" data-k="move"></div></div>
+   <p class="small" style="margin:0">What a customer would see on a KMR booking page. Sample prices; KMR sets its own.</p>
+  </div>
+  <div class="quote">
+   <div class="small" style="color:#fff;opacity:.9">Your fixed-price estimate</div>
+   <div class="res" id="estP">£0</div>
+   <div id="estRec"></div>
+   <ul><li>Built by KMR: 4.9★ from 50 Google reviews</li><li>All waste removed, garden left spotless</li><li>Fallowfield and South Manchester, no hidden costs</li></ul>
+   <button class="btn" id="surveyBtn">Book my free garden visit</button>
+  </div>
+ </div>
+ <div class="steps" id="steps"></div>
+ <div class="g2">
+  <div class="card"><h3 style="font-size:20px;margin-bottom:6px" id="stTitle"></h3><p class="small" id="stWas" style="margin:0 0 12px"></p><ul class="auto" id="stAuto"></ul></div>
+  <div class="phone" style="min-height:420px"><div class="ph-top">KMR Gardens &amp; Landscapes</div><div class="chat" id="instChat"><div class="sys">Press "Book my free garden visit" to run a project</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-boilers"><div class="wrap">
+ <div class="phead"><div><h2>Upgrade finder</h2><p>Every past customer with a tired fence, old decking or a worn patio you worked on years ago gets flagged, and gets a fixed-price upgrade offer before spring. One new patio is worth about 25 garden tidies.</p></div><button class="btn" id="boilBtn">Send upgrade offer to 37 gardens</button></div>
+ <div class="stats" id="boilStats"></div>
+ <div class="g2">
+  <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Garden feature</th><th>Age</th><th>Status</th></tr></thead><tbody id="boilRows"></tbody></table><p class="small">Showing 6 of 37. Sample customers.</p></div>
+  <div class="phone" style="min-height:380px"><div class="ph-top">KMR Gardens &amp; Landscapes</div><div class="chat"><div class="msg me">Hi Graham, it's KMR. We put your fence up back in 2014, so it's getting on now, and winter storms are usually what finish old panels off. I can replace it at a fixed price before spring, and take the old one away. Want me to pop round for a free look this week?</div><div class="msg them">It's been leaning for months. Yes, Wednesday?</div><div class="sys">Garden visit booked: Wed 9am</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-cp12"><div class="wrap">
+ <div class="phead"><div><h2>Letting-agent tidy-ups</h2><p>Every time a tenant moves out, the garden needs sorting before the next viewing. The system tracks each agent's and landlord's move-out dates, reminds them 30 and 7 days before, and books the tidy-up in. Steady work all year, even in winter.</p></div><button class="btn" id="cpBtn">Send this month's reminders</button></div>
+ <div class="stats" id="cpStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Agent or landlord</th><th>Move-outs due</th><th>Next move-out</th><th>Status</th><th class="n">Value</th></tr></thead><tbody id="cpRows"></tbody></table><p class="small">Sample agents and landlords. £90 per move-out tidy-up.</p></div>
+</div></section>
+
+<style>
+.fc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center;font-size:13px}
+.day b{display:block;font-size:22px;font-weight:800}.day.cold{background:var(--blue2);border-color:var(--blue);color:var(--blue)}
+@media(max-width:480px){.fc{gap:4px}.day b{font-size:17px}}
+</style>
+<section class="panel band" id="p-cold"><div class="wrap">
+ <div class="phead"><div><h2>Storm alert</h2><p>When strong winds are forecast, past customers get a heads-up to have loose fence panels and posts secured, the day before the storm, instead of ringing round for repairs after it.</p></div><button class="btn" id="coldBtn">Simulate a storm warning</button></div>
+ <div class="fc" id="fc"></div>
+ <div class="g2">
+  <div><div class="stats" id="coldStats"></div><p class="small">Sample forecast and figures.</p></div>
+  <div class="phone" style="min-height:330px"><div class="ph-top">KMR Gardens &amp; Landscapes</div><div class="chat" id="coldChat"><div class="sys">Waiting for a storm forecast</div></div></div>
+ </div>
+</div></section>
+
+<section class="panel band" id="p-warranty"><div class="wrap">
+ <div class="phead"><div><h2>Season planner</h2><p>Every garden has its seasons. Each past customer gets a reminder when their lawn feed, hedge trim or autumn tidy is due, so the same work comes back every year without you chasing it.</p></div><button class="btn" id="warBtn">Send this season's reminders</button></div>
+ <div class="stats" id="warStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Customer</th><th>Seasonal job</th><th>Due</th><th>Status</th></tr></thead><tbody id="warRows"></tbody></table><p class="small">Sample customers.</p></div>
+</div></section>
+
+<section class="panel band" id="p-invoices"><div class="wrap">
+ <div class="phead"><div><h2>Invoice chaser</h2><p>Every finished job gets a payment link the same day. Late payers get polite reminders at 3, 7 and 14 days, so you stop chasing money in the evenings.</p></div><button class="btn" id="invBtn">Chase overdue invoices</button></div>
+ <div class="stats" id="invStats"></div>
+ <div class="card scroll"><table class="stack"><thead><tr><th>Invoice</th><th>Customer</th><th>Job</th><th>Overdue</th><th>Status</th><th class="n">Amount</th></tr></thead><tbody id="invRows"></tbody></table><p class="small">Sample invoices. Collected money isn't counted in the total at the top.</p></div>
+</div></section>
+</main>
+
+<style>
+.roi{border-top:1px solid var(--line)}
+.roig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.roig div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--sh)}
+.roig b{display:block;font:800 clamp(32px,4.5vw,46px)/1.05 Manrope,sans-serif;letter-spacing:-.03em;margin-bottom:6px}
+.roig .hl b{color:var(--red)}
+.live{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;counter-reset:d}
+.live div{border-top:3px solid var(--red);padding-top:14px}.live b{font:700 17px Manrope,sans-serif;display:block;margin-bottom:4px}
+@media(max-width:760px){.roig,.live{grid-template-columns:1fr}}
+.price{background:#0e1a12;color:#f6efe9;position:relative;overflow:hidden;isolation:isolate}
+.price::before{content:"";position:absolute;bottom:-50%;right:-10%;width:min(80vw,900px);aspect-ratio:1;background:radial-gradient(closest-side,rgba(47,143,78,.45),transparent);z-index:-1}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:18px;align-items:stretch}
+.lite{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column}
+.lite ul{padding:0;margin:18px 0 0;list-style:none}.lite li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid rgba(255,255,255,.08)}.lite li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--ember);border-bottom:2px solid var(--ember);transform:rotate(-45deg)}
+.lite .wa{background:transparent;border:1px solid rgba(255,255,255,.3);box-shadow:none;align-self:flex-start}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+@media(max-width:960px){.plans{grid-template-columns:1fr}}
+.pcard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:clamp(24px,4vw,44px);backdrop-filter:blur(14px)}
+@media(max-width:1100px){.pcard{grid-template-columns:1fr}}
+.pp{font:800 clamp(52px,8vw,84px)/1 Manrope,sans-serif;letter-spacing:-.035em;margin:18px 0 4px}
+.pm{font:700 24px Manrope,sans-serif;color:#cdeeb0}
+.feat{columns:2 220px;column-gap:28px;padding:0;margin:0;list-style:none}
+.feat li{break-inside:avoid;padding:8px 0 8px 28px;position:relative;border-bottom:1px solid rgba(255,255,255,.08)}
+.feat li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--ember);border-bottom:2px solid var(--ember);transform:rotate(-45deg)}
+.wa{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:linear-gradient(135deg,var(--red),var(--ember));color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px;box-shadow:0 10px 26px rgba(47,143,78,.35)}
+</style>
+<section class="roi band"><div class="wrap">
+ <h2 style="font-size:clamp(30px,4.5vw,46px);max-width:20ch">Pays for itself with one patio</h2>
+ <p style="color:var(--mut);max-width:60ch;margin:12px 0 0">The first year of Full Book OS costs less than a single patio from the demo above. Everything after that is extra work in your diary.</p>
+ <div class="roig">
+  <div><b>£2,288</b>Your first year, all in: £500 setup plus 12 months at £149</div>
+  <div><b>£3,440</b>One patio from the Projects tab, sample job</div>
+  <div class="hl"><b id="tot2">£0</b>What one season could bring in, sample figures</div>
+ </div>
+ <div class="live">
+  <div><b>Day 1 · 20-minute call</b>We take your customer list, your prices and your free slots.</div>
+  <div><b>Days 2–5 · We build it</b>Every text written in your voice, your diary connected.</div>
+  <div><b>Day 6 · You approve</b>You read every message before anything goes out.</div>
+  <div><b>Day 7 · Switched on</b>Bookings start landing. You get a report every month.</div>
+ </div>
+</div></section>
+
+<section class="price band"><div class="wrap">
+ <h2 style="font-size:clamp(30px,4.5vw,46px);margin-bottom:24px">Two ways to start</h2>
+ <div class="plans">
+ <div class="lite">
+  <h3 style="font-size:26px">Spring push</h3>
+  <p style="color:rgba(246,239,233,.78);margin:10px 0 0">Start small: get your past customers booked in for spring before the rush.</p>
+  <div class="pp" style="font-size:clamp(48px,6vw,64px)">£199</div><div style="color:rgba(246,239,233,.7)">one-time setup</div>
+  <div class="pm" style="margin-top:14px;font-size:20px">then £40/month, only once your bookings have covered the setup</div>
+  <ul><li>Spring offer to past customers</li><li>Replies and bookings handled</li><li>Monthly "what it brought in" report</li><li>Upgrade to Full Book OS any time</li></ul>
+  <a class="wa" href="https://wa.me/447576232092">Start with the spring push</a>
+ </div>
+ <div class="pcard">
+  <div>
+   <span class="badge">Everything included</span>
+   <h2 style="font-size:clamp(30px,4.5vw,44px)">Full Book OS</h2>
+   <p style="color:rgba(246,239,233,.78);margin:10px 0 0">Everything on this page, set up for KMR Gardens &amp; Landscapes.</p>
+   <div class="pp">£500</div><div style="color:rgba(246,239,233,.7)">one-time setup</div>
+   <div class="pm" style="margin-top:14px">then £149/month</div>
+   <a class="wa" href="https://wa.me/447576232092">Get Full Book OS</a>
+  </div>
+  <ul class="feat">
+   <li>Projects on autopilot: instant online price to handover</li><li>Spring booking push to past customers</li><li>Missed-call text-back</li><li>Quote chaser for patios and makeovers</li><li>Upgrade finder</li><li>Letting-agent tidy-ups</li><li>Storm alerts</li><li>Season planner</li><li>Maintenance plans with monthly billing</li><li>Review requests after every job</li><li>Invoice and payment chaser</li><li>Monthly "what it brought in" report</li>
+  </ul>
+ </div>
+ </div>
+ <p style="margin:22px 0 0;color:rgba(246,239,233,.65);font-size:15px">Questions? WhatsApp Aryadev at Codzo: +44 7576 232092</p>
+</div></section>
 
 <script>
-const L = {"slug": "kmr-gardens-and-landscapes", "business": "KMR Gardens & Landscapes", "registered_company": false, "trade": "landscaper", "city": "Manchester", "area": "Fallowfield", "phone": "+447926900922", "whatsapp": "447926900922", "rating": 4.9, "review_count": 50, "highlights": ["leaves everything spotless", "properly professional", "friendly to deal with"], "website": null};
-const T = {
-  heating:{accent:"#A4482A",soft:"#F6E8E2",h1:"Fill your January diary with people who <em>already trust you.</em>",
-    offerShort:"a winter boiler check",step2:"Each customer gets one friendly message offering a winter boiler service before the cold snap, with your name on it, not ours.",
-    offer:"Winter boiler service for past customers. Book this week and we'll also check your radiators and pressure while we're there.",
-    pastJob:"serviced your boiler last year",slot:"boiler service",job:180,
-    included:"A full boiler service: we check it's running safely and efficiently, clean what needs cleaning, check pressure and radiators, and leave you a written service record.",
-    price:"It's a fixed price for past customers. {B} will confirm it when they book you in, so there are no surprises on the day.",
-    problem:"That's worth looking at before it gets colder. I can get an engineer out to you this week. Which day suits?",
-    problemKw:/noise|leak|pressure|not working|broke|cold|no heat|hot water|bang/},
-  roofer:{accent:"#2F4A63",soft:"#E4EAF0",h1:"Turn this winter's storms into <em>booked roof jobs.</em>",
-    offerShort:"a free post-storm roof and gutter check",step2:"Each customer gets one friendly message offering a free roof and gutter check after the storms, with your name on it, not ours.",
-    offer:"After the winter storms we're doing free roof and gutter checks for past customers. It takes about 15 minutes and we send the photos to your phone. No obligation.",
-    pastJob:"worked on your roof",slot:"roof and gutter check",job:450,
-    included:"A visual check of your roof, flashing, ridge and gutters. We take photos and send them to you, and only quote if something actually needs doing.",
-    price:"The check is free for past customers. If anything needs fixing, {B} will give you a written quote first. You're never charged without agreeing.",
-    problem:"Best to get that looked at before the next bad weather. I can get someone out for a check this week. Which day suits?",
-    problemKw:/leak|slipped|tile|drip|damp|gutter|blocked|wind|storm|missing/},
-  landscaper:{accent:"#2F5D50",soft:"#E7EFEB",h1:"Fill your spring diary <em>before Christmas.</em>",
-    offerShort:"an early-booking spring offer",step2:"Each customer gets one friendly message inviting them to book spring work early, with your name on it, not ours.",
-    offer:"Spring is filling up. Past customers who book before 31 January get first pick of March and April dates, plus 10% off.",
-    pastJob:"did your garden",slot:"spring garden visit",job:900,
-    included:"Anything from a spring tidy-up and jet-wash to new patios, fencing, turf or a full makeover. We'll pop round, look at the space and give you a fixed quote.",
-    price:"Every garden's different, so {B} will give you a fixed quote after a quick visit. Booking before 31 January gets you 10% off.",
-    problem:"We can definitely help with that. I'll book a quick visit so we can look at it and quote. Which day suits?",
-    problemKw:/fence|patio|grass|lawn|turf|tree|hedge|overgrown|drive|decking|wall/}
-}[L.trade];
+{
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const MODS=[['Quote chaser',7500],['Spring push',5478],['Lettings',3600],['Upgrades',2600],['Missed calls',1640],['Season planner',1520],['Storm alerts',1080],['Care plans',780]];
+const TOTAL=MODS.reduce((a,m)=>a+m[1],0),MAX=Math.max(...MODS.map(m=>m[1]));
+document.getElementById('mods').innerHTML=MODS.map(m=>`<div class="mrow"><span>${m[0]}</span><div class="bar"><i style="width:0" data-w="${m[1]/MAX*100}"></i></div><b>${gbp(m[1])}</b></div>`).join('')+'<div class="small" style="color:rgba(246,239,233,.6);margin-top:10px">Sample figures for illustration</div>';
+const tot=document.getElementById('total');let t0=null;
+const count=ts=>{if(!t0)t0=ts;const p=Math.min((ts-t0)/1200,1);tot.textContent=gbp(TOTAL*(1-(1-p)**3));if(p<1)requestAnimationFrame(count)};
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.getElementById('tot2').textContent=gbp(TOTAL);
+if(rm)tot.textContent=gbp(TOTAL);else requestAnimationFrame(count);
+setTimeout(()=>document.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%'),100);
 
-const $=id=>document.getElementById(id);
-const B=L.business, first=B.split(/[ &]/)[0];
-document.documentElement.style.setProperty('--accent',T.accent);
-document.documentElement.style.setProperty('--accent-soft',T.soft);
-document.querySelectorAll('.bizName').forEach(e=>e.textContent=B);
-$('builtFor').textContent=`Built for ${B} · ${L.area===L.city?L.city:L.area+', '+L.city}`;
-$('h1').innerHTML=T.h1;
-$('lede').textContent=`${B}, this assistant would text the people you've already done work for with ${T.offerShort}. It answers their questions in your name and books them in, so you get work without paying for new leads.`;
-$('offerLine').textContent=T.offer;
-$('step2').textContent=T.step2;
-const facts=[`★ ${L.rating} from ${L.review_count} Google reviews`,...L.highlights.map(h=>'Customers say: '+h)];
-$('facts').innerHTML=facts.map(f=>`<span class="fact">${f}</span>`).join('');
-$('av').textContent=B.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
-$('barName').textContent=B;
-$('ctaH').textContent=`Want this running for ${B}?`;
-$('ctaBtn').href='https://wa.me/447576232092?text='+encodeURIComponent(`Hi Aryadev, I've looked at the demo for ${B}. Happy to have a quick chat.`);
+const stat=(el,a)=>document.getElementById(el).innerHTML=a.map(s=>`<div class="stat"><span class="small">${s[0]}</span><b>${s[1]}</b></div>`).join('');
 
-// chat
-const msgs=$('msgs'), typing=$('typing'), quick=$('quick');
-let state='start', day='';
-const now=()=>new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
-const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-function add(text,who){const d=document.createElement('div');d.className='m '+who;d.innerHTML=esc(text)+`<time>${now()}</time>`;msgs.insertBefore(d,typing);msgs.scrollTop=msgs.scrollHeight}
-function say(text,replies,delay=900){quick.innerHTML='';typing.style.display='block';msgs.scrollTop=msgs.scrollHeight;
-  setTimeout(()=>{typing.style.display='none';add(text.replace(/\{B\}/g,B),'biz');setReplies(replies)},delay)}
-function setReplies(r){quick.innerHTML='';(r||[]).forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>user(t);quick.appendChild(b)})}
-const MAIN=['Yes, book me in','How much is it?',"What's included?",'Do you cover my area?','Not right now','STOP'];
-const DAYS=(()=>{const o=[],d=new Date();while(o.length<3){d.setDate(d.getDate()+1);if(d.getDay()!==0)o.push(d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}return o})();
-function toast(body){$('toastHead').textContent=`WhatsApp to the owner of ${B}`;$('toastBody').textContent=body;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),6500)}
-function user(t){add(t,'me');respond(t)}
-function respond(t){const s=t.toLowerCase().trim();
-  if(state==='stopped'){return say("You're unsubscribed, so we won't message you again.",[])}
-  if(/^stop$|unsubscribe|remove me|don't text|dont text/.test(s)){state='stopped';return say(`No problem. You won't get any more offers from ${B}. Thanks for using us before.`,[])}
-  if(state==='day'){day=t;state='time';return say(`${t} works. Morning or afternoon?`,['Morning (8–12)','Afternoon (12–5)'])}
-  if(state==='time'){state='done';say(`You're booked in for your ${T.slot}: ${day}, ${t.toLowerCase().replace(/ \(.*/,'')}. ${B} will text you the day before to confirm. 👍`,['Thanks!'],1000);
-    setTimeout(()=>toast(`New booking from your past-customer campaign: Sarah, ${T.slot}, ${day} (${t.replace(/ \(.*/,'').toLowerCase()}).`),1700);return}
-  if(/that works|remind/.test(s))return say(`Done. I'll check back in with you then. Have a good week!`,[]);
-  if(/call me/.test(s)){say(`I've asked ${B} to give you a ring today.`,[]);setTimeout(()=>toast('Callback request: Sarah wants a call about the offer.'),1500);return}
-  if(/book|yes|yeah|please|go on|interested|sounds good|ok\b|okay/.test(s)){state='day';return say(`Great! I've got a few slots this week. Which day suits you?`,[...DAYS,'Next week'])}
-  if(/how much|price|cost|£|charge|expensive|cheap/.test(s))return say(T.price,MAIN.slice(0,1).concat(MAIN.slice(2,5)));
-  if(/includ|what do you do|what is it|involve|what's in|whats in/.test(s))return say(T.included,['Yes, book me in','How much is it?','Not right now']);
-  if(/area|cover|postcode|come to|near|far|live in/.test(s))return say(`Yes, we cover ${L.area===L.city?'all of '+L.city:L.area+' and across '+L.city}. If you're further out, just tell me your postcode and I'll check.`,['Yes, book me in','How much is it?']);
-  if(/not now|not right now|later|maybe|busy|no thanks|no$/.test(s))return say(`No problem at all. Shall I message you again in a couple of months instead?`,['Yes, that works','No thanks','STOP']);
-  if(/that works|remind/.test(s))return say(`Done. I'll check back in with you then. Have a good week!`,[]);
-  if(/thank|cheers|ta\b|great|perfect/.test(s))return say(`You're welcome! See you soon.`,[]);
-  if(T.problemKw.test(s)){state='day';return say(T.problem,[...DAYS,'Next week'])}
-  if(/who|real person|human|speak to|call/.test(s))return say(`I'm ${B}'s booking assistant. I can ask the owner to call you, or just book you in here. Which would you prefer?`,['Call me please','Yes, book me in']);
-  if(/call me/.test(s)){say(`I've asked ${B} to give you a ring today.`,[]);setTimeout(()=>toast('Callback request: Sarah wants a call about the offer.'),1500);return}
-  return say(`Good question. I'll pass that to ${B} so they can answer you properly. In the meantime, would you like me to hold a slot for you?`,['Yes, book me in','Not right now']);
+/* tabs */
+const TABS=[['push','Spring push'],['calls','Missed calls'],['quotes','Quote chaser'],['install','Projects'],['boilers','Upgrades'],['cp12','Lettings'],['cold','Storm alert'],['warranty','Season planner'],['plans','Maintenance plans'],['reviews','Reviews'],['invoices','Invoices']];
+const tabs=document.getElementById('tabs');
+tabs.innerHTML=TABS.map(t=>`<button role="tab" id="t-${t[0]}" aria-controls="p-${t[0]}">${t[1]}</button>`).join('');
+const show=id=>{TABS.forEach(t=>{const on=t[0]===id;document.getElementById('t-'+t[0]).setAttribute('aria-selected',on);document.getElementById('p-'+t[0]).classList.toggle('on',on)});try{localStorage.setItem('fbo-kmr-tab',id)}catch(e){}};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.id.slice(2))});
+let start='push';try{start=localStorage.getItem('fbo-kmr-tab')||'push'}catch(e){}
+show(TABS.some(t=>t[0]===start)?start:'push');
+
+/* winter push */
+const CUST=[['Sarah Whitfield','Garden tidy · Mar 2025'],['Tom Adeyemi','Hedge cut · Aug 2025'],['Linda Marsh','Turf laid · May 2025'],['Imran Bhatti','Patio clean · Apr 2025'],['Claire O’Neill','Fence panels · Feb 2025'],['Gary Hollis','Lawn treatment · Jun 2025'],['Priya Shah','Planting · May 2025'],['Dave Kerr','Garden clearance · Sep 2025'],['Helen Moss','Hedge cut · Jul 2025'],['Mark Doyle','Decking repair · Apr 2025']];
+const OUT=['ok','ok','sent','ok','sent','ok','sent','ok','ok','sent'];
+let pushed=false;
+const pushStats=(s,r,b)=>stat('pushStats',[['Texts sent',s],['Replied',r],['Booked',b],['Booked value',gbp(b*249)]]);
+const pushRows=p=>document.getElementById('pushRows').innerHTML=CUST.map((c,i)=>{const st=!p?['c-wait','Not sent']:OUT[i]==='ok'?['c-ok','Booked']:['c-sent','Sent'];return`<tr><td data-l="Customer">${c[0]}</td><td data-l="Last job">${c[1]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${p&&OUT[i]==='ok'?'£249':'—'}</td></tr>`}).join('');
+pushStats(0,0,0);pushRows(false);
+document.getElementById('pushBtn').addEventListener('click',e=>{if(pushed)return;pushed=true;e.target.disabled=true;e.target.textContent='Sending…';let k=0;const iv=setInterval(()=>{k++;const p=k/20;pushStats(Math.round(260*p),Math.round(38*p),Math.round(22*p));if(k>=20){clearInterval(iv);pushRows(true);e.target.textContent='Sent · 22 booked'}},rm?1:90)});
+
+/* missed calls */
+const CALLS=[['Mon 08:12','Fence blown down','Booked · £280'],['Mon 13:40','Patio quote','Garden visit booked'],['Tue 09:05','Hedge cut','Booked · £140'],['Wed 17:22','Garden tidy before a sale','Booked · £180'],['Thu 07:58','Artificial lawn quote','Garden visit booked']];
+stat('callStats',[['Missed calls caught','27'],['Replied to text','19'],['Booked','11'],['Booked value',gbp(1640)]]);
+document.getElementById('callRows').innerHTML=CALLS.map(c=>`<tr><td data-l="Time">${c[0]}</td><td data-l="Problem">${c[1]}</td><td data-l="Outcome"><span class="chip c-ok">${c[2]}</span></td></tr>`).join('');
+const SCRIPT=[['sys','Missed call · you were on a job'],['me','Hi, it’s KMR Gardens & Landscapes. Sorry I missed you, I’m on a job right now. What can I help with?'],['them','The wind took two fence panels down last night and the dog keeps getting out'],['me','Sorry to hear that. I can come Thursday morning and replace them. Two panels fitted is around £280. Shall I book you in?'],['them','Yes please, thank you!!'],['sys','Booked: Thu 9am · £280 · added to diary'],['sys','KMR notified on the phone']];
+let running=false;
+document.getElementById('callBtn').addEventListener('click',e=>{if(running)return;running=true;e.target.disabled=true;const ch=document.getElementById('callChat');ch.innerHTML='';SCRIPT.forEach((m,i)=>setTimeout(()=>{const d=document.createElement('div');d.className=m[0]==='sys'?'sys':'msg '+m[0];d.textContent=m[1];ch.appendChild(d);ch.scrollTop=ch.scrollHeight;if(i===SCRIPT.length-1){running=false;e.target.disabled=false;e.target.textContent='Run it again'}},rm?0:i*1100))});
+
+/* quotes */
+const Q=[['J. Patel','Indian stone patio, 40m²',4800,'14 Nov',2],['R. Edwards','Full garden makeover',11500,'18 Nov',2],['K. Morgan','Artificial lawn, 60m²',3900,'21 Nov',1],['A. Lewis','Fencing + raised beds',2700,'24 Nov',1],['S. Grant','Porcelain patio + steps',6200,'27 Nov',1],['M. Byrne','Turf + new borders',2400,'1 Dec',0]];
+const WON=[0,3];let chased=false;
+const qRender=()=>{document.getElementById('quoteRows').innerHTML=Q.map((q,i)=>{const won=chased&&WON.includes(i),fu=chased?Math.min(q[4]+1,3):q[4];const st=won?['c-ok','Accepted']:chased?['c-sent','Followed up']:fu?['c-sent','Chasing']:['c-hot','Went quiet'];return`<tr><td data-l="Customer">${q[0]}</td><td data-l="Quote">${q[1]}</td><td data-l="Sent">${q[3]}</td><td data-l="Follow-ups">${fu} of 3</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${gbp(q[2])}</td></tr>`}).join('');
+ const won=chased?WON.reduce((a,i)=>a+Q[i][2],0):0;stat('quoteStats',[['Open quotes',chased?4:6],['Quiet quotes chased',6],['Recovered',chased?2:0],['Recovered value',gbp(won)]])};
+qRender();
+document.getElementById('quoteBtn').addEventListener('click',e=>{chased=true;qRender();e.target.disabled=true;e.target.textContent='2 quotes recovered'});
+
+/* care plans */
+const subs=document.getElementById('subs'),arr=document.getElementById('arr'),sn=document.getElementById('subsN');
+const calc=()=>{sn.textContent=subs.value;arr.textContent=gbp(subs.value*65*12)};
+subs.addEventListener('input',calc);calc();
+
+/* reviews */
+const R=[['Today 11:20','Ian Fraser'],['Today 09:45','Nadia Rahman'],['Yesterday','Phil Turner'],['Yesterday','Joanne Price'],['Mon','Steve Collins']];
+let rsent=false;
+const rRender=()=>{document.getElementById('revRows').innerHTML=R.map((r,i)=>`<tr><td data-l="Job finished">${r[0]}</td><td data-l="Customer">${r[1]}</td><td data-l="Status"><span class="chip ${i<2&&!rsent?'c-wait':i%2?'c-sent':'c-ok'}">${i<2&&!rsent?'Not sent':i%2?'Request sent':'Reviewed ★★★★★'}</span></td></tr>`).join('');
+ stat('revStats',[['Requests sent',rsent?64:62],['New Google reviews',rsent?24:23],['Total reviews','50 → '+(rsent?74:73)]])};
+rRender();
+document.getElementById('revBtn').addEventListener('click',e=>{rsent=true;rRender();e.target.disabled=true;e.target.textContent='Sent'});
+
+/* installs: estimator */
+const OPT={home:[['Patio',3200],['New lawn',1600],['Fencing',1800],['Full makeover',8500]],bath:[['Small (under 30m²)',.75],['Medium (30–60m²)',1],['Large (60m²+)',1.6]],cur:[['Side gate',0],['Through the house',400]],move:[['No',0],['Yes',650]]};
+const REC=['Indian sandstone or porcelain, laid on a proper sub-base','Fresh turf or artificial grass, levelled and edged','Featheredge or slatted panels on concrete posts','Design drawing, patio, lawn, borders and planting'];
+const sel={home:0,bath:1,cur:0,move:0};
+const est=()=>{const lo=Math.round((OPT.home[sel.home][1]*OPT.bath[sel.bath][1]+OPT.cur[sel.cur][1]+OPT.move[sel.move][1])/50)*50;
+ document.getElementById('estP').textContent=gbp(lo)+' – '+gbp(Math.round(lo*1.15/50)*50);
+ document.getElementById('estRec').textContent='Recommended: '+REC[sel.home]+', all waste taken away';
+ document.querySelectorAll('#estForm .opts').forEach(o=>{const k=o.dataset.k;o.innerHTML=OPT[k].map((x,i)=>`<button aria-pressed="${sel[k]===i}" data-i="${i}">${x[0]}</button>`).join('')})};
+document.getElementById('estForm').addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;sel[b.parentElement.dataset.k]=+b.dataset.i;est()});
+est();
+
+/* installs: pipeline */
+const ST=[
+ ['Free garden visit','Was: phone tag, voicemails, driving out to look',['Instant online price, 24/7','Customer uploads photos of the garden','Visit picked from KMR’s free slots','Reminder text the night before'],[['me','Thanks Rachel. Your estimate for a 40m² sandstone patio is £3,200–£3,700. We can pop round for a free garden visit Tue 10am or Thu 4pm. Reply 1 or 2.'],['them','1 please'],['sys','Garden visit booked: Tue 10am']]],
+ ['Design & quote','Was: typing quotes at night, then waiting',['Quote built from the visit checklist on your phone','Good, better, best options sent by text, with a sketch','Accept online + £500 deposit to lock build dates','Day 2, 5 and 10 follow-ups if it goes quiet'],[['me','Hi Rachel, your fixed quote is ready: 3 stone options, no hidden costs. Tap to choose one and pay a £500 deposit to lock your build dates: [link]'],['them','Went for the middle one 👍'],['sys','Accepted · £500 deposit paid · Mon 9 Mar booked']]],
+ ['The build','Was: ringing round to confirm, rain-day reshuffles',['Build dates in your diary','Materials list ready for the supplier order','Day-before text about access, parking and the skip','Heavy rain forecast? Customer offered a new date automatically'],[['me','KMR arrives 8am Monday. Please leave the side gate unlocked, and we’ll need space on the drive for the skip.'],['me','Morning Rachel, the team’s on the way, there in 15 mins.']]],
+ ['Finishing & checks','Was: snags forgotten, no photos of the work',['Finishing checklist on your phone','Before-and-after photos saved, ready for Instagram','Snag list cleared before handover'],[['sys','Checklist complete · 12 before/after photos saved'],['sys','Photos ready for KMR’s Instagram and Google profile']]],
+ ['Handover & aftercare','Was: explaining aftercare twice, chasing payment',['Aftercare guide by text: watering, sealing, first cut','Final invoice with a payment link','Review request an hour later','Maintenance plan offer + spring check booked'],[['me','All done, Rachel! Your aftercare guide (when to seal the patio, how to keep it looking new) is here: [link]. Final balance £2,940, pay here: [link]'],['them','Paid. Thanks, it looks amazing'],['me','Thank you! If you’re happy, a Google review would mean a lot: [link]'],['sys','Paid · review requested · maintenance plan offered · spring check booked']]]];
+let cur=-1,playing=false;
+const stRender=v=>{const i=Math.max(v,0);document.getElementById('steps').innerHTML=ST.map((s,j)=>`<button class="step ${j<cur?'done':j===cur?'cur':''}" data-j="${j}"><small>Step ${j+1}${j<cur?' · done':''}</small>${s[0]}</button>`).join('');
+ document.getElementById('stTitle').textContent='Step '+(i+1)+': '+ST[i][0];document.getElementById('stWas').textContent=ST[i][1];
+ document.getElementById('stAuto').innerHTML=ST[i][2].map(a=>`<li>${a}</li>`).join('')};
+stRender(0);
+document.getElementById('steps').addEventListener('click',e=>{const b=e.target.closest('.step');if(b&&!playing)stRender(+b.dataset.j)});
+document.getElementById('surveyBtn').addEventListener('click',e=>{if(playing)return;playing=true;e.target.disabled=true;cur=0;const ch=document.getElementById('instChat');ch.innerHTML='';let d=0;
+ ST.forEach((s,j)=>{setTimeout(()=>{cur=j;stRender(j)},d);s[3].forEach(m=>{d+=rm?0:1000;setTimeout(()=>{const el=document.createElement('div');el.className=m[0]==='sys'?'sys':'msg '+m[0];el.textContent=m[1];ch.appendChild(el);ch.scrollTop=ch.scrollHeight},d)});d+=rm?0:700});
+ setTimeout(()=>{cur=ST.length;stRender(4);playing=false;e.target.disabled=false;e.target.textContent='Run another job'},d)});
+
+/* shared: count stats up over ~1.8s */
+const tick=(fn,done)=>{let k=0;const iv=setInterval(()=>{k++;fn(k/20);if(k>=20){clearInterval(iv);done&&done()}},rm?1:90)};
+
+/* old boilers */
+const B=[['Graham Ellis','Timber fence',11,'s'],['Sue Thornton','Softwood decking',14,'i'],['Kevin Shaw','Concrete slab patio',20,'r'],['Angela Reid','Worn-out lawn',9,'s'],['Martin Cole','Timber fence',12,'r'],['Fiona Hart','Gravel driveway',15,'s']];
+let boiled=false;
+const bRender=p=>{document.getElementById('boilRows').innerHTML=B.map(b=>{const st=!boiled?['c-hot','Flagged']:b[3]==='i'?['c-ok','Project won']:b[3]==='s'?['c-ok','Visit booked']:['c-sent','Offer sent'];return`<tr><td data-l="Customer">${b[0]}</td><td data-l="Feature">${b[1]}</td><td data-l="Age">${b[2]} yrs</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td></tr>`}).join('');
+ stat('boilStats',[['Gardens flagged',37],['Replied',Math.round(9*p)],['Visits booked',Math.round(4*p)],['Projects won',Math.round(1*p)],['Project value',gbp(2600*p)]])};
+bRender(0);
+document.getElementById('boilBtn').addEventListener('click',e=>{if(boiled)return;boiled=true;e.target.disabled=true;e.target.textContent='Sending…';tick(bRender,()=>e.target.textContent='1 project won')});
+
+/* landlord gas safety */
+const L=[['Fallowfield Lettings',9,'12 Jan'],['R. Malik',4,'19 Jan'],['Oakwood Properties',14,'28 Jan'],['J. Fenton',2,'3 Feb'],['Northgate Rentals',11,'9 Feb'],['C. Owusu',6,'17 Feb']];
+let cpd=false;
+const cpRender=()=>{document.getElementById('cpRows').innerHTML=L.map((l,i)=>{const st=!cpd?(i<3?['c-hot','Due in 30 days']:['c-wait','Due in 60 days']):(i<5?['c-ok','Booked']:['c-sent','Reminder sent']);return`<tr><td data-l="Agent">${l[0]}</td><td data-l="Move-outs">${l[1]}</td><td data-l="Next">${l[2]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Value">${gbp(l[1]*90)}</td></tr>`}).join('');
+ stat('cpStats',[['Agents and landlords',L.length],['Move-outs due',46],['Booked',cpd?40:0],['Booked value',gbp(cpd?3600:0)]])};
+cpRender();
+document.getElementById('cpBtn').addEventListener('click',e=>{cpd=true;cpRender();e.target.disabled=true;e.target.textContent='40 tidy-ups booked'});
+
+/* cold snap */
+const FC=[['Mon',18],['Tue',24],['Wed',31],['Thu',62],['Fri',55],['Sat',28],['Sun',20]];
+let snapped=false;
+const fcRender=()=>document.getElementById('fc').innerHTML=FC.map(d=>`<div class="day ${snapped&&d[1]>50?'cold':''}">${d[0]}<b>${d[1]}</b>mph gusts</div>`).join('');
+const cStats=p=>stat('coldStats',[['Customers texted',Math.round(260*p)],['Replied',Math.round(27*p)],['Fence checks booked',Math.round(18*p)],['Booked value',gbp(1080*p)]]);
+fcRender();cStats(0);
+const COLD=[['sys','Storm alert: 60 mph gusts forecast for Thursday'],['me','Hi Paula, it’s KMR. Strong winds are forecast for Thursday, and that’s usually when loose fence panels come down. Want us to check and secure yours on Wednesday? £60, and any repairs quoted on the spot.'],['them','Yes! We lost two panels last winter. Wednesday works'],['sys','Booked: Wed 3pm · £60']];
+document.getElementById('coldBtn').addEventListener('click',e=>{if(snapped)return;snapped=true;e.target.disabled=true;fcRender();const ch=document.getElementById('coldChat');ch.innerHTML='';
+ COLD.forEach((m,i)=>setTimeout(()=>{const d=document.createElement('div');d.className=m[0]==='sys'?'sys':'msg '+m[0];d.textContent=m[1];ch.appendChild(d)},rm?0:i*900));
+ tick(cStats,()=>e.target.textContent='18 checks booked')});
+
+/* warranty keeper */
+const W=[['Lucy Barnes','Lawn scarify and feed','Early March'],['Owen Price','Spring garden tidy','March'],['Sana Iqbal','Hedge trim','Late August'],['Rob Walsh','Patio clean and reseal','April'],['Emma Clarke','Autumn leaf clearance','November']];
+let warned=false;
+const wRender=()=>{document.getElementById('warRows').innerHTML=W.map((w,i)=>{const st=!warned?['c-hot','Due soon']:i%3===2?['c-sent','Reminder sent']:['c-ok','Booked'];return`<tr><td data-l="Customer">${w[0]}</td><td data-l="Job">${w[1]}</td><td data-l="Due">${w[2]}</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td></tr>`}).join('');
+ stat('warStats',[['Seasonal jobs due',31],['Reminded',warned?31:0],['Booked',warned?16:0],['Booked value',gbp(warned?1520:0)]])};
+wRender();
+document.getElementById('warBtn').addEventListener('click',e=>{warned=true;wRender();e.target.disabled=true;e.target.textContent='16 jobs booked'});
+
+/* invoices */
+const I=[['#1042','T. Adeyemi','Hedge cut',12,140],['#1047','D. Kerr','Fence panels',9,280],['#1051','Fallowfield Lettings','Move-out tidy × 3',8,270],['#1053','P. Shah','Patio clean',6,220],['#1058','M. Doyle','Garden tidy',4,180],['#1060','Oakwood Properties','Move-out tidy × 5',3,450]];
+const PAID=[0,2,3,5];let inv=false;
+const iRender=()=>{const out=I.reduce((a,x)=>a+x[4],0),col=inv?PAID.reduce((a,i)=>a+I[i][4],0):0;
+ document.getElementById('invRows').innerHTML=I.map((x,i)=>{const st=inv&&PAID.includes(i)?['c-ok','Paid']:inv?['c-sent','Reminder sent']:['c-hot','Overdue'];return`<tr><td data-l="Invoice">${x[0]}</td><td data-l="Customer">${x[1]}</td><td data-l="Job">${x[2]}</td><td data-l="Overdue">${x[3]} days</td><td data-l="Status"><span class="chip ${st[0]}">${st[1]}</span></td><td class="n" data-l="Amount">${gbp(x[4])}</td></tr>`}).join('');
+ stat('invStats',[['Overdue',gbp(out-col)],['Collected',gbp(col)],['Invoices chased',inv?I.length:0]])};
+iRender();
+document.getElementById('invBtn').addEventListener('click',e=>{inv=true;iRender();e.target.disabled=true;e.target.textContent='Collected '+gbp(PAID.reduce((a,i)=>a+I[i][4],0))});
 }
-$('form').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(!v)return;$('txt').value='';user(v)};
-say(`Hi Sarah 👋 It's ${B}. We ${T.pastJob}, thanks again for using us.\n\n${T.offer}\n\nWant me to save you a slot? (Reply STOP to opt out)`,MAIN,700);
-
-// calculator
-const fmt=n=>'£'+Math.round(n).toLocaleString('en-GB');
-const c=$('c'),r=$('r'),b=$('b'),j=$('j');c.value=600;r.value=10;b.value=40;j.value=T.job;
-function calc(){const msgsN=+c.value,rep=msgsN*r.value/100,jobs=rep*b.value/100;
-  $('vC').textContent=(+c.value).toLocaleString('en-GB');$('vR').textContent=r.value+'%';$('vB').textContent=b.value+'%';$('vJ').textContent=fmt(j.value);
-  $('rev').textContent=fmt(jobs*j.value);$('lMsg').textContent=`${msgsN.toLocaleString('en-GB')} past customers messaged`;
-  $('lRep').textContent=`About ${Math.round(rep)} replies`;$('lJobs').textContent=`About ${Math.round(jobs)} booked jobs`}
-[c,r,b,j].forEach(x=>x.oninput=calc);calc();
 </script>
 </body>
 </html>
